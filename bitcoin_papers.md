@@ -1,7 +1,7 @@
 # Bitcoin 论文每日追踪
 
-- 更新时间：2026-12-23
-- 收录范围：2024-12-23 至 2026-12-23
+- 更新时间：2026-12-24
+- 收录范围：2024-12-24 至 2026-12-24
 - 论文数量：500 篇
 - 数据来源：OpenAlex
 
@@ -107,7 +107,20 @@ OpenAlex 暂未提供摘要。
 
 ---
 
-## 8. [Plaintext-Scale Fair Data Exchange](<http://arxiv.org/abs/2506.14944>)
+## 8. [How to Make Delegated Payments on Bitcoin: A Question for the AI Agentic Future](<https://doi.org/10.1007/978-3-032-36697-9_2>)
+
+- 作者：Jay Taylor; Paul Gerhart; Sri Aravinda Krishnan Thyagarajan
+- 发表日期：2027-02-02
+- 引用次数：2
+- DOI：https://doi.org/10.1007/978-3-032-36697-9_2
+
+**摘要：**
+
+OpenAlex 暂未提供摘要。
+
+---
+
+## 9. [Plaintext-Scale Fair Data Exchange](<http://arxiv.org/abs/2506.14944>)
 
 - 作者：Majid Khabbazian
 - 发表日期：2027-02-02
@@ -121,7 +134,7 @@ OpenAlex 暂未提供摘要。
 
 ---
 
-## 9. [Majorum: Ebb-and-Flow Consensus with Dynamic Quorums](<http://arxiv.org/abs/2601.03862>)
+## 10. [Majorum: Ebb-and-Flow Consensus with Dynamic Quorums](<http://arxiv.org/abs/2601.03862>)
 
 - 作者：Francesco D’Amato; Roberto Saltini; Thuy-An Tran; Yann Vonlanthen; Luca Zanolini
 - 发表日期：2027-02-02
@@ -135,7 +148,7 @@ OpenAlex 暂未提供摘要。
 
 ---
 
-## 10. [Short Paper: Oops...I Did It Again. I Reused My Nonce](<https://orbi.uliege.be/handle/2268/339407>)
+## 11. [Short Paper: Oops...I Did It Again. I Reused My Nonce](<https://orbi.uliege.be/handle/2268/339407>)
 
 - 作者：Vincent Jacquot; Benoît Donnet
 - 发表日期：2027-02-02
@@ -149,25 +162,12 @@ OpenAlex 暂未提供摘要。
 
 ---
 
-## 11. [Post-quantum Readiness in EdDSA Chains](<https://doi.org/10.1007/978-3-032-36697-9_6>)
+## 12. [Post-quantum Readiness in EdDSA Chains](<https://doi.org/10.1007/978-3-032-36697-9_6>)
 
 - 作者：Foteini Baldimtsi; Kostas Kryptos Chalkias; A. Roy; Mahdi Sedaghat
 - 发表日期：2027-02-02
 - 引用次数：1
 - DOI：https://doi.org/10.1007/978-3-032-36697-9_6
-
-**摘要：**
-
-OpenAlex 暂未提供摘要。
-
----
-
-## 12. [How to Make Delegated Payments on Bitcoin: A Question for the AI Agentic Future](<https://doi.org/10.1007/978-3-032-36697-9_2>)
-
-- 作者：Jay Taylor; Paul Gerhart; Sri Aravinda Krishnan Thyagarajan
-- 发表日期：2027-02-02
-- 引用次数：1
-- DOI：https://doi.org/10.1007/978-3-032-36697-9_2
 
 **摘要：**
 
@@ -285,7 +285,7 @@ This study compares the predictive accuracy and computational efficiency of Line
 
 ## 21. [Domain Extension of Lock-Freedom and Wait-Freedom for Group Computations](<https://doi.org/10.1145/3861277.3861293>)
 
-- 作者：Raaghav Ravishankar; Sandeep Kulkarni; Sathya Peri; Gokarna Sharma; Manaswini Piduguralla; Yashi Rastogi
+- 作者：Raaghav Ravishankar; Sandeep S. Kulkarni; Sathya Peri; Gokarna Sharma; Manaswini Piduguralla; Yashi Rastogi
 - 发表日期：2027-01-03
 - 引用次数：0
 - DOI：https://doi.org/10.1145/3861277.3861293
@@ -408,7 +408,21 @@ Este estudo aborda o tema da influência da tecnologia blockchain no Direito, ex
 
 ---
 
-## 30. [A Financial Engineering Framework for Cryptocurrency Portfolio Optimization Based on a Four-Stage Intelligent Decision-Making](<https://doi.org/10.5829/ije.2027.40.06c.12>)
+## 30. [Temporal Graph Transformers with Multi-View Contrastive Pre-Training for Cross-Domain Fraud Detection](<https://doi.org/10.32604/cmc.2026.085853>)
+
+- 作者：Md Shafiq Ullah; Masuduzzaman Niloy; Jobayar Alom; Md Tanzimul Islam; M. F. Mridha; Md. Jakir Hossen
+- 发表日期：2027-01-01
+- 引用次数：0
+- DOI：https://doi.org/10.32604/cmc.2026.085853
+- [打开 PDF](<https://www.techscience.com/cmc/online/detail/29149/TSP_CMC_85853.pdf>)
+
+**摘要：**
+
+Financial fraud detection in modern transaction systems remains challenging because authorization decisions are time-sensitive, fraud behavior evolves across payment channels, and confirmed fraud labels are often rare or delayed. Static tabular classifiers and conventional graph models may fail to capture both temporal evolution and relational transaction patterns, especially when financial datasets differ in topology and label availability. This paper presents a unified fraud detection framework that combines temporal graph transformers, memory-augmented node representations, and multi-view contrastive pre-training. The proposed framework first converts transaction streams into temporal graphs using dataset-specific topology construction. It then learns transaction representations through edge encoding, gated temporal memory updates, graph-transformer attention with structural and temporal encodings, and self-supervised contrastive learning over augmented graph views. The learned encoder is subsequently fine-tuned with limited labeled data for binary fraud classification. We evaluate the method on three public financial datasets: CreditCard, PaySim, and Elliptic Bitcoin. These datasets cover feature-similarity transaction graphs, account-level transaction graphs, and real directed Bitcoin payment-flow topology. The proposed model is compared with nine baselines, including classical machine learning models, static graph neural networks, and temporal graph learning methods. Experimental results show that the proposed model achieves 0.96 AUROC and 0.75 AUPRC on CreditCard, 0.92 AUROC and 0.58 AUPRC on PaySim, and 0.92 AUROC and 0.56 AUPRC on Elliptic. Under a strict 0.1% alert budget, it captures 75.3% and 68.4% of fraud cases on CreditCard and PaySim, respectively. Ablation, sensitivity, and efficiency analyses further show that contrastive pre-training, memory-based temporal encoding, and structural attention contribute to improved detection performance while maintaining practical runtime cost. These findings indicate that the proposed framework can support fraud detection across heterogeneous transaction domains and remains effective under real financial transaction topology.
+
+---
+
+## 31. [A Financial Engineering Framework for Cryptocurrency Portfolio Optimization Based on a Four-Stage Intelligent Decision-Making](<https://doi.org/10.5829/ije.2027.40.06c.12>)
 
 - 作者：B. Adabi Firouzjaee
 - 发表日期：2027-01-01
@@ -422,7 +436,21 @@ This paper presents a four-stage intelligent decision-making framework for crypt
 
 ---
 
-## 31. [Legal and Criminological Analysis of Cryptocurrencies in the Iranian Legal System](<https://doi.org/10.61838/kman.lsda.488>)
+## 32. [Graceful Revocation: QoS-Safe Cryptographic Authorization Maintenance for Decentralized Sports Streaming](<https://doi.org/10.32604/cmc.2026.091302>)
+
+- 作者：Liangyu Lin; Li Feng; Lin Huang
+- 发表日期：2027-01-01
+- 引用次数：0
+- DOI：https://doi.org/10.32604/cmc.2026.091302
+- [打开 PDF](<https://www.techscience.com/cmc/online/detail/29228/TSP_CMC_91302.pdf>)
+
+**摘要：**
+
+Delivering commercial live sports over decentralized infrastructure requires highly scalable authorization maintenance to handle massive, dynamic audiences. While recent state-driven cryptographic architectures successfully eliminate provider-side communication bottlenecks, they inherently shift the computational burden to client devices, exposing a critical real-time quality-of-service (QoS) vulnerability. Existing schemes suffer from a temporal-obligation mismatch: by rigidly synchronizing advance-known contractual expirations with unpredictable, zero-deferral immediate revocations, they concentrate cryptographic workloads, which can exceed the client’s playback budget during mass audience churn. To resolve this, we propose Graceful Revocation, a novel decentralized authorization architecture that decouples expiration-related maintenance from contractual cutoff enforcement. By decoupling maintenance execution from strict authorization boundaries, our architecture integrates a dual-path cryptographic mechanism to proactively shift the processing of predictable expirations ahead of their cutoffs. Concurrently, a feasibility-guided scheduling policy probabilistically reserves real-time capacity for stochastic revocations, dynamically smoothing massive maintenance workloads into safe time slots. Theoretical analysis establishes a probabilistic QoS bound under the stated workload and capacity assumptions, while evaluations under a common client-cost profile demonstrate lower modeled peak authorization latency than that of the compared strategies. The proposed architecture preserves exact contractual cutoffs, supports zero-deferral immediate revocation for viewers remaining on the live-state path, and maintains steady-state provider-side scalability.
+
+---
+
+## 33. [Legal and Criminological Analysis of Cryptocurrencies in the Iranian Legal System](<https://doi.org/10.61838/kman.lsda.488>)
 
 - 作者：Amir Hossein Mohammadi; Farhad Mirzaei; Yasin Saeedi
 - 发表日期：2027-01-01
@@ -436,7 +464,7 @@ The emergence of blockchain technology and cryptocurrencies constitutes one of t
 
 ---
 
-## 32. [Legal Requirements in the Policymaking of the Islamic Republic of Iran in Confronting the Phenomenon of Global Cryptocurrencies](<https://doi.org/10.61838/kman.lsda.509>)
+## 34. [Legal Requirements in the Policymaking of the Islamic Republic of Iran in Confronting the Phenomenon of Global Cryptocurrencies](<https://doi.org/10.61838/kman.lsda.509>)
 
 - 作者：Mohammad Mahdi Khosravi; Mohammad Hossein Soheili
 - 发表日期：2027-01-01
@@ -450,7 +478,7 @@ Global cryptocurrencies are among the most significant and challenging products 
 
 ---
 
-## 33. [Criminal Culpability for Malware Attacks: A Comparative Study of Intent, Harm and Penal Responses in the United States, China and Iran](<https://www.journalisslp.com/index.php/isslp/article/view/594>)
+## 35. [Criminal Culpability for Malware Attacks: A Comparative Study of Intent, Harm and Penal Responses in the United States, China and Iran](<https://www.journalisslp.com/index.php/isslp/article/view/594>)
 
 - 作者：Tahereh Momenzadeh; Mehdi Shabanzadeh
 - 发表日期：2027-01-01
@@ -463,7 +491,7 @@ Multiple empirical studies indicate the exponential and alarming growth of malwa
 
 ---
 
-## 34. [When Communication Becomes Infrastructure: Signaling in Institutionally Fragile Markets](<https://aisel.aisnet.org/itd_forthcoming/37>)
+## 36. [When Communication Becomes Infrastructure: Signaling in Institutionally Fragile Markets](<https://aisel.aisnet.org/itd_forthcoming/37>)
 
 - 作者：Nohyoon Seong; Kanghyun Cho; Kihwan Nam
 - 发表日期：2027-01-01
@@ -476,7 +504,7 @@ For organizations with limited access to formal financial institutions, Initial 
 
 ---
 
-## 35. [Exploring the Interconnections and Risk Evaluation of G7 Banking Sector Indices: New Insights from a Rolling-Window Quantile VAR Approach](<https://doi.org/10.47654/v31y2027i1p100-146>)
+## 37. [Exploring the Interconnections and Risk Evaluation of G7 Banking Sector Indices: New Insights from a Rolling-Window Quantile VAR Approach](<https://doi.org/10.47654/v31y2027i1p100-146>)
 
 - 作者：Dirin Mchirgui; Salha Ben Salem
 - 发表日期：2027-01-01
@@ -490,7 +518,7 @@ Purpose: This study examines how return shocks are transmitted among the banking
 
 ---
 
-## 36. [Artificial Intelligence for Blockchain Transaction Anomaly Detection: A Critical Review of Models, Benchmarks, and Evaluation Evidence](<https://doi.org/10.21608/djis.2026.553018.1033>)
+## 38. [Artificial Intelligence for Blockchain Transaction Anomaly Detection: A Critical Review of Models, Benchmarks, and Evaluation Evidence](<https://doi.org/10.21608/djis.2026.553018.1033>)
 
 - 作者：Mohamed Hossam Elmasry; Eman M. G. Younis; Abdelmgeid Amin Ali; Eman O. Eldawy
 - 发表日期：2027-01-01
@@ -503,7 +531,7 @@ Blockchain transaction monitoring increasingly uses artificial intelligence to f
 
 ---
 
-## 37. [OCULTAÇÃO PATRIMONIAL E CRIPTOATIVOS: LIMITES DA EXECUÇÃO CIVIL DIANTE DA AUTOCUSTÓDIA](<https://doi.org/10.5281/zenodo.25246386>)
+## 39. [OCULTAÇÃO PATRIMONIAL E CRIPTOATIVOS: LIMITES DA EXECUÇÃO CIVIL DIANTE DA AUTOCUSTÓDIA](<https://doi.org/10.5281/zenodo.25246386>)
 
 - 作者：Reginaldo Beserra de LIMA FILHO; Stefanny Fernandez BATHE
 - 发表日期：2027-01-01
@@ -517,7 +545,7 @@ As cryptoassets consolidate their role as a store of value and a means of paymen
 
 ---
 
-## 38. [Blockchain-Based Authentication and Access Control for Secure Cloud Computing Infrastructure](<https://doi.org/10.71465/csb229>)
+## 40. [Blockchain-Based Authentication and Access Control for Secure Cloud Computing Infrastructure](<https://doi.org/10.71465/csb229>)
 
 - 作者：Adrian Weller
 - 发表日期：2026-12-31
@@ -531,7 +559,7 @@ Cloud computing concentrates valuable workloads behind identity services, admini
 
 ---
 
-## 39. [FedChain-BiGRU: An AI-driven Federated Deep Learning Framework for IoMT Intrusion Detection](<https://doi.org/10.22266/ijies2026.1231.67>)
+## 41. [FedChain-BiGRU: An AI-driven Federated Deep Learning Framework for IoMT Intrusion Detection](<https://doi.org/10.22266/ijies2026.1231.67>)
 
 - 作者：Amina Atiya Dawood; Balasem Allawi Hussain; Tahseen Ali Wotaifi; Hasanain Ali Al Essa
 - 发表日期：2026-12-31
@@ -545,7 +573,7 @@ Internet of Medical Things (IoMT) setups have changed remote patient tracking an
 
 ---
 
-## 40. [RedFlow: A Secure Blood Supply Ecosystem with Decentralized Donor Verification and Traceability](<https://doi.org/10.22214/ijraset.2026.86058>)
+## 42. [RedFlow: A Secure Blood Supply Ecosystem with Decentralized Donor Verification and Traceability](<https://doi.org/10.22214/ijraset.2026.86058>)
 
 - 作者：Prajwal K. L.; Mounesh H.; Sania Nadaf; Sanjay Y. P.; Lakshmi K C
 - 发表日期：2026-12-31
@@ -559,7 +587,7 @@ Safe, traceable, and clinically compliant human whole blood supply chains remain
 
 ---
 
-## 41. [DIGITAL PAYMENT USE AND PERCEIVED ENVIRONMENTAL BENEFITS AMONG HOUSEHOLDS IN A TOURISM-ORIENTED MOUNTAIN ECONOMY: A CASE STUDY OF SIKKIM, EASTERN HIMALAYA, INDIA](<https://doi.org/10.30892/gtg.68470-1951>)
+## 43. [DIGITAL PAYMENT USE AND PERCEIVED ENVIRONMENTAL BENEFITS AMONG HOUSEHOLDS IN A TOURISM-ORIENTED MOUNTAIN ECONOMY: A CASE STUDY OF SIKKIM, EASTERN HIMALAYA, INDIA](<https://doi.org/10.30892/gtg.68470-1951>)
 
 - 作者：Kvetoslava Matlovičová; Santosh Sharma; Keshar Psd. SHARMA; Prabuddh Kumar Mishra; Aparna RAI
 - 发表日期：2026-12-31
@@ -573,7 +601,7 @@ Digital payment systems are increasingly embedded in tourism-oriented mountain e
 
 ---
 
-## 42. [AI-Powered Decentralized Cyber Threat Intelligence Network Using Blockchain and Explainable AI](<https://doi.org/10.22214/ijraset.2026.86051>)
+## 44. [AI-Powered Decentralized Cyber Threat Intelligence Network Using Blockchain and Explainable AI](<https://doi.org/10.22214/ijraset.2026.86051>)
 
 - 作者：M Vaishnavi; Punitha M; Sinchana Hegde; B Vihas
 - 发表日期：2026-12-31
@@ -587,7 +615,7 @@ The increasing complexity of cyber threats, including phishing, malware distribu
 
 ---
 
-## 43. [Exploring the Contribution of Cryptocurrency Adoption to Financial Deepening in Nigeria: An Empirical Analysis of Transaction Activity, User Engagement, and Digital Connectivity](<https://doi.org/10.26710/jbsee.v12i4.4157>)
+## 45. [Exploring the Contribution of Cryptocurrency Adoption to Financial Deepening in Nigeria: An Empirical Analysis of Transaction Activity, User Engagement, and Digital Connectivity](<https://doi.org/10.26710/jbsee.v12i4.4157>)
 
 - 作者：Moses OLORUNSOLA
 - 发表日期：2026-12-31
@@ -601,7 +629,7 @@ Purpose: This study examines the effect of cryptocurrency adoption on financial 
 
 ---
 
-## 44. [Blockchain-Based Fake Product Detection and Verification System Using QR Code](<https://doi.org/10.22214/ijraset.2026.86174>)
+## 46. [Blockchain-Based Fake Product Detection and Verification System Using QR Code](<https://doi.org/10.22214/ijraset.2026.86174>)
 
 - 作者：Mrs. Suvarna S. Wakchaure; Sangram Vilas Chaudhari; Makrand Sandeep Sonawane; Suraj Raosaheb Binnar
 - 发表日期：2026-12-31
@@ -615,7 +643,7 @@ Counterfeit goods such as medicines, electronics, cosmetics and spare parts are 
 
 ---
 
-## 45. [Blockchain adoption for logistics flow management in science and technology park (STP): a structural equation modelling approach](<https://doi.org/10.22306/al.v13i4.835>)
+## 47. [Blockchain adoption for logistics flow management in science and technology park (STP): a structural equation modelling approach](<https://doi.org/10.22306/al.v13i4.835>)
 
 - 作者：Agung Hari Sasongko; Rizal Syarief; Nurul Taufiqu Rochman; Siti Amanah
 - 发表日期：2026-12-31
@@ -629,7 +657,20 @@ This study examines the role of organizational factors, perceived ease of use, a
 
 ---
 
-## 46. [Digital Rupee Adoption: Blockchain’s Role in India’s Central Bank Digital Currency](<https://doi.org/10.70122/jbst.v1i1.4>)
+## 48. [Predictive Causality among Bitcoin, Gold, and the BIST100 Index](<https://doi.org/10.5281/zenodo.25517872>)
+
+- 作者：MERT YALÇIN
+- 发表日期：2026-12-31
+- 引用次数：0
+- DOI：https://doi.org/10.5281/zenodo.25517872
+
+**摘要：**
+
+The aim of this study is to examine the short-term causal relationships among Bitcoin, gold, and the BIST100 index using daily data from 1 March 2024 to 27 February 2026. This study employs the correlation test, the unit root tests, the lag length selection criteria, the autocorrelation (LM) test, the Vector Autoregression (VAR) model, the Granger causality test, the Forecast Error Variance Decomposition (FEVD) test and the Rolling Window Granger Causality Test. The results reveal a unidirectional causal relationship from Bitcoin to BIST100. However, no unidirectional causal relationship from BIST100 to Bitcoin is detected. Furthermore, gold does not show a causal relationship with Bitcoin or BIST100. By the Forecast Error Variance Decomposition test, it is shown that the magnitude of the causal relationship from Bitcoin to BIST100 is limited. By the rolling window Granger causality test, the causal relationship from Bitcoin to BIST100 was found to be significant at 5% level in the windows whose last observation was in the timeframe between March and August 2025. The test also revealed that the other causal relationships were either temporary or insignificant.
+
+---
+
+## 49. [Digital Rupee Adoption: Blockchain’s Role in India’s Central Bank Digital Currency](<https://doi.org/10.70122/jbst.v1i1.4>)
 
 - 作者：Asha Sharma; Anurag Mishra
 - 发表日期：2026-12-30
@@ -643,7 +684,7 @@ India's Central Bank Digital Currency (CBDC), the digital rupee (e₹), was intr
 
 ---
 
-## 47. [The Application of Fintech in Banking and Finance: An Integrated Machine Learning and Bibliometric Review and Future Research Agenda](<https://doi.org/10.65072/jeid.v1i1.4>)
+## 50. [The Application of Fintech in Banking and Finance: An Integrated Machine Learning and Bibliometric Review and Future Research Agenda](<https://doi.org/10.65072/jeid.v1i1.4>)
 
 - 作者：Muhammad Ali; Syeda Atiya Zainab
 - 发表日期：2026-12-30
@@ -657,7 +698,7 @@ This study presents an integrated machine learning and bibliometric review of th
 
 ---
 
-## 48. [Fintech and Financial Inclusion: An Integrated Machine Learning and Bibliometric Review and Future Research Agenda](<https://doi.org/10.65072/jeid.v1i1.5>)
+## 51. [Fintech and Financial Inclusion: An Integrated Machine Learning and Bibliometric Review and Future Research Agenda](<https://doi.org/10.65072/jeid.v1i1.5>)
 
 - 作者：Sobia Arooj; Faryal Fida
 - 发表日期：2026-12-30
@@ -671,7 +712,7 @@ This study presents a systematic review of fintech and financial inclusion for 2
 
 ---
 
-## 49. [Deep Learning Based Medical Diagnosis Within a Blockchain-Secured Health Information System](<https://doi.org/10.58346/jowua.2026.i4.006>)
+## 52. [Deep Learning Based Medical Diagnosis Within a Blockchain-Secured Health Information System](<https://doi.org/10.58346/jowua.2026.i4.006>)
 
 - 作者：G. Kanimozhi; M. Prakash; N. Senthil Madasamy; D. Elisabeth Susan; Bharati B. Pannyagol; N. Suresh Kumar
 - 发表日期：2026-12-30
@@ -685,7 +726,7 @@ The security, privacy, and integrity of patients' medical information have emerg
 
 ---
 
-## 50. [A Blockchain-Enabled Secure Framework for Transparent Supply Chain Management and Information Sharing](<https://doi.org/10.58346/jowua.2026.i4.004>)
+## 53. [A Blockchain-Enabled Secure Framework for Transparent Supply Chain Management and Information Sharing](<https://doi.org/10.58346/jowua.2026.i4.004>)
 
 - 作者：Chennaiah Kate; Deepak Kumar; Purude Vaishali Narayanrao; Shivanadhuni Spandana; Padma N Joshi; Ravi N.Ch.
 - 发表日期：2026-12-30
@@ -699,7 +740,7 @@ The SCM network faces a number of issues related to transparency, integrity, tra
 
 ---
 
-## 51. [Determinan Pendapatan Bersih Perusahaan Teknologi di Bursa Efek Indonesia: Analisis Fundamental Untuk Keputusan Investasi](<https://doi.org/10.58477/ebima.v5i2.578>)
+## 54. [Determinan Pendapatan Bersih Perusahaan Teknologi di Bursa Efek Indonesia: Analisis Fundamental Untuk Keputusan Investasi](<https://doi.org/10.58477/ebima.v5i2.578>)
 
 - 作者：Maulana Fajar
 - 发表日期：2026-12-30
@@ -713,7 +754,7 @@ This study examines the fundamental financial performance of technology companie
 
 ---
 
-## 52. [Blockchain-Based Medical Image Security: A Systematic Review, Bibliometric Analysis, and Open Research Agenda](<https://doi.org/10.58346/jowua.2026.i4.234>)
+## 55. [Blockchain-Based Medical Image Security: A Systematic Review, Bibliometric Analysis, and Open Research Agenda](<https://doi.org/10.58346/jowua.2026.i4.234>)
 
 - 作者：S. Sindhu; R Raja; S Regina
 - 发表日期：2026-12-30
@@ -727,7 +768,7 @@ Background: The increasing adoption of digitised medical record databases, high-
 
 ---
 
-## 53. [Hybrid Machine Learning–QUBO–Quantum Optimization Framework for Energy-Efficient Automotive HVAC Control Under Tropical Conditions](<https://doi.org/10.58346/jowua.2026.i4.289>)
+## 56. [Hybrid Machine Learning–QUBO–Quantum Optimization Framework for Energy-Efficient Automotive HVAC Control Under Tropical Conditions](<https://doi.org/10.58346/jowua.2026.i4.289>)
 
 - 作者：T.V. Manohar; Mohammed Mujeer Ulla
 - 发表日期：2026-12-30
@@ -741,7 +782,7 @@ The energy-efficient auxiliary systems have become more critical as energy use i
 
 ---
 
-## 54. [Perspectives: Why is Blockchain not Successful (Yet?)](<https://doi.org/10.2139/ssrn.7397798>)
+## 57. [Perspectives: Why is Blockchain not Successful (Yet?)](<https://doi.org/10.2139/ssrn.7397798>)
 
 - 作者：Nikhil Varma
 - 发表日期：2026-12-29
@@ -754,10 +795,23 @@ OpenAlex 暂未提供摘要。
 
 ---
 
-## 55. [Journal of the European Mathematical Society](<https://doi.org/10.4171/jems>)
+## 58. [업비트 원화마켓 가상자산의 시간대 효과: 오전 8시 상승과 9시 하락, 그리고 "새벽 급등 후 9시 붕괴" 가설의 검증 (보완판)](<https://doi.org/10.5281/zenodo.25547291>)
+
+- 作者：Moogeon Lee
+- 发表日期：2026-12-23
+- 引用次数：0
+- DOI：https://doi.org/10.5281/zenodo.25547291
+
+**摘要：**
+
+Revised working paper (v2.0, 23 December 2026) — Korean and English editions, appendix data and verification script. \[한국어\]업비트 원화마켓에 상장된 298개 종목(스테이블코인 제외)의 1시간봉 1,536개(2026.10.20~12.23)를 이용해 시간대별 수익률·거래대금·변동성을 분석하였다. 일원분산분석 F(23,1512)=1.73, p=0.017로 시간대별 평균 수익률이 모두 같다는 귀무가설은 5%에서 기각되었고, 가장 뚜렷한 모양은 오전 8시대 상승(+0.124%, t=2.01) 뒤 9시대(−0.150%)·10시대(−0.183%) 하락이었다. 오전 9시(KST)에는 하루 거래대금의 8.5%와 최대 변동성이 집중되었다(업비트 일봉 전환 시각, 해외 무기한 선물 펀딩비 정산 시각). “새벽에 많이 오른 종목이 9시에 더 크게 무너진다”는 가설은 지지되지 않았다. Bonferroni 및 Benjamini–Hochberg FDR 보정으로는 어느 시간대도 5% 수준에서 유의하지 않았고, 8시대 상승분은 왕복 수수료 0.10%를 차감하면 0.024%p가 남는다. 약 두 달·하락장 표본의 탐색적 결과다. \[English\] Using 1,536 hourly candles (20 Oct–23 Dec 2026) for 298 KRW-quoted tokens on Upbit, we test for time-of-day regularities in returns, trading value and volatility. Equality of hourly mean returns is rejected (F(23,1512)=1.73, p=0.017). The clearest pattern is a rise at 8 a.m. KST (+0.124%) followed by declines at 9 a.m. (−0.150%) and 10 a.m. (−0.183%). 9 a.m. KST coincides with Upbit’s daily-candle reset and global perpetual-futures funding at 00:00 UTC and concentrates 8.5% of daily trading value. The practitioner claim that overnight winners crash harder at 9 a.m. is not supported. No hour survives Bonferroni or 5% Benjamini–Hochberg FDR correction (minimum q=0.172); the 8 a.m. rise barely exceeds the 0.10% round-trip fee. Results are exploratory given the short bearish sample. Files: Korean revised edition (PDF, DOCX), English revised edition (PDF, DOCX), appendix spreadsheet (XLSX), verification script (verify\_appendix.py), verification summary (TXT), and the 1,536 hourly BTC candles re-downloaded from Upbit’s public API (JSON) for the Bitcoin-column re-check. Author: Moogeon Lee (이무건), ORCID 0009-0001-2835-341X, AIFP Corporate Management Consulting / Korea Cyber University. AI-use disclosure is included in the manuscript: generative AI (Anthropic Claude) was used for the initial draft, code and figures, and an AI assistant (Pickle) for verification, literature and the English edition; AI tools are not authors and the author is responsible for all content. License: CC BY 4.0. No publication fee (Zenodo free deposit). Keywords: cryptocurrency; Upbit; time-of-day effect; intraday seasonality; retail investors; funding rate; multiple testing; Kimchi premium; JEL G12; JEL G14.
+
+---
+
+## 59. [Journal of the European Mathematical Society](<https://doi.org/10.4171/jems>)
 
 - 作者：European Mathematical Society
-- 发表日期：2026-12-21
+- 发表日期：2026-12-22
 - 引用次数：79
 - DOI：https://doi.org/10.4171/jems
 
@@ -767,7 +821,497 @@ L'Istituto per le Applicazioni del Calcolo "Mauro Picone" (IAC) si appresta nel 
 
 ---
 
-## 56. [Engineering Semiotic Democracy](<https://doi.org/10.25148/lawrev.21.2.9>)
+## 60. [Do Popular Day-Trading Strategies Work](<https://doi.org/10.5281/zenodo.25508780>)
+
+- 作者：Taylor-Casamayor
+- 发表日期：2026-12-22
+- 引用次数：0
+- DOI：https://doi.org/10.5281/zenodo.25508780
+- [打开 PDF](<https://zenodo.org/records/25508781/files/Do%20Popular%20Day-Trading%20Strategies%20Work.pdf>)
+
+**摘要：**
+
+I tested popular day trading strategies by coding the strategies into python and put them into a back tester with real data. My tested strategies ranged from ICT, strategies from TikTok and YouTube traders, strategies described in trading related books, free trading bots, strategies from an online “encyclopedia of day trading strategies”, TradingView indicators and strategies described in academic papers. In total I tested around 3 million variations of these strategies on 1 minute Nasdaq futures data from September 2011 to September 2026. Almost all of the strategies I tested made losses once you take trading costs into account. I pre-registered all of my tests. To control for getting lucky with my sample I developed strategies using data from 2011-2020 and tested them on data from 2021-2026. I also compared the performance of each strategy to 200 randomly generated versions of itself that determined whether to buy or sell using a coin flip. Strategies that involve trading against recent moves or at particular price levels, as well as those with a high percentage of winning trades all made losses net of costs. The handful of strategies that did make money net of costs were all variations on the same theme: after the Nasdaq makes an unusually large move away from where it opened the day relative to its typical moves it tends to continue moving in the same direction. One such momentum strategy from an academic paper made around $15 per trade on a micro contract in both samples and was the only strategy to survive all of my tests.
+
+---
+
+## 61. [RAQAMLI MAKONDA FUQAROLARNING MULK HUQUQLARINI TA’MINLAŞNING KONSTITUTSIYAVIY KAFOLATLARI: MUAMMOLAR VA YEÇIMLAR](<https://cyberleninka.ru/article/n/raqamli-makonda-fuqarolarning-mulk-huquqlarini-ta-minla-ning-konstitutsiyaviy-kafolatlari-muammolar-va-ye-imlar>)
+
+- 作者：Isanov Xolmurod
+- 发表日期：2026-12-22
+- 引用次数：0
+- DOI：https://doi.org/10.24412/cl-37519-2026-4-26-32
+- [打开 PDF](<https://cyberleninka.ru/article/n/raqamli-makonda-fuqarolarning-mulk-huquqlarini-ta-minla-ning-konstitutsiyaviy-kafolatlari-muammolar-va-ye-imlar/pdf>)
+
+**摘要：**
+
+TA'MINLAŞNING KONSTITUTSIYAVIY KAFOLATLARI: MUAMMOLAR VA YEÇIMLAR Hozirgi davrda iqtisodiyotning raqamlaşuvi mol-mulk tuşunçasi, uning şakli va mazmuniga özgarişlarni olib kirdi. Fuqarolarga tegişli bölgan mol-mulkning ma'lum bir qismini bank kartalari va elektron hamyonlardagi pul mablağlari, kripto-aktivlar, onlayn platformalardagi akkauntlar, sotib olingan raqamli kontent, domen nomlari va ijodiy mahsulotlar taşkil etmoqda. Uşbu ob'yektlar moddiy aşyo bölmasa-da, lekin ular iqtisodiy qiymatga ega va egalari bor. Şu bilan birga, uşbu ob'yektlarni raqamli makonda öğirlaş, noqonuniy bloklaş va yöqotiş xavf-xatarlari ham mavjud. Özbekiston Respublikasi Konstitutsiyasi har kimning mulkdor böliş huquqini, mulk daxlsizligi va meros huquqining qonun bilan kafolatlanişini (41-modda), intellektual mulkning qonun bilan muhofaza qilinişini (53-modda) va xususiy mulkning daxlsizligini, mulkdorni qonunda nazarda tutilgan hollar va tartibdan boşqaça tarzda mulkidan mahrum etiş mumkin emasligini (65-modda) belgilaydi. Şuningdek, Konstitutsiya har kimning huquq va erkinliklari sud orqali himoya qilinişini (55-modda) kafolatlaydi 1 . Biroq, bugungi kunda Konstitutsiyada belgilab berilgan mazkur huquqiy kafolatlar raqamli makonda qanday ta'minlanişi masalasi oçiqligiça qolmoqda. Ma'lumotlarga köra, Özbekistonda keyingi beş yil mobaynida kiber-firibgarlik 68 barobar ösib, fuqarolarning 1,9 trillion söm pul mablağlari öğirlangan 2 . Bunday vaziyat raqamli makon fuqarolarning mulkiy huquqlari buziladigan asosiy maydonga aylanib borayotganligini körsatmoqda. Şu bilan birga, raqamli makon kompyuter texnologiyalari, internet va dasturiy ta'minot yordamida yaratilgan
+
+---
+
+## 62. [El código BONUS2027 reduce el coste de las comisiones en OKX](<https://doi.org/10.5281/zenodo.25542259>)
+
+- 作者：Daniel R. Mercer
+- 发表日期：2026-12-22
+- 引用次数：0
+- DOI：https://doi.org/10.5281/zenodo.25542259
+
+**摘要：**
+
+El código de referido BONUS2027 ofrece un descuento del 20% sobre las comisiones pagadas por operaciones al contado y futuros en OKX. Este código debe introducirse obligatoriamente durante la creación de la cuenta, en el campo designado para ello. A continuación, este artículo desglosa el proceso paso a paso para garantizar que el beneficio se active correctamente, analizando el impacto real en los costes operativos y aclarando qué servicios quedan excluidos de esta ventaja. ¿Qué es exactamente el código BONUS2027? La mecánica es sencilla pero requiere precisión administrativa. Al aplicar este código de invitación, el usuario asegura un descuento del 20% en las tarifas de trading aplicables. Esto significa que si la comisión base es de 0,10%, el usuario pagará únicamente el 80% de esa cantidad efectiva, o lo que es lo mismo, recibirá un reembolso equivalente al 20% de la cuota pagada. Es crucial entender que este beneficio está ligado a la actividad de mercado y no a la inacción de la cuenta. Para quienes buscan optimizar sus márgenes desde el primer día, comprender la naturaleza de este descuento es el primer paso. No altera la estructura de niveles VIP ni otorga privilegios especiales de acceso anticipado; simplemente ajusta el precio final de la ejecución de órdenes dentro de los productos elegibles. La claridad aquí es fundamental para evitar malentendidos sobre cómo se perciben los ahorros en el estado de cuenta mensual. Dónde y cuándo introducir el código de referido La mayoría de los errores relacionados con la activación de beneficios promocionales surgen por una mala gestión del momento de registro. El campo 'Referral code (optional)' aparece en la interfaz de creación de cuenta, justo antes de confirmar el envío de datos personales. Una vez completado este formulario, la vinculación entre la nueva cuenta y el código BONUS2027 queda sellada o descartada definitivamente. Es un hecho técnico e inalterable que el código no puede añadirse después de que la cuenta haya sido creada. No existen opciones posteriores en el menú de configuración para insertar un identificador promocional retrospectivo. Por tanto, la atención durante el proceso de alta es la única garantía de éxito. Si el campo se deja vacío, la cuenta funcionará bajo las tarifas estándar sin ninguna posibilidad de corrección futura mediante este método específico. Checklist visual antes de confirmar el registro Para asegurar que no se omite este paso crítico, se recomienda seguir una lista de verificación mental o física antes de pulsar el botón de crear cuenta: Seguir estos pasos elimina la incertidumbre. La simplicidad del proceso radica en la disciplina del usuario. Un error tipográfico mínimo podría resultar en la pérdida del beneficio, aunque el sistema suele aceptar variaciones menores, la precisión absoluta es la mejor práctica financiera. Impacto económico en las comisiones de spot y futuros El ahorro generado por el descuento del 20% no es uniforme para todas las transacciones. Su efecto depende directamente del volumen negociado y del tipo de orden ejecutada. Las comisiones en OKX varían según el nivel de usuario y el producto financiero utilizado. Para ilustrar esto, consideremos los estándares habituales para un usuario de nivel regular. En el mercado al contado (spot), las tasas típicas son de 0,10% para compradores (taker) y 0,08% para vendedores (maker). En futuros, las estructuras suelen ser ligeramente diferentes, con 0,05% para takers y 0,02% para makers. Aplicar el descuento del 20% a estas cifras reduce el costo efectivo significativamente a largo plazo. Por ejemplo, si un trader realiza un volumen mensual de 50.000 USDT en operaciones spot como taker, pagaría 50 USDT en comisiones mensuales sin el descuento. Con la aplicación del código, ese costo baja a 40 USDT mensuales. Anualmente, esto representa un ahorro de 120 USDT solo en ese segmento. Aunque parezca modesto para pequeños volúmenes, la acumulación en cuentas activas con mayor liquidez hace que la diferencia sea sustancial para la rentabilidad neta. Ejemplo de cálculo detallado Para visualizar mejor el beneficio, desglosemos el escenario anterior en números concretos: Volumen mensual estimado: 50.000 USDT. Tasa estándar spot taker: 0,10%. Costo sin descuento: 50 USDT/mes. Descuento aplicado: 20% sobre el costo pagado. Costo con descuento: 40 USDT/mes. Ahorro mensual: 10 USDT. Ahorro anual total: 120 USDT. Este cálculo demuestra que el beneficio es lineal respecto al volumen. A mayor actividad, mayor es el retorno absoluto del código. Sin embargo, es vital recordar que estos valores son referencias basadas en condiciones regulares y pueden fluctuar según cambios en la política de precios de la plataforma. Exclusiones importantes: Convert y Buy/Sell No todos los servicios ofrecidos por la plataforma están cubiertos por el programa de descuentos. Esta distinción es crítica para gestionar las expectativas del usuario. El beneficio del 20% se aplica exclusivamente a las comisiones generadas por el trading activo en mercados spot y de futuros. Las funcionalidades denominadas 'Buy/Sell' (Comprar/Vender) y 'Convert' (Conversión) operan bajo estructuras tarifarias distintas. En muchos casos, estas herramientas incluyen el spread dentro de la cotización mostrada o aplican tarifas fijas que no están sujetas a rebates por referido. Por lo tanto, realizar una conversión rápida de una moneda estable a Bitcoin mediante la función 'Convert' no generará ningún reembolso asociado al código BONUS2027. Asimismo, el uso de estas funciones simplificadas no consume el límite de ahorro ni afecta negativamente la acumulación de puntos para niveles VIP. Simplemente, quedan fuera del ámbito de aplicación de la promoción. Los traders que utilizan intensivamente estas herramientas deben considerar que sus costos serán los estándar publicados en la página de fees de la sección correspondiente, sin modificación alguna derivada del código promocional. Cómo verificar la activación del beneficio Una vez completado el registro, la tranquilidad viene dada por la confirmación explícita dentro de la interfaz de usuario. OKX proporciona una sección dedicada a gestionar los perks de invitación. Para comprobar si el código ha quedado vinculado correctamente, el usuario debe navegar hasta el menú principal y seleccionar la opción 'Rewards' (Recompensas). Dentro de este apartado, existe una subsección llamada 'Invite perks' (Perks de invitación). Aquí se muestra el estado actual del vínculo con el código. Si la tasa de rebate indicada es del 20%, la activación fue exitosa. Por el contrario, si aparece un 0%, significa que el código no se registró correctamente durante la creación de la cuenta. Esta verificación inmediata es esencial. Detectar un error en los primeros minutos permite tomar conciencia de la situación, aunque lamentablemente no exista una solución técnica directa para corregirlo retroactivamente. La transparencia de la plataforma al mostrar esta información ayuda al usuario a mantener control sobre sus costos operativos reales. Estructura de niveles VIP y el rol del código Existe una confusión común entre los descuentos por referido y los beneficios por volumen de negociación. El código BONUS2027 no altera la clasificación del usuario en el sistema de niveles VIP. Los niveles VIP se determinan por el volumen de trading y las tenencias de activos específicos, lo cual desbloquea tarifas base más bajas. Si un usuario alcanza el nivel VIP 1, por ejemplo, sus comisiones base disminuirán automáticamente. El descuento del 20% del referido se aplicará entonces sobre esas nuevas tarifas reducidas, o sobre las tarifas estándar si no se ha alcanzado ningún nivel VIP superior. En resumen, el código actúa como un multiplicador constante sobre la tarifa vigente, independientemente del estatus jerárquico del cuenta. Esto implica que el beneficio es acumulativo. Un trader de alto volumen que ya goza de tarifas preferenciales gracias a su nivel VIP obtendrá igualmente el 20% de descuento adicional sobre sus pagos. No hay conflicto ni exclusividad entre ambos sistemas; coexisten para ofrecer una optimización progresiva de los costos. Condiciones regionales y actualización de términos Los programas de referidos y las estructuras de comisiones no son estáticos. Las políticas de OKX pueden variar dependiendo de la jurisdicción desde la cual opera el usuario. Ciertas regiones pueden tener restricciones específicas sobre qué productos son elegibles para el descuento o pueden existir diferencias en los porcentajes aplicables debido a normativas locales. La estabilidad del beneficio está condicionada a la vigencia del programa. Mientras las reglas del juego permitan el funcionamiento de los códigos de referido con este porcentaje, el ahorro se mantendrá. Pero en finanzas, la cautela ante los cambios regulatorios y comerciales es siempre una buena práctica. Consideraciones de riesgo y transparencia Antes de proceder con cualquier acción financiera, es imperativo reconocer la naturaleza de los activos involucrados. El trading de criptomonedas conlleva riesgos significativos de pérdida de capital. La volatilidad del mercado puede superar ampliamente cualquier ahorro obtenido en comisiones. El descuento del 20% reduce el costo de entrada y salida, pero no protege contra movimientos adversos del precio. Este contenido incluye enlaces de afiliados. La inclusión del código BONUS2027 y el enlace de registro implica que el autor puede recibir una comisión de referencia basada en la actividad del usuario registrado. Es importante aclarar que esto no incrementa los costos para el lector; el descuento se aplica de manera idéntica independientemente de quién refiera la cuenta. La transparencia busca informar al consumidor sobre el modelo de negocio detrás de la recomendación, permitiendo una decisión consciente. No se debe interpretar este análisis como asesoramiento financiero personal
+
+---
+
+## 63. [Validation-first measurement of resilience in illicit data economies: a controlled study with a negative-result ledger on public data](<https://doi.org/10.21203/rs.3.rs-11407032/v1>)
+
+- 作者：Ziying Xue; Yongjin Chen; Songze Zhu
+- 发表日期：2026-12-22
+- 引用次数：0
+- DOI：https://doi.org/10.21203/rs.3.rs-11407032/v1
+
+**摘要：**
+
+Background. Enforcement repeatedly disrupts illicit data-trading ecosystems, yet whether they absorb a shock and resume function is rarely measured under controls able to reject it. Methods. We state a validation-first protocol: every quantity must survive a control capable of falsifying it. We apply it to the social, financial and infrastructure layers of an illicit data economy, from public archives (the AlphaBay archive, the Elliptic++ Bitcoin graph, the Abuse.ch URLhaus and ThreatFox feeds). Seven controlled analyses share one rule. Results. Infrastructure is churn-dominant: median online lifetime is 1.36 days, yet 13.88% of darkened hosts return within one day against a 2.24% matched floor (6.2×). Displacement after the November 2019 Cryptonia–Cannazon shutdown is directional (+10.5 percentage points on Apollon; +0.0 on Empire, unmeasurable) but bounded, not estimated. The illicit financial subgraph is peripheral: removing all 14,266 illicit-labelled addresses (1.734%) leaves the giant component at 98.88%. Conclusions. Of six resilience metrics, none passes all three validity gates. A negative-result ledger records that temporal-graph prediction fails four independent instrument checks through a feature-side separability trap, partially repaired by de-leakage.
+
+---
+
+## 64. [Acurácia sem vantagem econômica: anatomia de um previsor LSTM auditado contra o passeio aleatório](<https://doi.org/10.5281/zenodo.25532921>)
+
+- 作者：Carlos Ulisses Flores
+- 发表日期：2026-12-22
+- 引用次数：0
+- DOI：https://doi.org/10.5281/zenodo.25532921
+
+**摘要：**
+
+Audita-se um caso próprio: uma rede de memória de curto e longo prazo (LSTM) com dados de Bitcoin e Microsoft de 2014 a 2021, com previsões fora da amostra de abril/2019 a julho/2021 (Flores, 2025). Na Parte I, a reexecução mostra erros originais medidos em valores normalizados (mínimo e máximo do treino). Nessa unidade o Bitcoin erra menos que a Microsoft em 16 de 20 retreinos (diferença média de −1,46 ponto, p = ,007); em preço, em 9 de 20, sem diferença média detectável (p = ,26), e em 7 dos 16 a ordem se inverte. Sob mesma amostra e escalonador, os MAPE arquivados mantêm o Bitcoin abaixo em preço. Contra a referência ingênua, que repete o último preço, o erro percentual absoluto médio (MAPE) da rede é de 3 a 11 vezes o dela, conforme ativo e semente; a long-short executada tem Sharpe estatisticamente indistinguível de zero, e a long-cash, sem vantagem demonstrada sobre comprar e manter. Na Parte II, um protocolo fixado antes das previsões amplia o exame a 56 séries de câmbio e de criptoativos: a rede de nível perde da referência em todas, e nenhum dos outros seis previsores a supera no teste principal. A unidade normalizada multiplica o erro percentual da referência, na mediana, por 12, 22 e 1,7 (câmbio contra real e euro, criptoativos) e inverte a ordem de preço em 944 de 1.540 pares de séries. Erro baixo em unidade sem referente econômico nem referência trivial não evidencia capacidade de previsão. Abstract. This paper audits one of the author's own cases: a Long Short-Term Memory (LSTM) network applied to daily Bitcoin and Microsoft data from 2014 to 2021, with out-of-sample forecasts from April 2019 to July 2021 (Flores, 2025). In Part I, re-execution shows original errors measured on values normalized (training minimum and maximum). There Bitcoin has the lower error in 16 of 20 retrainings (mean difference −1.46 points, p = .007); in price, in 9 of 20, with no detectable mean difference (p = .26), and in 7 of the 16 the order reverses. Under the same sample and scaler, the archived MAPEs keep Bitcoin below Microsoft in price. Against the naive reference, which repeats the previous price, the network's MAPE is about 3 to 11 times the reference's, by asset and seed; the executed long-short strategy's Sharpe ratio is statistically indistinguishable from zero, and long-cash shows no demonstrated edge over buy-and-hold. In Part II, a protocol fixed before the forecasts extends the test to 56 exchange-rate and crypto-asset series: the level network loses to the reference in all of them, and none of the other six forecasters beats it in the main test. At the median, the normalized unit multiplies the naive reference's percentage error by 12, 22 and 1.7 (exchange rates against real and euro, crypto-assets), and reverses the price order in 944 of 1,540 series pairs. A low error in a unit with no economic referent or trivial reference is not evidence of forecasting ability.
+
+---
+
+## 65. [Uobičajene pogreške pri registraciji s referalnim kodom BONUS2027 za OKX i kako ih izbjeći](<https://doi.org/10.5281/zenodo.25542079>)
+
+- 作者：Daniel R. Mercer
+- 发表日期：2026-12-22
+- 引用次数：0
+- DOI：https://doi.org/10.5281/zenodo.25542079
+
+**摘要：**
+
+Zamislite situaciju koju susreću mnogi početnici. Korisnik želi uštedjeti na troškovima trgovanja pa odlazi na stranicu za registraciju, ali zbog žurbe ili nepoznavanja sučelja propusti ključni korak. Umjesto da ukuđe OKX promotivni kod u predviđeno polje, on jednostavno klikne gumb za potvrdu. Nakon što je račun aktiviran, korisnik shvati da mu naknade nisu smanjene te pokušava kontaktirati podršku tražeći rješenje. Nažalost, tehnički sustav ne dopušta vezivanje koda preporuke nakon završetka procesa registracije. Ova specifična situacija ilustrira zašto je poznavanje točnog postupka nužno za ostvarivanje zakonski predviđenih olakšica. Cilj ovog vodiča je detaljno razjasniti mehanizam funkcioniranja popusta, identificirati najčešće greške koje dovode do gubitka prava na rebate te ponuditi jasna uputstva za ispravnu provjeru statusa. Važno je naglasiti da se radi o standardnoj industrijskoj praksi gdje se uvjeti programa primjenjuju sve dok su aktualni prema važećim pravilima burze, bez ikakvih skrivenih zamki ili dodatnih uvjeta koji nisu eksplicitno navedeni. Što točno donosi kod BONUS2027? Kod BONUS2027 funkcionira kao alat za optimizaciju troškova trgovanja. Njegova osnovna svrha je smanjenje iznosa koji trader plaća burzi za izvršene naloge. Popust od 20% primjenjuje se automatski na bazu naknada za spot i futures tržišta. Ključna karakteristika ovog rebata je njegova univerzalnost unutar kategorija trgovanja; pokriva kako maker naloge (one koji nude likvidnost), tako i taker naloge (one koji uzimaju likvidnost). To znači da strategija trgovanja ne utječe na sposobnost ostvarivanja uštede, sve dok se radi o standardnim trgovačkim parovima. Važno je razumjeti što ovaj kod ne obuhvaća. Naknada se ne obračunava niti refundira za usluge Buy/Sell (kupnja/prodaja fiat valutama putem kartice ili bankovnog transfera) te za funkciju Convert (instant konverzija između kriptovaluta). Također, korištenje koda ne mijenja VIP tier korisnika. Status vip razine određuje se isključivo volumenom trgovanja i držanjem imovine, a ne prisutnošću referalnog identifikatora. Stoga, ako ste visoki volumen trader, vaš postojeći status ostaje netaknut, dok će vam ukupni troškovi biti smanjeni za dogovoreni postotak. Tko može koristiti ovu pogodnost? Ova mogućnost dostupna je svim novim korisnicima koji se registriraju putem linka s kodom. Nema ograničenja po regijama koja bi spriječila aktivaciju koda, pod uvjetom da je burza dostupna u zemlji stanovanja korisnika. Čitatelji bi uvijek trebali provjeriti trenutne uvjete programa i stope naknada u svojoj regiji, budući da regulatorni okvir može varirati, iako sam princip rebata ostaje konzistentan. Gdje se nalazi polje za unos koda? Jedna od najčešćih zabuna nastaje zbog dizajna sučelja. Polje za unos nije uvijek istaknuto crvenom bojom ili velikim fontom. Ono se nalazi u formi za registraciju, obično ispod polja za unos lozinke ili email adrese. Naziv tog polja na engleskom jeziku je 'Referral code (optional)'. Budući da je opcionalno, neki korisnici ga ignoriraju misleći da je riječ o marketinškom triku ili da će sustav automatski detektirati preporuku kroz cookies. To nije slučaj. Sustav zahtijeva eksplicitni unos alfanumeričke kombinacije BONUS2027. Ako koristite mobilnu aplikaciju, polje se može nalaziti u naprednijim postavkama forme za registraciju ili zahtijevati skroliranje prema dnu ekrana prije nego što se pojavi gumb 'Registriraj se'. Na desktop verziji, polje je obično vidljivo odmah. Preporučuje se kopiranje koda umjesto ručnog tipkanja kako bi se izbjegle tipfelerove, kao što je zamjena broja nula slovom O ili slične greške. Jednom kada je kod unesen, potrebno je provjeriti prikazuje li se potvrda uspješnog validiranja prije slanja zahtjeva za kreiranje računa. Najčešće pogreške pri registraciji Analiza korisničkih zahtjeva pokazuje da većina problema proizlazi iz nekoliko ponavljajućih scenarija. Razumijevanje ovih obrazaca pomaže u njihovu izbjegavanju. Propuštanje unosa koda u polju 'Referral code (optional)' jer korisnik vjeruje da je veza uspostavljena putem kolačića preglednika. Pogrešno tipkanje koda, npr. unošenje malih slova umjesto velikih ili zamjena brojeva sličnim znakovima, što rezultira odbijanjem validacije. Korištenje stare ili nevažeće poveznice koja ne prenosi parametar koda na stranicu za registraciju, pa je polje prazno ili onemogućeno. Pokušaj dodavanja koda nakon što je račun već kreiran, što tehnički nije moguće bez brisanja profila i ponovne registracije. Zbrka između vrsta usluga, očekujući da će popust vrijediti i za Buy/Sell transakcije koje su isključene iz rebata. Kako provjeriti je li kod uspješno povezan? Nakon što ste kreirali račun, postoji jednostavan način da potvrdite status veze. Ne trebate čekati mjesec dana da biste vidjeli prvi mjesečni izvještaj o naknadama. Sustav omogućuje direktnu inspekciju u korisničkom dashboardu. Prvo, morate pronaći sekciju koja se zove Rewards (Nagrade). Unutar te sekcije, tražite podsekciju Invite perks (Prednosti pozivanja). Ovo su engleski nazivi sučelja koji su standardizirani na globalnoj razini, ali lokalizirana objašnjenja mogu varirati ovisno o jezičnim postavkama. U hrvatskom prevodu, to bi moglo biti prevedeno kao "Nagrade" i "Prednosti poziva", no ključno je prepoznati kontekstualno mjesto u izborniku. Unutar stranice Invite perks, prikazuje se trenutni postotak rebata. Ako vidite brojku 0%, to je jasan indikator da kod BONUS2027 nije povezan s vašim računom. Ispravna veza rezultirat će prikazom broja 20%. Ova provjera treba biti izvršena odmah nakon registracije. Ako je rezultat 0%, ne pokušavajte kontaktirati podršku tražeći ručno dodavanje, jer politika burze ne dopušta retroaktivne promjene. Jedino rješenje u tom slučaju je brisanje trenutnog računa (ako nema sredstava) i ponovna registracija s ispravno unesenim kodom, što je dugotrajan i nepotreban postupak ako se preventivno djeluje. Što učiniti ako je stopa 0%? Ako ste provjerili sučelje i vidite 0%, to znači da proces registracije nije uključio referalni element. To je činjenica koju treba prihvatiti mirno. Nema tajnih procedura ni posebnih zahtjeva koji mogu promijeniti ovaj status. Programi za popuste vezani su uz trenutak nastanka ugovornog odnosa između korisnika i platforme. Svaka naknadna intervencija kršila bi integritet sustava praćenja performansi partnera. Stoga, fokus treba biti na budućim akcijama, a ne na ispravljanju prošlosti koja je tehnološki zaključana. Konkretan primjer uštede na mjesečnom volumenu Da bi apstraktni postotak bio jasniji, analizirat ćemo realan scenarij trgovanja. Uzmiimo prosječnog aktivnog tradera koji ostvari mjesečni volumen spot trgovanja kao taker (onaj koji uzima likvidnost) u iznosu od 50.000 USDT. Prema standardnim tarifama za Regular level (osnovna razina), stopa naknade za spot taker iznosi 0.10%. Izračun osnovne naknade je sljedeći: 50.000 USDT \* 0.0010 = 50 USDT mjesečno. Godišnji trošak bez rebata iznosi 600 USDT. Sada primijenimo efekt koda BONUS2027 koji daje 20% popusta. Novi efektivni trošak postaje: 50 USDT \* 0.80 = 40 USDT mjesečno. Godišnji trošak s rebatim iznosi 480 USDT. Razlika, odnosno godišnja ušteda, iznosi 120 USDT. Iako ovo možda ne zvuči kao ogroman iznos za vrlo velike institucije, za individualnog tradera to predstavlja značajan povrat ulaganja koji se akumulira kroz godine. Za futures tržište, gdje su stope drugačije (maker 0.02%, taker 0.05%), princip ostaje isti. Popust se primjenjuje na bazu, bez obzira na apsolutni iznos naknade. Važno je napomenuti da su navedene stope primjeri za regular level korisnike i da se mogu razlikovati ovisno o VIP statusu, ali postotak popusta od 20% ostaje konstantan na primjenjivu bazu naknade. Brojčani koraci za ispravnu registraciju Proces registracije može se sažeti u logičan niz koraka koji minimizira rizik od pogreške. Slijedite ove smjernice redom: Otvorite službenu stranicu za registraciju koristeći ispravnu poveznicu koja sadrži parametre koda, kao što je ona dostupna ovdje: link za registraciju. U formi za unos podataka pronađite polje označeno kao 'Referral code (optional)' i pažljivo unesite kod BONUS2027, provjeravajući svaki znak. Popunite ostala obavezna polja (email, lozinka) i potvrdite da ste pročitali uvjete korištenja, zatim kliknite na gumb za kreiranje računa. Nakon uspješne prijave, navigirajte do sekcije Rewards (Nagrade) u glavnom izborniku korisničkog sučelja. Odaberite podizbornik Invite perks (Prednosti pozivanja) i vizualno potvrdite da je navedena stopa rebata 20%, a ne 0%. Ovaj protokol osigurava da je svaki aspekt veze verificiran prije nego što se počne s trgovanjem. Ako bilo koji korak ne daje očekivani rezultat, proces treba ponoviti od početka na čistoj sesiji preglednika. Specifične nijanse oko Buy/Sell i Convert usluga Česta zabluda je da popust vrijedi na sve aktivnosti na platformi. To nije točno. Funkcionalnosti Buy/Sell često koriste druge modele naknada, uključujući spreadove i provizije plaćanja, koje nisu dio standardnog trading fee schedule-a koji pokriva referalni kod. Isto vrijedi za Convert, koji je namijenjen instant razmjeni i ima vlastitu strukturu cijena. Rebat se strogo definira kao discount on paid trading fees for spot and futures trading orders. Dakle, ako trgujete parom BTC/USDT na spotu ili ETH/USDT perpetual futuresu, vi ste unutar opsega. Ako kupujete Bitcoin debitnom karticom ili konvertirate USDT u USDC putem instant servisa, vi ste izvan opsega. Razumijevanje ove distinkcije sprječava frustracije kada korisnici vide da im neki troškovi nisu smanjeni. Transparentnost je ključna; program ne obećava universal coverage, već specificiran scope. Utjecaj na VIP tier sustav Postoji zabrinutost kod profesionalnih tradera da će korištenje promotivnog koda nekako deklasirati njihov račun ili utjecati na napredovanje kroz VIP rangove. Ništa takvo ne događa se. VIP tier je determiniran objektivnim metrikama volumena i holdinga. Rebat je fi
+
+---
+
+## 66. [Cod de recomandare BONUS2027 pentru OKX și reducerea la comisioane](<https://doi.org/10.5281/zenodo.25518611>)
+
+- 作者：Daniel R. Mercer
+- 发表日期：2026-12-22
+- 引用次数：0
+- DOI：https://doi.org/10.5281/zenodo.25518611
+
+**摘要：**
+
+Codul de recomandare BONUS2027 este o secvență alfanumerică ce oferă un beneficiu concret, anume o reducere de 20% din comisioanele plătite pentru tranzacționarea spot și futures. Acest cod trebuie introdus obligatoriu în câmpul "Referral code (optional)" în momentul creării contului nou pe platforma OKX. Ce este exact un rebate la comisioanele de trading? Un rebate, sau rambursare parțială a taxei, reprezintă o sumă care vă este returnată sau deductibilă din comisionul total plătit către platformă pentru fiecare ordin executat. Spre deosebire de alte forme de asistență financiară care pot apărea o singură dată, un rebate este legat indisolubil de activitatea dvs. de trading. Cu cât tranzacționați mai mult, cu atât economisiți mai mult din punct de vedere absolut, dar rata procentuală rămâne constantă. În contextul OKX, codul BONUS2027 aplică o reducere de 20% asupra comisioanelor plătite pentru ordonările maker și taker, atât pe piața spot (cumpărare/vânzare de criptomonede) cât și pe piața futures (contracte derivate). Este important de reținut că această reducere nu modifică nivelul VIP al contului. Nivelul VIP continuă să fie calculat în funcție de volumul total de trading și de soldul portofoliului, iar discount-ul se aplică peste tariful standard aferent nivelului dvs. actual. Cum se manifestă practic acest avantaj? Să luăm un exemplu concret bazat pe ratele standard pentru un utilizator de nivel Regular. Comisionul spot taker este de 0.10%. Comisionul spot maker este de 0.08%. Comisionul futures maker este de 0.02%. Comisionul futures taker este de 0.05%. Dacă realizați un volum lunar de 50.000 USDT în tranzacții spot de tip taker, fără codul de invitație, ați plăti 50 USDT comisioane. Cu codul BONUS2027, reduceți această sumă cu 20%, ajungând la 40 USDT. Pe parcursul unui an, diferența este de 120 USDT. Această sumă rămâne în buzunarul traderului, reducând pragul de rentabilitate al strategiilor sale. Unde se introduce codul de recomandare? Procesul de înregistrare este critic. Există un singur moment în care codul poate fi asociat contului: la crearea profilului. Nu există nicio procedură de recuperare sau adăugare ulterioară a codului după ce contul a fost generat. De aceea, atenția la detalii este esențială. Iată pașii corecți pentru a asigura link-ul: Accesați pagina de creare a contului nou pe platformă. Completați datele personale cerute (email, număr de telefon, etc.). Identificați câmpul etichetat Referral code (optional). Introduceți exact secvența BONUS2027. Finalizați procesul de validare și confirmare a email-ului. Cum verificați dacă reducerea este activă? După finalizarea înregistrării, mulți utilizatori se întreabă cum pot confirma că sistemul a luat act de codul promoțional. Verificarea nu se face prin trimiterea unei solicitări către suportul tehnic, ci printr-o explorare autonomă a meniurilor de setări. Platforma pune la dispoziție o zonă dedicată statutului programelor de parteneriat. Trebuie să navigați spre secțiunea Rewards din panoul principal al contului. În interiorul acestei secțiuni, căutați sub-secțiunea numită Invite perks. Aici veți găsi un indicator numeric care arată rata de rebate atribuită contului dvs. Dacă vedeți "0%", înseamnă că codul nu a fost legat corect de contul dumneavoastră. Dacă vedeți "20%", atunci mecanismul este activ și va începe să se aplice la primele tranzacții eligibile. Interfața și terminologia Este vital să cunoașteți denumirile exacte ale elementelor de meniu pentru a evita pierderea timpului în căutări inutile. Termenii utilizați sunt în engleză în interfața globală, dar funcționalitatea este universală: Rewards: Zona generală pentru beneficii și programe de loialitate. Invite perks: Pagina specifică pentru statutul codurilor de recomandare. Referral code (optional): Câmpul din formularul de signup. Utilizatorii trebuie să știe că aceste nume pot apărea în engleză indiferent de limba selectată pentru restul aplicației, fiind termeni tehnici stabili. Ce tranzacții beneficiază de discount? Nu toate serviciile oferite de exchange sunt incluse în structura de rebate. Reducerea de 20% se aplică strict comisioanelor de trading generate prin ordine plasate în registrul de tranzacționare (order book). Aceasta include atât piața spot, unde cumpărați și vindeți active reale, cât și piața futures, unde tranzacționați contracte derivate. Totuși, există excepții clare și bine definite. Serviciile de conversie instantanee, precum Buy/Sell (achiziție directă cu cardul sau transfer bancar) și Convert (schimb rapid între două active fără expunerea la piața deschisă), nu sunt acoperite de acest rebate. Comisioanele pentru aceste servicii sunt calculate diferit și includ de obicei spread-uri variabile sau taxe fixe de procesare a plății, care nu sunt afectate de codul de invitație. De asemenea, retragerile de fonduri și depunerile de crypto nu intră în sfera de aplicare a reducerii. Rebate-ul este exclusiv un instrument de optimizare a costurilor de execuție a ordinilor de trading. Înțelegerea acestei distincții ajută traderii să își planifice strategia de costuri: dacă tranzacționați frecvent prin intermediul registrului de ordine, beneficiul este semnificativ; dacă folosiți exclusiv funcțiile de conversie rapidă, impactul codului asupra costurilor dvs. totale este neglijabil. Impactul asupra statutului VIP Un aspect frecvent greșit interpretat este relația dintre rebate și ierarhia VIP. Multe platforme de trading recompensează volumul mare de tranzacționare cu reduceri progresive de comisioane. Utilizatorii se tem uneori că acceptarea unui cod promoțional ar putea "contamina" sau îngheța avansarea lor în rangurile VIP. Faptul este simplu: codul BONUS2027 nu schimbă nivelul VIP. Nivelul dvs. VIP este determinat de volumul total de trading realizat și de cantitatea de token-uri de platformă deținute. Dacă atingeți criteriile pentru un anumit nivel VIP, veți primi reducerile standard asociate acelui nivel. Codul de recomandare oferă o reducere suplimentară de 20% peste acele tarife VIP deja reduse. Sau, în cazul utilizatorilor Regular, oferă o reducere de 20% față de tariful standard. Această independență a mecanismelor asigură transparența. Nu există penalizări ascunse. Traderii de volum mare vor continua să beneficieze de scalele de reducere VIP, plus avantajul inițial al codului. Cei care abia încep vor avea un cost de intrare ușor mai mic decât media pieței, fără a bloca potențialul lor de creștere viitoare. Situații în care codul nu funcționează Există câteva scenarii tehnice în care reducerea nu va fi vizibilă în contul Invite perks, chiar dacă utilizatorul crede că a făcut totul corect. Primul și cel mai comun este introducerea codului după crearea contului. Sistemul nu permite editarea câmpului referral post-signup. Dacă ați uitat să introduceți codul, contul va rămâne cu rata de rebate 0%. Al doilea scenariu este utilizarea unor funcții neeligibile. Dacă verificați statistica rebate-ului imediat după ce ați folosit doar funcția Buy/Sell cu cardul bancar, veți vedea o valoare de 0$ sau 0% economisit, deoarece acele tranzacții nu sunt incluse în calcul. Trebuie să executați măcar o tranzacție spot sau futures prin order book pentru ca sistemul să genereze date relevante pentru verificarea reducerii. Analiza cost-beneficiu pentru traderii activi Pentru a evalua dacă merită efortul de a urmări riguros procedura de înregistrare, trebuie privit imaginea de ansamblu a cheltuielilor anuale. Un trader mediu care efectuează 100 de tranzacții pe lună, cu un volum total de 20.000 USDT, plătește aproximativ 20 USDT comisioane standard (la 0.10%). Cu rebate-ul de 20%, plătește 16 USDT. Economisirea anuală este de 48 USDT. Poate părea puțin, dar compusă pe o perioadă lungă și combinată cu volume mai mari, suma devine relevantă. Platformele de trading competitive oferă adesea diverse metode de a reduce costurile, dar claritatea unui cod fix, verificabil, este superioară unor scheme complexe de puncte de fidelitate care se expiră. Codul BONUS2027 rămâne valid pentru comisioanele eligibile atâta timp cât termenii programului sunt în vigoare. Riscuri și responsabilitatea utilizatorului Este imperativ să subliniem că obținerea unui rebate nu elimină riscurile inerente pieței criptomonedelor. Tranzacționarea spot și futures implică volatilitate extremă, lichiditate variabilă și posibilitatea pierderii totale a capitalului investit. Un discount la comisioane nu vă protejează de o mișcare adversă a prețului. De fapt, un cost de tranzacționare mai mic poate încuraja over-trading-ul (tranzacționarea excesivă), o eroare comportamentală comună care duce adesea la pierderi acumulate. Avertisment privind afiliația: Link-ul furnizat în acest articol și codul BONUS2027 sunt parte dintr-un program de afiliere/recomandare. Autorul poate primi un comision din partea platformei pentru utilizatorii care se înregistrează prin acest canal. Acest lucru nu generează niciun cost suplimentar pentru dumneavoastră, tarifele fiind identice cu cele standard, iar reducerea este aplicată conform termenilor publicați. Întrebări frecvente (FAQ) Întrebare 1: Pot adăuga codul BONUS2027 dacă am creat deja un cont? Răspuns: Nu. Codul trebuie introdus în câmpul "Referral code (optional)" în momentul creării contului. După finalizarea înregistrării, sistemul nu permite modificarea acestui atribut. Întrebare 2: Unde văd dacă reducerea de 20% este activă? Răspuns: Navigați la Rewards și apoi la Invite perks. Acolo va fi afișat procentul de rebate legat de contul dvs. Dacă este 0%, codul nu este aplicat. Întrebare 3: Se aplică reducerea și la cumpărarea Bitcoin cu cardul bancar? Răspuns: Nu. Funcțiile Buy/Sell și Convert nu sunt eligibile pentru rebate. Reducerea se aplică doar comisioanelor de trading spot și futures executate prin order book. Întrebare 4: Modifică acest cod nivelul meu VIP? Răspuns: Nu. Nivelul VIP este determinat de volumul de trading
+
+---
+
+## 67. [Research on the Security Risks of Consortium Blockchain Systems Based on the Attack Tree Model](<https://doi.org/10.3991/itdaf.v4i4.63851>)
+
+- 作者：Yaowen Hu
+- 发表日期：2026-12-22
+- 引用次数：0
+- DOI：https://doi.org/10.3991/itdaf.v4i4.63851
+- [打开 PDF](<https://online-journals.org/index.php/iTDAF/article/download/63851/17597>)
+
+**摘要：**
+
+With the in-depth application of consortium blockchains in various industries, their risks are constantly emerging. This paper aims to study the security risks of consortium blockchains in the system. First, through reviewing references, this paper identifies seven primary-level risk indicators for consortium blockchains: (1) node security (NS) risks, (2) consensus mechanism (CM) risks, (3) smart contract risks (SC), (4) data privacy risks (DP), (5) network security risks (WS), (6) identity security risks (IS), and (7) governance mechanism risks (GM), as well as 20 secondary-level risk indicators. Then, the Analytic Hierarchy Process (AHP) is used to analyze the risk weights of each primary-level and secondary-level indicator. The attack tree model is employed to evaluate the risk probabilities of intermediate nodes and leaf nodes. Finally, the research results show that the system security risk score of the consortium blockchain is 0.1623, which is between low and relatively low. Among them, the attack probability of node failure is the highest, while that of the 51% attack (51A) is the lowest; the risk level of data leakage (DLK) is the highest, and the risk level of the 51A is the lowest. By constructing an attack tree model, this paper demonstrates various attack paths and means that attackers may adopt, providing ideas for building an active defense system for the system, and hopes to promote the safe and stable operation of consortium blockchains in the future.
+
+---
+
+## 68. [Digital attention and cryptocurrency markets in Türkiye: A Google Trends-based analysis of consumer behavior in e-commerce](<https://doi.org/10.31795/baunsobed.1687114>)
+
+- 作者：Gülmira Kerim
+- 发表日期：2026-12-22
+- 引用次数：0
+- DOI：https://doi.org/10.31795/baunsobed.1687114
+
+**摘要：**
+
+This study aims to examine the dynamic relationships between the e-commerce index (E\_COMMERC) obtained from Google Trends and Bitcoin (RBTC) and Ethereum (RETH) returns and to perform a comparative analysis of the volatility structures of crypto assets. The main purpose of the study is to analyze the causal connections between digital attention indicators and cryptocurrency markets and to provide practical implications for investors and policy makers. In the study, a two-stage analysis method was adopted using 106-week observation data for the period 2016-2025. In the first stage, the ARDL bound test was applied to determine the long-term relationship between the variables; in the second stage, the time-varying correlations between the series were analyzed through the Dynamic Conditional Correlation (DCC-GARCH) model. The ARDL model results reveal that there is a long-term and positive relationship between Bitcoin prices and consumer interest in e-commerce. However, the effect of this relationship is limited and its short-term effects are quite weak. Consumer interest does not respond instantly to changes in Bitcoin prices, but instead produces a long-term and delayed response. These findings provide important clues for researchers and policy makers who want to understand the relationship between cryptocurrency markets and consumer behavior. The findings reveal that there is a strong co-movement between Bitcoin and Ethereum returns, and this indicates that portfolio diversification opportunities may be limited. On the other hand, the fact that Google Trends data does not exhibit a significant and consistent relationship with crypto asset returns indicates that digital attention measurements should be supported by multiple data sources such as social media and blockchain-based data.
+
+---
+
+## 69. [Mã giới thiệu BONUS2027 trên sàn OKX hoạt động như thế nào với lệnh Maker và Taker?](<https://doi.org/10.5281/zenodo.25542096>)
+
+- 作者：Daniel R. Mercer
+- 发表日期：2026-12-22
+- 引用次数：0
+- DOI：https://doi.org/10.5281/zenodo.25542096
+
+**摘要：**
+
+Để hiểu rõ hơn về giá trị thực tế của mã này, hãy tưởng tượng một nhà đầu tư cá nhân đang giao dịch hàng ngày với khối lượng vừa phải. Họ thường xuyên đặt các lệnh chờ mua hoặc bán ở mức giá mong muốn (maker) hoặc sẵn sàng khớp lệnh ngay lập tức theo giá thị trường hiện tại (taker). Trong nhiều năm qua, những người dùng này có thể đã trả phí giao dịch đầy đủ mà không biết rằng chỉ cần một thao tác đơn giản khi đăng ký, họ có thể tiết kiệm một phần đáng kể chi phí vận hành danh mục đầu tư của mình. Việc phân biệt giữa phí maker và taker, cũng như cách mã giảm phí áp dụng lên chúng, là kiến thức nền tảng quan trọng giúp tối ưu hóa hiệu quả giao dịch. Tại sao mã BONUS2027 lại quan trọng đối với trader mới Nhiều người mới tham gia thị trường tiền điện tử thường tập trung vào việc chọn coin hay token nào để mua, nhưng lại bỏ qua yếu tố chi phí ẩn nằm trong mỗi giao dịch. Phí giao dịch không chỉ là con số nhỏ lẻ; khi cộng dồn qua hàng trăm hoặc hàng nghìn giao dịch trong một năm, nó trở thành một gánh nặng tài chính đáng kể. Mã giới thiệu BONUS2027 đóng vai trò như một công cụ kiểm soát chi phí cơ bản nhất. Nó không thay đổi cấu trúc phí gốc của sàn, cũng không nâng hạng VIP của bạn, nhưng nó trực tiếp cắt giảm 20% số tiền bạn phải trả cho sàn mỗi lần khớp lệnh. Sự khác biệt lớn nhất giữa việc có và không có mã này nằm ở tổng chi phí cuối cùng. Nếu bạn là một trader hoạt động tích cực, tỷ lệ tiết kiệm này sẽ ảnh hưởng trực tiếp đến lợi nhuận ròng. Đây là lý do tại sao việc đăng ký qua liên kết chứa mã được xem là bước chuẩn bị cần thiết trước khi bắt đầu bất kỳ chiến lược giao dịch nào. Phân biệt rõ ràng giữa Maker và Taker Trước khi đi sâu vào cách tính toán tiết kiệm, chúng ta cần làm rõ khái niệm Maker và Taker, vì đây là hai cơ chế cốt lõi định hình nên phí giao dịch trên các sàn order book như OKX. Lệnh Maker (Người tạo thanh khoản): Đây là các lệnh chờ mà bạn đặt vào sổ lệnh (order book) ở một mức giá chưa khớp ngay lập tức. Ví dụ, nếu giá Bitcoin hiện tại là 60.000 USDT, bạn đặt lệnh mua ở giá 59.800 USDT. Lệnh của bạn sẽ nằm chờ cho đến khi có ai đó sẵn sàng bán ở mức giá đó. Vì bạn đang "tạo" thêm thanh khoản cho thị trường bằng cách cung cấp một mức giá mua/bán cụ thể, sàn giao dịch thường thưởng cho bạn bằng mức phí thấp hơn. Lệnh Taker (Người lấy thanh khoản): Đây là các lệnh khớp ngay lập tức với các lệnh có sẵn trong sổ lệnh. Nếu bạn muốn mua Bitcoin ngay bây giờ ở giá 60.000 USDT, bạn sẽ chấp nhận mức giá tốt nhất hiện có từ những người bán. Hành động này "lấy đi" thanh khoản khỏi thị trường. Do đó, phí taker thường cao hơn phí maker. Hiểu rõ sự khác biệt này giúp bạn lựa chọn chiến lược đặt lệnh phù hợp với phong cách giao dịch và mức độ chấp nhận rủi ro về tốc độ khớp lệnh so với chi phí. Cách mã giảm phí hoạt động trên từng loại lệnh Một điểm quan trọng cần nhấn mạnh là mã BONUS2027 áp dụng đồng đều cho cả phí maker lẫn phí taker. Điều này có nghĩa là dù bạn chọn chiến lược giao dịch nào, ưu đãi 20% vẫn luôn tồn tại. Tuy nhiên, vì mức phí gốc của maker và taker khác nhau, giá trị tuyệt đối của số tiền bạn tiết kiệm được sẽ khác nhau. Hãy xem xét ví dụ cụ thể dựa trên mức phí tiêu chuẩn (Regular level) của OKX: Phí Spot Taker: 0.10% Phí Spot Maker: 0.08% Phí Futures Maker: 0.02% Phí Futures Taker: 0.05% Nếu bạn sử dụng mã khuyến mãi, mức phí thực tế bạn chịu sẽ được tính bằng cách lấy phí gốc trừ đi 20%. Dưới đây là bảng mô tả logic tính toán (dưới dạng văn bản để tuân thủ quy định): Với lệnh Spot Taker gốc 0.10%, sau khi áp dụng rebate 20%, bạn chỉ trả 0.08%. Với lệnh Spot Maker gốc 0.08%, sau khi áp dụng rebate 20%, bạn chỉ trả 0.064%. Với lệnh Futures Maker gốc 0.02%, sau khi áp dụng rebate 20%, bạn chỉ trả 0.016%. Với lệnh Futures Taker gốc 0.05%, sau khi áp dụng rebate 20%, bạn chỉ trả 0.04%. Như vậy, mặc dù tỷ lệ phần trăm giảm là giống nhau, nhưng việc áp dụng vào phí taker vốn dĩ cao hơn sẽ mang lại cảm giác "tiết kiệm" rõ rệt hơn về mặt con số tuyệt đối cho những giao dịch lớn. Đối với trader chuyên nghiệp sử dụng đòn bẩy cao trên futures, việc giảm phí từ 0.05% xuống còn 0.04% (taker) hoặc 0.02% xuống 0.016% (maker) có ý nghĩa sống còn đối với biên lợi nhuận mỏng. Quy trình nhập mã và xác minh quyền lợi Việc áp dụng mã không hề phức tạp, nhưng yêu cầu sự chính xác tuyệt đối về thời điểm. Bạn cần truy cập vào trang đăng ký và tìm kiếm trường nhập liệu có nhãn tiếng Anh là "Referral code (optional)". Hãy gõ chính xác chuỗi ký tự BONUS2027 vào ô này trước khi hoàn tất việc tạo mật khẩu và xác thực email/SMS. Sau khi đăng ký thành công, bạn nên dành vài phút để kiểm tra xem mã đã được liên kết đúng cách hay chưa. Hãy điều hướng đến mục Rewards trong hồ sơ người dùng của bạn, sau đó chọn tab Invite perks. Tại đây, hệ thống sẽ hiển thị trạng thái hiện tại của chương trình giới thiệu. Nếu thấy tỷ lệ rebate là 0%, điều đó có nghĩa là mã chưa được ghi nhận. Ngược lại, nếu thấy thông tin về 20% discount, bạn đã sẵn sàng bắt đầu giao dịch với chi phí tối ưu. Tính toán hiệu quả kinh tế qua ví dụ thực tế Để biến những con số phần trăm thành giá trị tiền tệ cụ thể, chúng ta hãy xây dựng một kịch bản giao dịch điển hình. Giả sử một trader thực hiện tổng khối lượng giao dịch spot taker là 50.000 USDT mỗi tháng. Đây là mức hoạt động trung bình, không quá ít cũng không quá nhiều, phổ biến ở nhiều nhà đầu tư cá nhân. Không có mã giảm phí: Tổng phí phải trả = 50.000 USDT \* 0.10% = 50 USDT/tháng. Tổng phí cả năm = 50 USDT \* 12 tháng = 600 USDT/năm. Có mã BONUS2027: Tỷ lệ phí mới = 0.10% - (20% của 0.10%) = 0.08%. Tổng phí phải trả = 50.000 USDT \* 0.08% = 40 USDT/tháng. Tổng phí cả năm = 40 USDT \* 12 tháng = 480 USDT/năm. Những lưu ý về phạm vi áp dụng Mặc dù mã giảm phí rất hữu ích, nhưng nó không bao trùm mọi sản phẩm trên sàn. Cụ thể, các giao dịch mua/bán trực tiếp (Buy/Sell) và chức năng chuyển đổi nhanh (Convert) không thuộc diện áp dụng rebate. Ưu đãi 20% chỉ dành cho các giao dịch diễn ra trên thị trường Spot (Giao ngay) và Futures (Hợp đồng tương lai), nơi mà cơ chế khớp lệnh maker/taker hoạt động. Ngoài ra, việc sử dụng mã giới thiệu không ảnh hưởng đến cấp độ VIP của tài khoản. Các quyền lợi về mức phí bậc thang (VIP fee tiers) vẫn được tính toán dựa trên khối lượng giao dịch và số lượng token nắm giữ theo quy định chung của sàn. Mã BONUS2027 hoạt động độc lập như một lớp giảm giá bổ sung trên mức phí cơ sở hiện hành của bạn. Câu hỏi thường gặp về mã giới thiệu OKX Dưới đây là những thắc mắc phổ biến nhất từ phía người dùng khi tiếp cận với mã khuyến mãi này. 1. Tôi có thể nhập mã BONUS2027 vào tài khoản cũ không? Không. Hệ thống chỉ cho phép nhập mã vào trường "Referral code (optional)" trong quá trình đăng ký mở tài khoản mới. Sau khi tài khoản đã được tạo và kích hoạt, không có phương thức kỹ thuật nào để chèn mã này vào hồ sơ. Đây là hạn chế cố định của nền tảng. 2. Mã này có hết hạn sau một khoảng thời gian nhất định không? Mã BONUS2027 không có ngày hết hạn cố định ghi trên phiếu. Quyền lợi giảm phí sẽ duy trì trên các phí giao dịch đủ điều kiện miễn là chương trình khuyến mãi hiện hành của OKX vẫn còn hiệu lực. Tuy nhiên, các điều khoản chương trình có thể thay đổi theo chính sách của sàn, vì vậy việc kiểm tra các điều khoản mới nhất trong khu vực của bạn là khuyến nghị chung cho mọi người dùng. 4. Làm sao để biết chắc chắn tôi đang nhận được mức phí giảm? Bạn có thể kiểm tra lịch sử giao dịch hoặc hóa đơn phí sau mỗi lần khớp lệnh. Ngoài ra, như đã đề cập, việc kiểm tra mục Rewards -> Invite perks là cách nhanh nhất để xác minh trạng thái liên kết mã. Nếu tỷ lệ hiển thị là 20%, hệ thống sẽ tự động trừ phí theo mức ưu đãi này mà không cần bạn thao tác thêm gì. Lời khuyên về quản lý rủi ro và tính minh bạch Thị trường tiền điện tử luôn tiềm ẩn những biến động mạnh và rủi ro mất vốn. Việc tiết kiệm phí giao dịch là một chiến lược phòng thủ tài chính thông minh, nhưng nó không bảo vệ bạn khỏi rủi ro thị trường. Trước khi quyết định mở tài khoản và sử dụng liên kết đăng ký kèm mã, hãy đảm bảo rằng bạn đã nghiên cứu kỹ lưỡng về sản phẩm, hiểu rõ cơ chế đòn bẩy nếu giao dịch futures, và chỉ đầu tư số tiền mà bạn chấp nhận có thể mất hoàn toàn. Cần lưu ý rằng mức phí và các chương trình khuyến mãi có thể khác nhau tùy theo khu vực pháp lý và thời điểm. Người dùng nên chủ động kiểm tra các biểu phí hiện hành và điều khoản chương trình trên website chính thức của OKX tại khu vực của mình để có thông tin cập nhật nhất. Cuối cùng, xin được đưa ra một tuyên bố minh bạch về mối quan hệ liên kết. Bài viết này chứa các liên kết giới thiệu. Khi bạn sử dụng mã BONUS2027 và đăng ký qua đường link này, tác giả bài viết có thể nhận được hoa hồng từ chương trình giới thiệu của sàn. Điều quan trọng là bạn không phải trả thêm bất kỳ khoản phí nào cho việc sử dụng mã; ngược lại, bạn còn được hưởng lợi ích giảm phí trực tiếp. Sự minh bạch này nhằm đảm bảo người đọc có thể đánh giá nội dung dựa trên thông tin khách quan và các dữ liệu thực tế đã được cung cấp ở trên.
+
+---
+
+## 70. [Bitcoin ATM Fees and State Consumer Protections, 2026 (Zavros Network)](<https://doi.org/10.5281/zenodo.25540861>)
+
+- 作者：Zavros Network
+- 发表日期：2026-12-22
+- 引用次数：0
+- DOI：https://doi.org/10.5281/zenodo.25540861
+
+**摘要：**
+
+Bitcoin ATM fee ranges (FinCEN, Kansas City Fed), online-exchange comparison, Zavros Network average ATM withdrawal fee from 414 ATMs (Dec 2025–Nov 2026), state daily limits, fee caps and refund figures, and New York's pending bill, as compiled in Zavros Network's December 2026 guide. No merchant-level or terminal-level data.
+
+---
+
+## 71. [Bitcoin coins and locks that name several keys, by size (v1.0)](<https://doi.org/10.5281/zenodo.25524971>)
+
+- 作者：The Economic Node
+- 发表日期：2026-12-22
+- 引用次数：0
+- DOI：https://doi.org/10.5281/zenodo.25524971
+
+**摘要：**
+
+On Bitcoin, mid-sized coins spent alone showed a lock naming several keys over four times as often as tiny ones in 2017–25; some may be hidden. The question: Do bigger Bitcoin coins more often have a lock that names several keys? What this does not show: A coin's size is not anyone's wealth, and its lock is not a measure of how safe it was. A newer coin type can hide a several-key lock, so the true share may be higher. We read the lock's setup, not the keys that signed, and we may miss one kind of lock. Period covered: 2013-01-01 to 2025-12-17. The full study, with its data (CC0, free to reuse), code (MIT license) and reviews, is at https://theeconomicnode.com/research/bitcoin-do-bigger-coins-more-often-show-multisig-locks/ Reviewed by AI models, which is not peer review; the reviews are published with the study. Technical terms and the exact measures are explained in the full study.
+
+---
+
+## 72. [P vs NP: a prediction that P = NP = PSPACE, with near-optimal algorithms](<https://doi.org/10.5281/zenodo.25518652>)
+
+- 作者：Eugene Sandugey
+- 发表日期：2026-12-22
+- 引用次数：0
+- DOI：https://doi.org/10.5281/zenodo.25518652
+
+**摘要：**
+
+A dated prediction in computational complexity by Eugene Sandugey, made under the Optimization Principle (optimizationprinciple.com). The full text of the current version (Revision 1) follows. The files below are the timestamped originals. This revises the first version, written on 2026-11-22, which is attached unchanged with its timestamp proof (Bitcoin block 977649). The principle The universe is built to optimize optimization: to keep getting better at getting better. A universe built this way contains no limit that does no work, because such a limit would only slow down every optimizer that runs into it. Some costs are unavoidable, and they stay. An algorithm must read the input it needs and write its answer, and the limits established by undecidability results and the time and space hierarchy theorems also stand: some problems cannot be solved by any algorithm, and sufficiently more time or memory does allow strictly more problems to be solved. Beyond those, four gaps in computational complexity would be limits that do no work, so none of them exists: the gap between what can be decided with polynomial memory and what can be decided in polynomial time; the gap between finding one solution and counting all of them; the gap between checking a solution and finding one; the gap between what ordinary computers and quantum computers can do efficiently. ("Polynomial" means bounded by a fixed power of the input's length.) The running times in the predictions below are upper bounds: the true cost may grow more slowly, never faster. Predictions P = PSPACE: every problem decidable in polynomial memory is decidable in deterministic polynomial time. Since each of the three classes below sits inside PSPACE, this brings three weaker predictions with it, and I make each of them even if 1 turns out false: 1a. P = PP: equivalently, for every NP verifier, the number of witnesses it accepts on each input can be computed exactly in deterministic polynomial time. 1b. P = NP: every problem with polynomial-size, polynomial-time-checkable solutions can be solved in deterministic polynomial time. 1c. P = BQP: whatever a quantum computer can decide in polynomial time with bounded error, an ordinary computer can decide in deterministic polynomial time. One deterministic algorithm decides 3-SAT (whether a list of clauses, each an OR of three true-or-false variables or their negations, can all be made true at once) and outputs a satisfying assignment whenever one exists, in O(L·polylog L) standard word-RAM operations (the steps of an idealized computer working on fixed-size words) on O(log L)-bit words, where L is the input length in bits. 2a. Prediction 2 holds with O(L) such operations. 2b. An algorithm that meets 2 has an implementation on buildable hardware that's as useful in practice as possible, meaning nobody can show a more practical one. One that only works in principle, or needs astronomically large constants or exponents, does not satisfy 2b. One deterministic algorithm multiplies two n × n matrices of O(log n)-bit integers in O(n²·polylog n) standard word-RAM operations on O(log n)-bit words. It follows from 2 by a technical reduction, and I predict it even if 2 fails. One deterministic algorithm sorts n w-bit integer keys in O(n) operations on a standard word RAM with w-bit words, for every w ≥ log n. This is the third gap again: a proposed sorted output, with its permutation of the input, can be checked in linear time. Not scored, but expected: the method will sum candidate computations compactly, so the unwanted ones cancel out in bulk. What would refute it A proof that any numbered or lettered prediction is false refutes that prediction, every prediction that implies it, and the principle. A proof of any prediction confirms it and every prediction it implies. Some results don't count against the principle unless they disprove a numbered or lettered prediction: the unavoidable costs named above, lower bounds that cover only some algorithms, and results that hold only for black-box access. There's no deadline. The principle says which way these questions go, not when. The files P-vs-NP-prediction-revision-1-2026-12-20.md: the text above, exactly as timestamped. The .pdf is the same text for easy reading. P-vs-NP-prediction-revision-1-2026-12-20.md.ots: its Bitcoin timestamp proof (OpenTimestamps). It proves this exact file existed by Bitcoin block 980909 (2026-12-20 10:14:44 UTC). P-vs-NP-prediction-first-version-2026-11-22.md: the first version, unchanged since 2026-11-22. Its proof (.ots) dates it to Bitcoin block 977649 (2026-11-26 07:45:56 UTC). SHA256-fingerprints.txt: the SHA-256 fingerprint of each version. To check a proof, put the .ots file next to its file and run ots verify <file>.ots (opentimestamps.org). This is the latest version as of 2026-12-20; improved revisions may follow as new versions of this record. At the date of this record the author knows of no public proof or refutation of P = NP.
+
+---
+
+## 73. [Реферальний код OKX BONUS2027 для знижки на комісії](<https://doi.org/10.5281/zenodo.25542090>)
+
+- 作者：Daniel R. Mercer
+- 发表日期：2026-12-22
+- 引用次数：0
+- DOI：https://doi.org/10.5281/zenodo.25542090
+
+**摘要：**
+
+Цей матеріал підготовлений як прозорий гід для тих, хто цінує чесність у фінансових рекомендаціях. Нижче ми детально розберемо механізм дії партнерських посилань, пояснимо, які вигоди отримує автор контенту, і чому це ніяк не впливає на ваші витрати. Також ми крок за кроком покажемо, як перевірити коректність прив'язки коду та навести реальні приклади розрахунку економії. Мета статті — дати вам інструменти для самостійної верифікації інформації, а не просто рекомендувати продукт. Як працюють партнерські програми та звідки беруться знижки Багато трейдерів ставляться з обережністю до будь-яких «кодів знижки», побоюючись прихованих умов. Важливо розуміти базову економічну модель біржі. OKX, як і інші великі торговельні майданчики, витрачає значні бюджети на маркетинг та залучення нових користувачів. Замість того, щоб платити рекламним агентствам за показ банерів, біржа виділяє частину своєї маржі від торгових комісій на партнерські виплати. Коли ви використовуєте спеціальне посилання для реєстрації, система автоматично активує партнерську угоду. Для біржі це вигідно, бо вона отримує лояльного клієнта. Для автора контенту це означає отримання винагороди. Але ключовий момент для вас полягає в тому, що частина цієї винагороди повертається у вигляді знижки на ваші комісії. Таким чином, ви не платите більше за торгівлю, ніж звичайний користувач без коду; навпаки, ваша ставка нижча. Чому біржі готові ділитися прибутком Торговельна активність є основним джерелом доходу криптобіржі. Чим більше об'ємів генерують користувачі, тим стабільнішим є дохід платформи. Тому стимулювання початківців та досвідчених трейдерів через зниження бар'єру входу (комісій) є стратегічно правильним рішенням. Це не благодійність, а бізнес-модель, де всі сторони отримують свою частку: біржа — обсяги, партнер — комісію, трейдер — економію. Що саме дає код BONUS2027 і на що він не поширюється Давайте чітко окреслимо межі дії цього інструменту. Код BONUS2027 забезпечує знижку 20% на сплачені торгові комісії. Ця пільга охоплює два основні ринки: Спот (спот-торгівля). Ф'ючерси (ф'ючерсна торгівля). Знижка діє однаково для ордерів типу maker (маркетмейкер) та taker (тейкер). Однак важливо пам'ятати про винятки, які часто стають причиною непорозумінь. Винятки та обмеження знижки Репейт не застосовується до операцій купівлі/продажу криптовалюти за фіат або через функцію Convert (конвертер). Якщо ви просто міняєте один актив на інший у внутрішньому конвертері біржі, знижка не діє. Також варто знати, що використання реферального коду не змінює ваш VIP-рівень. Ваш статус залишається таким, яким визначений вашим торговим об'ємом та балансом. Код лише зменшує суму, яку ви фактично сплачуєте з уже нарахованої комісії. Покрокова інструкція: як правильно зареєструватися з кодом Найчастіша помилка користувачів — спроба додати код пізніше. Технічно це неможливо. Система прив'язує партнерський статус виключно в момент створення профілю. Ось алгоритм дій, який гарантує активацію знижки: Перейдіть на офіційну сторінку реєстрації за рекомендованим посиланням. Заповніть обов'язкові поля: електронну пошту або номер телефону. Знайдіть поле з назвою «Referral code (optional)». В українській локалізації воно може бути відображено як «Код запрошення» або «Промокод». Введіть туди рядок BONUS2027. Створіть пароль та прийміть умови використання сервісу. Підтвердіть реєстрацію через код з SMS або email. Якщо ви пропустили пункт 3, жодна підтримка чи технічний фахівець не зможе вручну додати код до вже існуючого акаунта. Це незмінне правило архітектури системи безпеки та фінансового обліку біржі. Чому поле має бути заповнено саме там Поле «Referral code (optional)» є системним тригером. Воно повідомляє серверу, що цей новий акаунт належить до певної партнерської мережі. Без цього тригера акаунт створюється як стандартний, із повною базовою ставкою комісій. Тому уважність на етапі введення персональних даних є критично важливою. Де перевірити статус знижки після реєстрації Приклад розрахунку економії для спотової торгівлі Абстрактні проценти складно сприймати на слух. Давайте порахуємо реальні гроші на типовому сценарії. Розглянемо користувача рівня Regular (базовий тариф без високих обсягів). Припустимо, ваш місячний об'єм спотової торгівлі за ордерами taker становить 50,000 USDT. Базова ставка комісії для taker-ордера на споті: 0.10%. Розрахунок без знижки: 50,000 \* 0.001 = 50 USDT на місяць. За рік: 50 \* 12 = 600 USDT. Розрахунок зі знижкою 20% (код BONUS2027): Знижка нараховується на суму комісії, а не на об'єм торгівлі. Комісія: 50 USDT. Сума знижки: 50 \* 0.20 = 10 USDT. До сплати: 50 - 10 = 40 USDT на місяць. За рік: 40 \* 12 = 480 USDT. Ваша річна економія: 600 - 480 = 120 USDT. Це еквівалент приблизно 4-5 середніх рахунків за комунальні послуги або непогана сума для покриття невеликих торгових збитків. Для активних трейдерів з більшими обсягами ця сума буде пропорційно зростати. Вплив на ф'ючерсну торгівлю Для ф'ючерсів ставки інші. Наприклад, maker-комісія може становити 0.02%, а taker — 0.05%. Логіка розрахунку знижки аналогічна: ви отримуєте 20% назад від суми нарахованої комісії. Якщо ви торгуєте з плечем і ваш об'єм великий, економія також буде суттєвою. Прозорість: що отримує автор і скільки платить читач У фінансовій журналістиці конфлікт інтересів — це не табу, а робочий факт, який потрібно висвітлювати. Ми пишемо цю статтю, використовуючи партнерське посилання. Це означає, що якщо ви зареєструєтесь через нас, ми можемо отримати частину від партнерської винагороди, яку виплачує біржа. Важливо для вас: Ви не платите нічого додаткового. Вартість ваших послуг на біржі визначається тарифною сіткою OKX, а не нашим посиланням. Ваша знижка 20% є частиною цієї моделі. Тобто, навіть враховуючи нашу винагороду, ви отримуєте вигоду порівняно з користувачами, які не мають жодного коду. Ми не впливаємо на якість послуг біржі, доступність активів чи швидкість виконання ордерів. Наша репутація залежить від точності інформації. Тому ми ретельно перевіряємо кожну цифру перед публікацією. Якщо б ми рекомендували сервіс, який шахраює, ми б втратили вашу довіру і, відповідно, майбутній дохід. Економічна мотивація змушує нас бути максимально коректними. Ризики та відповідальність Криптовалютний ринок є високоризикованим. Ви можете втратити всю вкладену суму або її частину. Знижка на комісії не компенсує торгові збитки, вона лише зменшує витрати на транзакції. Ніякий код не гарантує прибутковість торгівлі. Поширені питання (FAQ) Нижче зібрані найчастіші запитання, які допомагають усунути невизначеність. 1. Чи можна додати код BONUS2027, якщо я вже маю акаунт на OKX? Ні, технічно це неможливо. Прив'язка партнера відбувається виключно в момент створення облікового запису. Після реєстрації зміна статусу через додавання коду не передбачена системою. 3. Чи впливає цей код на мій VIP-рівень? Ні. VIP-рівень визначається вашим 30-денним об'ємом торгівлі та балансом на акаунті. Використання реферального коду не підвищує і не знижує ваш VIP-статус, воно лише зменшує суму, яку ви сплачуєте за базові комісії. 4. Як довго діє знижка 20%? Знижка діє на придатні для знижки комісії протягом усього часу, поки діють умови партнерської програми в вашому регіоні. Це не одноразова акція на тиждень, а довгострокове партнерське рішення, хоча біржа залишає за собою право змінювати умови програм. 5. Де я точно побачу свій відсоток знижки? Ви можете перевірити це в меню Rewards -> Invite perks. Якщо там вказано 20%, значить код активовано. Якщо 0% — код не прив'язаний. Не шукайте цю інформацію в загальних налаштуваннях безпеки чи профілю. Підсумок: чому варто звертати увагу на дрібниці Економія на транзакційних витратах — це одна з небагатьох речей у торгівлі, яка залежить від вас повністю. Ви не можете контролювати рух ціни Bitcoin чи Ethereum, але ви можете контролювати те, скільки ви віддаєте біржі за кожен ордер. Використання коду BONUS2027 — це простий, але ефективний спосіб оптимізувати свої витрати.
+
+---
+
+## 74. [Post-Registration Archive: Code, Registration Documents and Aggregate Results for OSF Registration vusx4 (Spot Bitcoin ETF Flows)](<https://doi.org/10.17605/osf.io/8qj3n>)
+
+- 作者：HUNG CHANG HUANG
+- 发表日期：2026-12-22
+- 引用次数：0
+- DOI：https://doi.org/10.17605/osf.io/8qj3n
+
+**摘要：**
+
+Archive of code, dated registration documents and aggregate results supporting an existing OSF registration (https://osf.io/vusx4, 10 December 2026). This is not a preregistration and adds no new hypotheses.
+
+---
+
+## 75. [Code de parrainage OKX BONUS2027 : comment suivre vos économies de frais sur un trimestre](<https://doi.org/10.5281/zenodo.25542290>)
+
+- 作者：Daniel R. Mercer
+- 发表日期：2026-12-22
+- 引用次数：0
+- DOI：https://doi.org/10.5281/zenodo.25542290
+
+**摘要：**
+
+Le code de parrainage OKX BONUS2027 offre une réduction de 20 % sur les frais de trading payés pour les ordres maker et taker, tant sur le marché spot que sur les contrats à terme. Ce code doit être saisi dans le champ « Referral code (optional) » lors de la création du compte, car il ne peut pas être ajouté après l'inscription. Ce guide pratique vous explique non seulement comment activer cette remise, mais surtout comment mettre en place une routine simple de suivi via un tableur pour mesurer concrètement l'impact de ces économies sur votre portefeuille au fil des mois. Nous verrons ensemble les mécanismes de base, les limites du programme, et une méthode éprouvée pour vérifier si la réduction est bien appliquée. Vous trouverez ci-dessous les étapes détaillées pour intégrer ce code, comprendre les conditions d'éligibilité, et organiser votre comptabilité personnelle pour maximiser la visibilité sur vos coûts réels. Comprendre le fonctionnement du code BONUS2027 L'avantage concerne les deux types d'ordres principaux sur les marchés actifs : les ordres maker (qui ajoutent de la liquidité au carnet d'ordres) et les ordres taker (qui retirent de la liquidité). Que vous achetiez ou vendiez du Bitcoin, de l'Ethereum ou d'autres actifs numériques sur le marché spot, ou que vous ouvriez des positions sur les futures perpétuels, la réduction s'applique. Cependant, il est crucial de noter certaines exclusions importantes. Les fonctionnalités telles que l'achat rapide (Buy/Sell) via carte bancaire ou tiers, ainsi que la conversion instantanée d'actifs (Convert), ne bénéficient pas de cette remise. De même, l'activation du code n'a aucune incidence sur votre statut VIP ; elle ne fait pas monter ni descendre votre palier de fidélité, qui dépend uniquement de votre volume de trading global. Pour illustrer l'impact réel, prenons un exemple chiffré basé sur les tarifs standards. Supposons que vous soyez un utilisateur régulier avec un volume mensuel de 50 000 USDT sur le spot, exécutant des ordres taker facturés à 0,10 %. Sans réduction, vous paieriez 50 USDT de frais par mois, soit 600 USDT par an. Avec l'application du code BONUS2027, la facture mensuelle tombe à 40 USDT, ramenant le total annuel à 480 USDT. L'économie annuelle est donc de 120 USDT. Ce chiffre peut sembler modeste pour un petit trader, mais il devient significatif dès que le volume augmente, rendant le suivi rigoureux indispensable. Où saisir le code lors de l'inscription La procédure d'activation est unique et irréversible une fois le compte créé. Lors de votre passage par la page d'enregistrement, vous rencontrerez un champ spécifique intitulé « Referral code (optional) ». C'est ici qu'il faut entrer la séquence BONUS2027. Si vous omettez cette étape, il sera impossible d'ajouter le code ultérieurement. Aucune option de modification manuelle, aucun contact avec le service client et aucune ouverture de nouveau compte ne permettront de récupérer cette réduction a posteriori. Il est donc impératif de vérifier la saisie avant de valider la création du profil. Une fois l'inscription terminée, la vérification de l'activation se fait directement dans l'interface. Vous devez naviguer vers le menu principal, souvent accessible via l'icône de profil ou le tableau de bord, puis sélectionner la section « Rewards ». À l'intérieur de cet onglet, cherchez la sous-section « Invite perks ». Si le code a été correctement lié, le taux de remise affiché sera de 20 %. Si vous voyez « 0 % », cela signifie que le code n'a pas été enregistré avec votre profil. Dans ce cas précis, comme mentionné précédemment, aucune correction n'est possible après coup. C'est pourquoi nous recommandons vivement de faire cette vérification immédiatement après la première connexion. Pour ceux qui souhaitent s'assurer de partir sur de bonnes bases, voici un lien direct vers la page d'inscription où le champ est pré-rempli ou facilement accessible : Rejoindre OKX avec le code de parrainage. Utilisez cette adresse pour minimiser les risques d'erreur de saisie. Pourquoi tenir un journal des frais est utile Beaucoup de traders ignorent leurs coûts réels parce qu'ils se concentrent uniquement sur les gains ou les pertes de prix des actifs. Pourtant, les frais de transaction constituent une fuite silencieuse de capital. Sur une période de trois mois, soit un trimestre, l'accumulation de petits pourcentages peut peser lourd sur la performance nette. Tenir un journal des frais vous permet de transformer une dépense invisible en une donnée visible et analysable. Cette démarche répond à plusieurs objectifs pédagogiques et pratiques. Premièrement, elle vous force à confronter la théorie (les tarifs affichés sur le site) avec la réalité (ce qui est réellement débité de votre compte). Deuxièmement, elle permet de vérifier si la réduction liée au code fonctionne systématiquement. Parfois, des anomalies techniques ou des changements de conditions générales peuvent intervenir. Un suivi manuel vous alerte rapidement si un ordre censé bénéficier de la remise n'en profite pas. Troisièmement, cela aide à ajuster votre stratégie. Si vous constatez que les frais taker représentent une part disproportionnée de vos dépenses, vous pouvez chercher à passer davantage d'ordres limit (maker) pour optimiser votre coût moyen. Un journal bien tenu sert aussi de document justificatif pour votre propre gestion fiscale ou comptable, selon la juridiction où vous résidez. Avoir un historique clair des frais payés et des réductions obtenues simplifie grandement la déclaration éventuelle de revenus ou de pertes en capital. Structure simple d'un tableur trimestriel Vous n'avez pas besoin d'un logiciel complexe. Un fichier Excel ou Google Sheets suffit largement. L'idée est de créer une structure qui capture les données essentielles sans vous demander plus de deux minutes par semaine. Voici les colonnes recommandées pour votre feuille de calcul principale : Date : La date exacte de la transaction. Type de marché : Spot ou Futures. Type d'ordre : Maker ou Taker. Volume échangé : En devise fiat (USDT/EUR) ou en crypto. Frais bruts théoriques : Calculés selon le tarif standard affiché sur la page des frais de la plateforme. Frais réellement payés : Le montant débité sur votre compte après application éventuelle de la remise. Écart constaté : La différence entre les frais théoriques et réels (doit correspondre à 20 % si le code est actif). Exemple de calcul automatisé Dans votre tableur, vous pouvez utiliser des formules simples pour éviter les erreurs humaines. Si la colonne E contient le volume et la colonne F le tarif standard (par exemple 0.10% ou 0.001), la formule pour les frais théoriques serait =E2\*F2. Pour les frais attendus avec la remise, la formule serait =E2\*F2\*0.8. En comparant ensuite cette valeur avec le solde réellement débité, vous identifiez immédiatement toute anomalie. Récupérer les données depuis l'historique OKX La plateforme OKX fournit des historiques de transactions détaillés. Pour alimenter votre journal, vous devrez régulièrement exporter ou copier-coller ces informations. Rendez-vous dans la section « Ordres » ou « Historique des transactions » de votre tableau de bord. Vous pouvez filtrer par période (par exemple, les 30 derniers jours) et par type de marché. Il est conseillé de faire cette extraction à intervalle régulier, par exemple tous les dimanches soir. Cela crée une habitude et évite l'accumulation de tâches administratives fastidieuses. Lors de l'exportation, vérifiez que les champs « Frais payés » et « Tarif appliqué » sont bien présents dans le fichier CSV téléchargé. Si ces colonnes sont absentes, vous devrez peut-être consulter le détail de chaque ordre individuellement, ce qui est moins efficace mais reste faisable pour des volumes modestes. N'oubliez pas que les frais peuvent être payés dans différentes devises (l'actif négocié ou un stablecoin comme USDT). Assurez-vous de convertir ces montants dans une monnaie commune (comme l'USD ou l'EUR) dans votre tableur pour avoir une vue cohérente de vos dépenses totales. Vous pouvez utiliser un convertisseur intégré ou une formule reliant le taux de change moyen de la journée. Vérifier l'application correcte de la remise Une fois vos données collectées, la phase d'analyse commence. Regardez la colonne « Écart constaté » de votre tableur. Si le code BONUS2027 est actif, cet écart doit être positif et représenter environ 20 % des frais bruts. Par exemple, si vous avez payé 10 USDT de frais, l'écart devrait indiquer que vous avez économisé 2,5 USDT par rapport au tarif standard, ou que le montant débité était de 8 USDT au lieu de 10. Si vous constatez que certains ordres ne reflètent pas cette réduction, vérifiez d'abord la nature de la transaction. Rappelez-vous que les conversions instantanées et les achats directs via des prestataires externes ne sont pas éligibles. Si la transaction concernait bien un ordre spot ou futures classique, et que la remise n'apparaît pas, retournez dans « Rewards » -> « Invite perks » pour confirmer que le statut est toujours à 20 %. Il arrive parfois que des mises à jour temporaires de l'interface affichent des données obsolètes, mais le calcul backend reste correct. Votre historique de frais est la source de vérité ultime. Les limites du programme de réduction Il est important de garder une vision réaliste des bénéfices. La réduction de 20 % s'applique sur les frais payés, mais elle ne couvre pas tous les coûts potentiels. Par exemple, les frais de retrait réseau (gas fees) restent à votre charge totale et ne sont pas concernés par le code promo. De même, si vous utilisez des produits structurés complexes ou des options exotiques, vérifiez les termes spécifiques de ces instruments, car ils peuvent avoir des grilles tarifaires distinctes non couvertes par la remise générale sur le spot et les futures basiques. De plus, les taux de base eux-mêmes peuvent varier selon votre niveau VIP ou d
+
+---
+
+## 76. [BTC\_pulse: daily Bitcoin on-chain and price datasets](<https://doi.org/10.5281/zenodo.25541212>)
+
+- 作者：Mihai Popescu
+- 发表日期：2026-12-22
+- 引用次数：0
+- DOI：https://doi.org/10.5281/zenodo.25541212
+
+**摘要：**
+
+Bitcoin's daily history parsed from a full node's own block files: on-chain output totals and transaction counts by value band, per UTC day, published as plain JSON at stable URLs and pinnable to a commit. Daily price candles come from Binance. Articles answer one question each, offline, and commit the figures they computed. A release is a dated snapshot of a repository whose data grows every day. The datasets in it are the datasets as they stood on that day, and nothing in it will change again, which is what makes a figure taken from it checkable years later. Three licence positions, and Zenodo records one. This record states MIT, which is the licence of the code and the most restrictive of the three, so nothing in the archive is offered on easier terms than it really carries. The project's own data, article text and article results are dedicated to the public domain under CC0 1.0, and may be used accordingly; see LICENSE-DATA in the archive. The daily price series is the exception and is neither: Source: Binance (BTCUSDT, public API). Not covered by BTC\_pulse's licenses; no rights are granted by BTC\_pulse; use is subject to Binance's terms. Citation is requested, not required. If you cite the data rather than the release, please name the commit you read: the datasets grow, so the project's name alone does not identify the numbers behind an answer, and a forty-character commit does.
+
+---
+
+## 77. [GEOMAGNETIC ACTIVITY (Ap INDEX) AND ANNUAL BITCOIN PRICE GROWTH RATE (2009–2025): A RESONANT GAUSSIAN MODEL (R = 0.9785; p < 0.0001)](<https://doi.org/10.5281/zenodo.25526602>)
+
+- 作者：Белкин Владимир Алексеевич
+- 发表日期：2026-12-22
+- 引用次数：0
+- DOI：https://doi.org/10.5281/zenodo.25526602
+
+**摘要：**
+
+A comparison of the mean annual growth rates of the exact average annual Bitcoin price (%) and the mean values of the geomagnetic Ap index across the ordinal years of the mean solar cycle for 2011–2025 yielded a statistically significant 4-parameter Gaussian model (R² = 0.6709; R = 0.8191; p = 0.0410). Applying the 3-point centered moving average method (MA-3) along the sorted geomagnetic activity factor increases the coefficient of determination of the resonant bell curve to R² = 0.9575 (R = 0.9785; p = 0.00004). It is established that the maximum growth rate of the Bitcoin price occurs within a narrow resonant zone of moderate geomagnetic disturbance at Ap ≈ 8.88, whereas at both low and elevated levels of the Ap index, price growth rates systematically decline. Based on the official NASA forecast of the Ap index progression for 2027–2031, a prognostic assessment of cyclical Bitcoin price dynamics is provided.
+
+---
+
+## 78. [Broken Anchors, Unproven Mechanisms: Gold, Bitcoin, and the Limits of the Marginal Buyer Explanation](<https://doi.org/10.3390/economies0004757657>)
+
+- 作者：Nahla Nasser
+- 发表日期：2026-12-22
+- 引用次数：0
+- DOI：https://doi.org/10.3390/economies0004757657
+- [打开 PDF](<https://www.mdpi.com/2227-7099/15/1/1/pdf>)
+
+**摘要：**
+
+Gold appears to have stopped tracking real yields, and Bitcoin has started trading on Federal Reserve news. A popular explanation links both changes to a shift in the marginal buyer: central banks hedging sanctions risk for gold and institutional allocators through spot ETFs for Bitcoin. We test that explanation. For gold, the long-run relation with the ten-year real yield is borderline and sample-dependent before 2022 and absent afterwards, while the short-run return beta shows no statistically detectable change. For Bitcoin, measured at actual release times, the thirty-minute response to a monetary surprise is not detectable in 2017–2021, is negative in 2022–2023, before the spot ETFs, and is not significantly different after them. A panel of 37 central banks shows no differential accumulation by sanctions-exposed countries, and official purchases do not rise after gold declines. For Bitcoin, the evidence on investor composition rests on a futures market proxy rather than on ETF flows and is mixed. The breaks are fragile, and their buyer composition explanation is unproven.
+
+---
+
+## 79. [Moving Beyond Student Feedback: A Seven-Factor, Fairness-Audited, and Tamper-Evident Decision-Support Framework for Faculty Evaluation](<https://doi.org/10.3991/ijep.v16i8.63734>)
+
+- 作者：Md Nasrullah Khan; Karim Mohammed Rezaul; Md Jewel
+- 发表日期：2026-12-22
+- 引用次数：0
+- DOI：https://doi.org/10.3991/ijep.v16i8.63734
+- [打开 PDF](<https://online-journals.org/index.php/i-jep/article/download/63734/17591>)
+
+**摘要：**
+
+Faculty evaluation in higher education still depends heavily on student ratings, even though teaching quality and academic contribution involve much more than student opinion alone. This study presents Project Evolve, a research prototype designed to support a broader and more transparent approach to faculty evaluation. The framework combines seven factors: (1) student feedback, (2) peer review, (3) performance, (4) natural language processing (NLP)-based sentiment, (5) course material, (6) service contribution, and (7) professional development. All factors are converted to a common 1 to 5 scale and combined using predefined weights. The system also includes explainable scoring, fairness auditing, SHA 256-based audit records, reporting, and a web-based interface. The prototype was evaluated using 20,044 records representing 1,415 faculty members across 101 departments. The seven-factor score showed a positive relationship with the student feedback only baseline, with Pearson r = 0.7155 and Spearman ρ = 0.6953, although 779 cases differed by more than 0.5 points. Weight sensitivity testing across 1,000 simulations produced a median Spearman correlation of 0.9948, suggesting strong overall ranking stability. Controlled bias and record modification experiments also showed that the fairness and audit modules responded as intended. Because several inputs remain synthetic or proxy-based, the results should be viewed as prototype evidence rather than institutional validation. The framework is positioned for transparent faculty-development and evaluation workflows in engineering education, although the present dataset is not engineering-specific. Future work should focus on real institutional data, stakeholder-calibrated weights, NLP validation, and formal governance.
+
+---
+
+## 80. [Saprogénesis Histórica](<https://doi.org/10.5281/zenodo.25533972>)
+
+- 作者：Luis Miguel López Díez
+- 发表日期：2026-12-22
+- 引用次数：0
+- DOI：https://doi.org/10.5281/zenodo.25533972
+
+**摘要：**
+
+Este ensayo propone el concepto de saprogénesis histórica: el nacimiento de un orden social nuevo a partir de la descomposición interna del orden anterior, sin que medie una insurrección que lo derroque. A partir de hechos documentados sobre la deuda pública y privada mundial, el dinero fiduciario, el petrodólar y la finitud del petróleo, se argumenta que el capitalismo, fundado sobre el crecimiento infinito en un planeta de recursos finitos, lleva en su interior la semilla de su propia descomposición, y que el orden que lo suceda no llegará por asalto, sino por herencia de sus ruinas. El trabajo contrasta dos figuras históricas: Cuba, la revolución armada contra el capitalismo, asfixiada durante más de seis décadas de embargo, y China, que ha utilizado el mercado sin someterse a él y podría administrar la sucesión, en unos territorios por adhesión y en otros por imposición, pero en todos por necesidad material. Se examinan la viabilidad de un orden mundial con centro en Pekín y delegaciones territoriales con planes adaptados a cada región, y la objeción decisiva de la tiranía y la libertad, con una incertidumbre honesta: no se sabe si ese futuro sería un imperio o una federación de pueblos libres. El ensayo distingue rigurosamente entre hechos documentables, inferencias discutibles e hipótesis abiertas. Dialoga con las teorías marxistas del derrumbe, con Kant, Rosa Luxemburgo, Gramsci y el concepto chino de tianxia, sin pretender profecía alguna. Aportación principal: nombrar y fundamentar una tercera figura de transición histórica, distinta de la revolución y del reformismo —la sustitución por agotamiento—, y formular el criterio que distinguirá su desenlace: habrá imperio si el centro no puede ser corregido; habrá federación si el facilitador se somete a las mismas normas y quien piensa diferente conserva su libertad. Palabras clave: saprogénesis histórica, capitalismo, comunismo, Cuba, China, deuda mundial, dinero fiduciario, petrodólar, petróleo, Bitcoin, filosofía política, filosofía de la historia.
+
+---
+
+## 81. [Accuracy without economic edge: anatomy of an LSTM price forecaster audited against the random walk](<https://doi.org/10.5281/zenodo.25532860>)
+
+- 作者：Carlos Ulisses Flores
+- 发表日期：2026-12-22
+- 引用次数：0
+- DOI：https://doi.org/10.5281/zenodo.25532860
+
+**摘要：**
+
+Replication package for a forensic re-execution of an LSTM price forecaster that predicted the daily price of Bitcoin (BTC-USD) and Microsoft (MSFT) between 2014 and 2021 from seven technical indicators. The original error metrics were computed on min-max-normalized values, a unit with no economic interpretation, and the apparent cross-asset ordering (cryptocurrency more predictable than a blue-chip stock) appears in 16 of 20 retrainings in that unit, shows no detectable mean difference in price, and reverses in 7 of those 16 seeds. Against the random walk that repeats yesterday's price the model loses by a factor of 3 to 7 in price-scale MAPE on seed 42, with Diebold-Mariano tests under autocorrelation-robust variance rejecting equal accuracy. Directional accuracy is indistinguishable from chance, and the executed long-short strategy has a daily Sharpe ratio indistinguishable from zero and negative cumulative returns net of 25 basis points of costs. Part II extends the test, under a protocol hashed and externally timestamped before any forecast existed, to 56 exchange-rate and crypto-asset series with a rolling window and eight forecasters: the network loses to the random walk in all 56 series, no other forecaster beats the random walk in the main test after Holm correction, and with the random walk alone the normalized unit orders 944 of 1540 pairs of series opposite to price. The frozen record of Part II (protocol with its dated amendments, code, hash chain with timestamp receipts, result tables) is in part2/; its price files and per-day forecasts are not distributed, and it is not a pre-registration in a public registry. For Part I, the repository holds the frozen results, the code that re-derives every reported number from the frozen model predictions without TensorFlow (the predictions and the price files are provider data and are not distributed), tests that lock each published number to the frozen results, the code to retrain the model, and a SHA-256 chain over the distribution. It does not claim that deep learning cannot forecast prices: one untuned single-layer network, on two assets with one fixed 70/30 split and then on 56 series, does not condemn a method, only an evaluation protocol. The BTC and MSFT price files are provider data (CoinMarketCap and Yahoo Finance) and are not redistributed; their SHA-256 are recorded and data/README.md says how to obtain the BTC source file.
+
+---
+
+## 82. [ОЦІНКА ЕКОНОМІЧНОЇ ЕФЕКТИВНОСТІ КРИПТОВАЛЮТНИХ ТРАНСАКЦІЙ ПОРІВНЯНО З ТРАДИЦІЙНИМИ МІЖНАРОДНИМИ РОЗРАХУНКАМИ](<https://doi.org/10.32782/inclusive_economics.14-6>)
+
+- 作者：О. А. Добей; О.І. Заяць
+- 发表日期：2026-12-22
+- 引用次数：0
+- DOI：https://doi.org/10.32782/inclusive_economics.14-6
+- [打开 PDF](<https://journals.kpdi.in.ua/index.php/inclusive_economics/article/download/517/500>)
+
+**摘要：**
+
+У статті досліджено економічну ефективність криптовалютних трансакцій порівняно з традиційними міжнародними банківськими переказами через SWIFT. Розглянуто особливості функціонування системи SWIFT та основні етапи проведення транскордонних платежів. Проаналізовано трансакційні витрати, швидкість розрахунків, кількість посередників, витрати на валютну конвертацію та прозорість операцій. Визначено переваги криптовалют, пов’язані з можливістю прямих переказів, скороченням комісій і прискоренням платежів. Окреслено ризики волатильності, кіберзагроз, правової невизначеності та перевантаження блокчейн-мереж. На основі порівняльного аналізу встановлено, що доцільність вибору платіжного інструменту залежить від умов трансакції, сукупних витрат і можливих ризиків. Підкреслено важливість комплексної оцінки платіжних механізмів для міжнародних компаній.
+
+---
+
+## 83. [bitcoin-dbn-replication: replication package for Discovery of Lagged Information Pathways in Bitcoin Returns: A Dynamic Bayesian Networks Approach](<https://doi.org/10.5281/zenodo.25525836>)
+
+- 作者：SeungBin HONG; Man‐Suk Oh; Jiwon Kang
+- 发表日期：2026-12-22
+- 引用次数：0
+- DOI：https://doi.org/10.5281/zenodo.25525836
+
+**摘要：**
+
+Replication package for the manuscript "Discovery of Lagged Information Pathways in Bitcoin Returns: A Dynamic Bayesian Networks Approach" by SeungBin Hong, Man-Suk Oh and Jiwon Kang, prepared for submission to IEEE Access. Version 1.0.0 corresponds to the manuscript as first submitted. The pipeline starts from Binance BTC/USDT daily bars and trades and from Google Trends search interest, builds seven daily indicators and the daily log return, learns a lagged dynamic Bayesian network (DBN) by bagged structure learning on moving-block resamples, compares the probability of a nonnegative cumulative return under atomic and block interventions, and compares the DBN's out-of-sample forecasts with four deep learning models. Every result table and every figure of the paper is written by these scripts. Contents: the R and Python scripts; the model input of the reported run (final\_T0\_only\_raw.csv: 3,058 daily rows from 2017-08-18 to 2025-12-31 of the log return and the seven indicators); the reported tables, figures, supporting result files and build metadata (results\_reported/); and a script that compares a fresh run with the reported results. README.md explains how to run the scripts and where each reported number comes from. Licences: code and documentation are under the MIT licence (LICENSE). The data files (final\_T0\_only\_raw.csv and everything in results\_reported/) are under CC BY-NC-SA 4.0 (LICENSE-DATA), as required for material derived from Binance Vision datasets. Attribution: Binance Vision (https://data.binance.vision); data source: Google Trends (https://www.google.com/trends).
+
+---
+
+## 84. [Replication package: Exposed Is Not Stuck: Which Quantum-Exposed Bitcoin Can Still Move?](<https://doi.org/10.5281/zenodo.25524113>)
+
+- 作者：Suhayb Abdirahman Osman
+- 发表日期：2026-12-22
+- 引用次数：0
+- DOI：https://doi.org/10.5281/zenodo.25524113
+
+**摘要：**
+
+Code, sampled data, results, logs and SHA-256 hashes for the article "Exposed Is Not Stuck: Which Quantum-Exposed Bitcoin Can Still Move?" by Suhayb Abdirahman Osman (Daffodil International University). Includes the preprint in paper/.
+
+---
+
+## 85. [Code de parrainage OKX BONUS2027 : les erreurs courantes à éviter lors de l'inscription](<https://doi.org/10.5281/zenodo.25511259>)
+
+- 作者：Daniel R. Mercer
+- 发表日期：2026-12-22
+- 引用次数：0
+- DOI：https://doi.org/10.5281/zenodo.25511259
+
+**摘要：**
+
+Le code de parrainage OKX BONUS2027 permet d'obtenir une réduction de 20 % sur les frais de trading payés sur le marché spot et les contrats à terme, couvrant à la fois les ordres maker et taker. Ce code doit impérativement être saisi dans le champ dédié « Referral code (optional) » au moment exact de la création du compte, car il est impossible de le lier rétroactivement après la finalisation de l'inscription. Avant de détailler les pièges fréquents qui annulent cette opportunité, voici ce que vous trouverez dans ce guide pratique consacré aux mécanismes de réduction des coûts de transaction sur cette plateforme : La procédure exacte pour valider le lien entre votre compte et le programme de fidélité. Les limites structurelles du code concernant les types d'ordres et les niveaux VIP. Une méthode simple pour vérifier si la réduction est bien active via l'interface utilisateur. Un calcul concret montrant l'impact financier réel de cette remise sur un volume mensuel donné. Les questions fréquentes posées par les nouveaux utilisateurs soucieux de leurs marges. Pourquoi l'étape de saisie initiale est-elle critique ? La plupart des investisseurs expérimentés savent que les frais de transaction constituent une part non négligeable de leur rendement net. Sur OKX, comme sur d'autres places boursières numériques, les programmes de parrainage offrent des remises directes. Cependant, la nature technique de ces liens fait qu'ils ne sont pas dynamiques. Contrairement à certains codes promo e-commerce où l'on peut parfois demander un avoir après coup, ici, la règle est stricte : le code BONUS2027 doit figurer dans le formulaire d'ouverture de compte. Si vous créez votre profil sans mentionner ce code, puis tentez de le contacter plus tard, la connexion échouera systématiquement. Le système considère alors votre compte comme autonome, sans attachement au réseau de parrainage. Cette erreur, souvent due à la précipitation ou à une incompréhension de l'interface, prive définitivement l'utilisateur de la réduction de 20 % sur ses futurs échanges. Il n'existe aucune option manuelle, aucun support client capable de forcer cette liaison post-inscription. C'est un fait administratif immuable qu'il faut intégrer dès la première seconde de navigation sur la page d'inscription officielle. Comprendre le champ « Referral code (optional) » L'interface d'enregistrement présente plusieurs champs obligatoires : adresse électronique, mot de passe, numéro de téléphone éventuel. Au milieu de ces données personnelles se trouve une case libellée en anglais « Referral code (optional) ». En français, cela correspond à « Code de parrainage (facultatif) ». Le terme « facultatif » peut induire en erreur ; techniquement, il signifie que le compte peut être créé sans lui, mais financièrement, il devient obligatoire si l'on souhaite bénéficier de la remise. Beaucoup d'utilisateurs ignorent ce champ, pensant qu'il s'agit d'une option secondaire liée à des promotions temporaires ou à des événements spécifiques. Or, c'est le seul vecteur d'accès à la réduction tarifaire standard du programme actuel. Quelles sont les transactions réellement couvertes par la remise ? Une autre source majeure de confusion concerne le périmètre d'application du code. La promesse est claire : 20 % de réduction sur les frais de trading. Mais qu'entend-on précisément par « trading » dans ce contexte ? La distinction repose sur la nature de l'ordre exécuté. Les frais concernés sont ceux générés par les ordres limit (maker) et les ordres au marché (taker), tant sur le marché spot (achat/vente immédiat d'actifs crypto) que sur le marché des dérivés (contrats à terme). Que vous soyez acheteur ou vendeur, que vous fournissiez de la liquidité ou que vous la preniez, la réduction s'applique uniformément. En revanche, certaines fonctionnalités sont exclues du champ d'application. Les opérations effectuées via les boutons « Buy/Sell » simplifiés, ainsi que les conversions instantanées d'un actif vers un autre sans passer par le carnet d'ordres classique, ne sont pas éligibles. Si vous utilisez ces raccourcis pour acquérir vos premiers bitcoins ou éthers, aucun remboursement ni réduction ne sera appliqué sur les frais inhérents à ces services intégrés. De même, il est crucial de noter que l'activation de ce code de parrainage n'a aucun impact sur votre statut VIP. Vous restez au niveau régulier si vous ne générez pas assez de volume, et la réduction s'ajoute simplement aux taux standards de ce niveau. Elle ne fait pas monter l'utilisateur dans la hiérarchie des privilèges institutionnels. Comment vérifier objectivement que le code est bien actif ? Après l'inscription, la sérénité exige une vérification. Ne supposez jamais que tout a fonctionné. L'interface d'OKX offre des outils transparents pour contrôler l'état de votre affiliation. Voici la marche à suivre étape par étape pour confirmer que le lien est établi. Connectez-vous à votre compte utilisateur fraîchement créé. Naviguez vers l'onglet principal du menu, généralement situé en haut de l'écran, intitulé « Rewards » (Récompenses). Dans le sous-menu qui apparaît, sélectionnez l'option « Invite perks » (Avantages de parrainage). Observez le pourcentage affiché à côté de la mention « Fee rebate » (Remise sur les frais). Si ce chiffre indique « 0 % », cela signifie malheureusement que le code n'a pas été correctement lié au compte. Si, en revanche, vous voyez « 20 % », la configuration est correcte. Cette interface native permet de dissiper tout doute. Il est recommandé de faire cette vérification immédiatement après l'ouverture du compte, avant même de déposer des fonds. Cela prend moins d'une minute et évite de découvrir trop tard que la réduction ne sera jamais appliquée. Pour rappel, l'accès à cette section nécessite d'avoir utilisé le lien spécifique ou le code adéquat lors de la phase précédente, comme décrit dans notre guide sur l'utilisation du code BONUS2027. Interprétation des noms d'interface Pour les francophones utilisant l'interface en anglais, la traduction littérale aide peu. « Rewards » désigne l'espace central regroupant toutes les incitations financières offertes par la plateforme, y compris les tâches quotidiennes et les parrainages. « Invite perks » est plus spécifique : il liste uniquement les avantages liés au fait d'avoir invité quelqu'un ou d'avoir été invité via un code. C'est dans cette rubrique précise que la mécanique du code de parrainage opère. Ne cherchez pas cette information dans les paramètres de sécurité ou dans l'historique des transactions ; elle réside exclusivement dans cet espace dédié aux programmes commerciaux. Quel est l'impact financier réel sur un budget type ? Discuter de pourcentages reste abstrait tant que l'on ne convertit pas ces données en montants concrets. Prenons l'exemple d'un trader régulier, situé au niveau VIP standard (Regular), qui effectue des échanges sur le marché spot. Supposons un volume mensuel de 50 000 USDT réalisé uniquement avec des ordres taker (achats/vendus au prix du marché). Avec les taux de base de la plateforme pour ce niveau, le frais taker spot est de 0,10 %. Calcul sans code : 50 000 USDT × 0,0010 = 50 USDT de frais mensuels. Sur l'année : 50 USDT × 12 mois = 600 USDT déboursés. Avec l'application du code de parrainage BONUS2027, une réduction de 20 % s'applique sur ces frais. Calcul avec code : 50 USDT - (50 USDT × 20 %) = 40 USDT de frais mensuels effectifs. Sur l'année : 40 USDT × 12 mois = 480 USDT déboursés. L'économie annuelle s'élève donc à 120 USDT pour ce profil précis. Si l'on ajoute des activités sur les contrats à terme, où les taux diffèrent (par exemple 0,05 % taker et 0,02 % maker en conditions régulières), l'écart cumulé augmente proportionnellement au volume total traité. Ces chiffres illustrent pourquoi l'oubli du code lors de l'inscription représente une perte sèche potentielle sur plusieurs années, surtout si le compte reste actif longtemps. Notez bien que ces taux sont indicatifs pour le niveau « Regular » et peuvent varier selon les régions et les mises à jour commerciales de la plateforme. Erreurs psychologiques et techniques à surveiller Au-delà de l'oubli pur et simple, deux attitudes mènent souvent à l'échec. La première est la confiance aveugle envers les tutoriels vidéo obsolètes. L'interface change, les libellés évoluent. Un utilisateur qui suit une vidéo d'il y a deux ans pourrait chercher un bouton qui n'existe plus ou ignorer un nouveau champ obligatoire. La seconde erreur consiste à utiliser un ancien code trouvé sur un forum généraliste. Les programmes de parrainage ont des durées de vie limitées et des termes qui changent. Utiliser un code expiré ou inactif donne l'impression d'avoir fait la démarche, mais le résultat dans l'onglet « Invite perks » restera à zéro. Il est également courant de confondre les différents types de remises. Certains utilisateurs pensent que la réduction s'applique automatiquement dès qu'ils atteignent un certain volume, sans lien avec un code d'entrée. C'est faux. La remise de 20 % est conditionnée à l'attachement initial. Sans cet attachement, seuls les tarifs VIP basés sur le volume s'appliquent, sans la couche supplémentaire de réduction offerte par le parrainage. Précautions générales et transparence Ce contenu est rédigé à titre informatif. Nous devons être clairs sur la relation commerciale sous-jacente : le lien fourni dans cet article et le code mentionné sont des outils de parrainage affilié. L'auteur peut percevoir une commission de la part de la plateforme lorsqu'un nouvel utilisateur s'inscrit via ce canal. Cette rémunération n'entraîne aucun coût supplémentaire pour le lecteur ; les frais payés restent identiques, seule la provenance de la remise change. Par ailleurs, il est impératif de rappeler que le trading de crypto-actifs comporte des risques significatifs. La volatilité des marchés peut entraîner des pertes rapides et important
+
+---
+
+## 86. [Code de parrainage OKX BONUS2027 : une réduction de 20 % sur les frais de trading](<https://doi.org/10.5281/zenodo.25542199>)
+
+- 作者：Daniel R. Mercer
+- 发表日期：2026-12-22
+- 引用次数：0
+- DOI：https://doi.org/10.5281/zenodo.25542199
+
+**摘要：**
+
+Le code de parrainage OKX BONUS2027 offre une remise de 20 % sur les frais de transaction payés pour le trading spot et futures, applicable aux ordres maker et taker. Ce code doit impérativement être saisi dans le champ dédié lors de la création du compte, car il ne peut pas être ajouté rétroactivement après l'ouverture de celui-ci. Pour comprendre l'impact réel de cette réduction sur votre portefeuille, il est nécessaire d'examiner non seulement le mécanisme technique de son application, mais aussi la manière dont elle se traduit concrètement en économies mensuelles et annuelles. Dans un environnement de trading où les coûts opérationnels peuvent grignoter une part significative des rendements potentiels, chaque point de pourcentage compte. Cet article décortique le fonctionnement de ce programme de fidélité, en mettant l'accent sur la transparence des conditions et la vérification des avantages obtenus. Nous analyserons également les limites structurelles de cette offre, notamment son inapplicabilité à certaines fonctionnalités comme la conversion simple ou l'achat direct, afin de fournir une vision claire et sans équivoque aux utilisateurs soucieux d'optimiser leurs frais. Qu'est-ce que le code de parrainage OKX BONUS2027 ? Le dispositif mis en place par OKX via le code BONUS2027 s'apparente à un programme de réduction tarifaire structurelle plutôt qu'à une promotion ponctuelle. Il permet aux nouveaux inscrits de bénéficier automatiquement d'une remise de 20 % sur la portion variable des frais de trading. Cette réduction s'applique aux frais effectivement facturés lors de l'exécution des ordres sur les marchés au comptant (spot) et sur les contrats à terme (futures). Les marchés concernés par la réduction La couverture de ce code de réduction est précise. Elle englobe les deux piliers principaux de l'activité de trading sur la plateforme : Le marché Spot : L'achat et la vente directs de crypto-actifs contre des devises fiat ou stables. Le marché Futures : Le trading de contrats dérivés permettant de spéculer sur les variations de prix avec effet de levier ou en couverture. Dans les deux cas, la distinction entre ordre maker (limité, apportant de la liquidité) et ordre taker (au marché, retirant de la liquidité) n'affecte pas l'éligibilité à la remise. Les deux types d'ordres bénéficient du même taux de réduction de 20 %, tant que les frais correspondants sont payés selon la grille tarifaire régulière ou VIP applicable. Comment appliquer correctement le code de parrainage ? L'étape critique dans l'obtention de cet avantage réside dans le moment de la saisie. Le code BONUS2027 doit être entré dans le champ intitulé « Referral code (optional) » pendant le processus d'inscription. Une fois le compte créé, il est techniquement impossible de lier ce code rétroactivement. C'est une contrainte stricte du système de gestion des identités clients de la plateforme. Les utilisateurs doivent donc prêter une attention particulière à cette phase initiale. Oublier cette étape signifie renoncer définitivement à la réduction pour la durée de vie du compte actuel. La procédure est simple mais irréversible une fois la validation finale effectuée. Vérification post-inscription Après avoir finalisé l'enregistrement, il est recommandé de vérifier immédiatement si la liaison a bien été établie. Pour ce faire, naviguez vers l'interface utilisateur et localisez la section dédiée aux récompenses. Vous devez chercher l'onglet « Rewards », puis accéder à la sous-section « Invite perks ». Impact financier concret sur les frais de trading Pour illustrer l'intérêt économique de cette réduction, prenons un exemple chiffré réaliste basé sur la grille tarifaire du niveau régulier. Considérons un trader effectuant un volume mensuel de 50 000 USDT en transactions spot de type taker. Selon la tarification standard, le taux de frais taker spot est de 0,10 %. Sans aucun avantage, le calcul est le suivant : $$ 50\\,000 \\times 0,001 = 50 \\text{ USDT} $$ Cela représente 50 USDT de frais par mois, soit 600 USDT par an. Avec l'application du code de parrainage BONUS2027, une remise de 20 % est appliquée sur ces frais payés. Le nouveau montant facturé devient : $$ 50 - (50 \\times 0,20) = 40 \\text{ USDT} $$ L'utilisateur paie désormais 40 USDT par mois, ce qui ramène la dépense annuelle à 480 USDT. Économies cumulées Dans ce scénario précis, l'économie directe s'élève à 120 USDT par an. Bien que ce montant puisse sembler modeste pour les grands institutionnels, il est significatif pour les particuliers actifs. Pour les traders utilisant les contrats à terme, où les volumes sont souvent plus élevés et les frais différents (maker 0,02 %, taker 0,05 %), les gains proportionnels restent identiques en pourcentage, mais le montant absolu économisé augmente avec le volume. Il faut noter que cette économie est linéaire par rapport au volume. Un doublement du volume entraîne un doublement de l'économie annuelle, passant de 120 à 240 USDT dans notre exemple de référence. Limites et exclusions du programme de réduction Comme tout programme tarifaire, celui-ci comporte des exclusions claires qu'il convient de maîtriser pour éviter les mauvaises surprises. La réduction de 20 % ne s'applique pas à toutes les opérations disponibles sur la plateforme. Voici les principales fonctions exclues du bénéfice du code : Buy/Sell (Achat/Vente rapide) : Les transactions effectuées via les interfaces simplifiées d'achat et de vente ne sont pas couvertes. Ces services incluent souvent des spreads intégrés distincts de la grille de frais de trading standard. Convert (Conversion) : L'outil de conversion instantanée entre actifs, souvent utilisé pour changer rapidement une devise stable en Bitcoin ou vice-versa sans passer par le carnet d'ordres, ne bénéficie pas de la remise. Cette distinction est fondamentale. Le code optimise uniquement les frais explicites de trading exécutés sur les carnets d'ordres centraux. Les services de conversion facilitée, qui offrent une expérience utilisateur simplifiée, conservent leur structure de coûts propre. Effet sur le statut VIP Un point important à clarifier concerne l'interaction entre la remise et la classification du client. Le code BONUS2027 ne modifie pas le niveau VIP de l'utilisateur. Le classement VIP, qui dépend du volume de trading sur 30 jours et des soldes de tokens natifs détenus, reste calculé sur la base des frais bruts avant application de la remise. Ainsi, atteindre un palier de réduction supplémentaire via le statut VIP continue de suivre les règles habituelles, indépendamment de l'avantage accordé par le code de parrainage. Pourquoi choisir ce code de réduction spécifique ? Dans l'écosystème des plateformes d'échange, plusieurs codes de parrainage circulent. Le choix de BONUS2027 repose sur la simplicité et la fiabilité de son application. Contrairement à certaines promotions complexes nécessitant des actions spécifiques (comme le dépôt d'un certain montant ou le trading d'une paire particulière), ce code applique la réduction de manière automatique sur tous les ordres éligibles. La stabilité du taux de 20 % offre une visibilité prévisible sur les coûts futurs. Pour un planificateur financier ou un trader systématique, cette certitude permet d'intégrer le coût réel des transactions dans ses modèles de retour sur investissement sans avoir à recalculer constamment les frais hypothétiques. Fiabilité de l'entité La confiance est un pilier essentiel du trading. OKX Europe Limited, entité régulée sous MiCA et supervisée par la MFSA, opère dans un cadre juridique structuré. L'utilisation d'un code de parrainage officiel passe par les canaux de communication sécurisés de la plateforme, garantissant que l'avantage est reconnu par le système central et non par une interface tierce potentiellement frauduleuse. Questions fréquentes sur le code BONUS2027 Pour lever les derniers doutes, voici les réponses aux interrogations les plus courantes des utilisateurs potentiels. Conseils pratiques pour maximiser l'efficacité Au-delà de la simple application du code, la gestion des frais nécessite une approche globale. Voici quelques recommandations pour tirer le meilleur parti de cet avantage. Privilégiez les ordres Maker : Bien que le pourcentage de réduction soit le même, les frais de base pour les ordres maker sont souvent inférieurs à ceux des ordres taker (par exemple, 0,08 % contre 0,10 % en spot régulier). Combiner un taux de base faible avec une réduction de 20 % optimise davantage le coût total. Vérifiez votre grille tarifaire actuelle : Assurez-vous que vous êtes conscient de votre niveau VIP actuel. Si vous atteignez un niveau VIP supérieur grâce à votre volume, les frais de base diminuent, et la réduction de 20 % s'applique alors sur un montant déjà réduit, amplifiant l'effet composé. Surveillez les modifications régionales : Les termes du programme peuvent varier légèrement selon les juridictions en raison des réglementations locales. Consultez toujours la page officielle des frais dans votre pays de résidence pour confirmer que le taux de 20 % est bien maintenu pour les produits que vous utilisez. Conclusion et perspective d'usage L'adoption d'un code de parrainage comme BONUS2027 constitue une démarche rationnelle pour tout participant au marché souhaitant réduire ses charges opérationnelles. En offrant une remise constante de 20 % sur les frais de trading spot et futures, ce dispositif améliore la rentabilité nette des stratégies à haute fréquence ou à gros volumes. Cependant, il est impératif de respecter scrupuleusement la condition d'insertion unique lors de l'inscription, faute de quoi l'avantage est perdu à jamais pour ce compte spécifique. Pour les utilisateurs cherchant à intégrer cette réduction à leur flux de travail, le démarrage commence par une attention minutieuse lors de l'ouverture du compte. Accédez à la page d'inscription officielle pour garantir que le code est c
+
+---
+
+## 87. [ТЕОРЕТИЧНІ АСПЕКТИ ВИЗНАЧЕННЯ СУТНОСТІ ГРОШЕЙ В УМОВАХ ЦИФРОВІЗАЦІЇ ЕКОНОМІКИ](<https://doi.org/10.32782/inclusive_economics.14-5>)
+
+- 作者：Олександр Дзюблюк
+- 发表日期：2026-12-22
+- 引用次数：0
+- DOI：https://doi.org/10.32782/inclusive_economics.14-5
+- [打开 PDF](<https://journals.kpdi.in.ua/index.php/inclusive_economics/article/download/516/499>)
+
+**摘要：**
+
+Цифровізація економічних відносин істотно змінює форми існування, способи передачі та технології використання грошей, однак не дає підстав ототожнювати ці зміни з трансформацією їх фундаментальної економічної сутності. Метою статті є теоретичне обґрунтування суті грошей та її базової незмінності у процесі трансформації форм їх існування під впливом сучасних тенденцій цифровізації економіки. На основі теоретичного підходу до грошей як загального еквівалента досліджено співвідношення сутнісного, функціонального і технологічного рівнів їх існування. Обґрунтовано, що в умовах цифрової економіки зміна носія, способу фіксації та передачі грошової величини не змінює її економічної природи, а нові форми грошей у вигляді токенізованих активів та цифрових валют центральних банків характеризують спосіб цифрового представлення економічних вимог, а не нову сутність грошових відносин.
+
+---
+
+## 88. [When Markets Never Sleep: How Prices Form in a World That Never Closes](<https://doi.org/10.69057/book-0003>)
+
+- 作者：Fuli Yang
+- 发表日期：2026-12-22
+- 引用次数：0
+- DOI：https://doi.org/10.69057/book-0003
+- [打开 PDF](<https://garch.press/books/when-markets-never-sleep/sample.pdf>)
+
+**摘要：**
+
+What changes when markets are open almost around the clock? Following a Hong Kong investor through an American stock order, this book explains why a price on a screen, an executable trade and the final delivery of cash and shares are not the same event. From Nasdaq's extended hours and Hong Kong's proposed trading sessions to foreign exchange, Bitcoin, flash crashes and the paperwork crisis on Wall Street, it reveals the institutions and people behind the seemingly continuous market. Written for curious readers of economics and finance, it shows how liquidity, market makers, trading venues, clearing and settlement determine what a longer trading day actually delivers.
+
+---
+
+## 89. [Metafora Bitcoin Dalam Narasi Michael Saylor: Analisis Semiotika Roland Barthes](<https://nemjournal.utarki.ac.id/index.php/widyanita/article/view/324>)
+
+- 作者：Jessica Angela Christy; Gabriella Novianty Soedjarwo
+- 发表日期：2026-12-22
+- 引用次数：0
+- DOI：https://doi.org/10.36914/jikw.v4.i2.324
+
+**摘要：**
+
+Penelitian ini bertujuan untuk menganalisis makna denotasi, konotasi, dan mitos pada metafora digital energy, digital gold, Bitcoin is hope, dan The Endgame yang digunakan Michael Saylor dalam video YouTube Michael Saylor: The Bitcoin Treasury Endgame. Penelitian ini menggunakan pendekatan kualitatif dengan metode analisis semiotika Roland Barthes. Data penelitian diperoleh melalui observasi tekstual terhadap narasi Michael Saylor yang mengandung metafora mengenai Bitcoin. Hasil penelitian menunjukkan bahwa pada tingkat denotasi, metafora digunakan untuk menjelaskan Bitcoin sebagai aset dan teknologi digital. Pada tingkat konotasi, Bitcoin dimaknai sebagai simbol uang baru, penyimpan nilai, harapan terhadap masa depan keuangan, dan transformasi sistem keuangan. Pada tingkat mitos, metafora-metafora tersebut membangun pemahaman bahwa Bitcoin merupakan bagian dari perkembangan teknologi yang dipandang dapat mendorong perubahan dalam sistem keuangan. Analisis menunjukkan bahwa metafora menjadi unsur utama dalam cara Michael Saylor menyampaikan gagasannya mengenai Bitcoin. Penelitian ini menunjukkan bahwa penggunaan metafora dalam narasi Michael Saylor berperan dalam membentuk pemaknaan terhadap Bitcoin melalui proses denotasi, konotasi, dan mitos.
+
+---
+
+## 90. [The Digital Transformation of Money: Hayek’s Denationalisation Proposal in the Age of Bitcoin](<https://doi.org/10.33119/gn/237536>)
+
+- 作者：Marcin Majewski
+- 发表日期：2026-12-22
+- 引用次数：0
+- DOI：https://doi.org/10.33119/gn/237536
+
+**摘要：**
+
+W niniejszym artykule analizowana jest koncepcja Friedricha von Hayeka dotycząca konkurencji walutowej w kontekście pojawienia się bitcoina jako innowacji cyfrowej. Celem analizy jest krytyczna ocena znaczenia teoretycznego modelu konkurujących prywatnych walut Hayeka w świetle współczesnych rozwiązań opartych na technologii blockchain. Podczas gdy Hayek postrzegał prywatne waluty jako stabilną alternatywę dla pieniądza emitowanego przez państwo, służącą przede wszystkim ograniczeniu inflacji poprzez konkurencję rynkową, bitcoin stanowi odmienny model pieniądza cyfrowego, oparty na decentralizacji, algorytmicznej emisji i braku instytucjonalnego emitenta. Analiza opiera się na krytycznym przeglądzie literatury oraz metodycznym porównaniu teoretycznych założeń Hayeka z instytucjonalną i funkcjonalną charakterystyką bitcoina. Wyniki wskazują na istotne różnice między modelem Hayeka a konstrukcją bitcoina, szczególnie w zakresie celu stabilności cen, odpowiedzialności emitenta oraz pełnienia klasycznych funkcji pieniądza. Bitcoin realizuje niektóre funkcje monetarne w ograniczonym zakresie, jego wysoka zmienność cen oraz brak mechanizmu stabilizacji odróżniają go jednak od konkurencyjnych walut prywatnych projektowanych przez Hayeka. Pomimo tych rozbieżności w trakcie analizie dowiedziono, że koncepcja denacjonalizacji pieniądza pozostaje użytecznym punktem odniesienia dla analizy współczesnych innowacji monetarnych. Opisane badanie przyczynia się do rozwoju debaty nad relacją między teorią konkurencji walutowej a praktyką zdecentralizowanych systemów pieniężnych oraz nad ewoluującym charakterem pieniądza w gospodarce cyfrowej.
+
+---
+
+## 91. [Pre-registration, Time 1: Playing the equilibrium prescription: language-model agents in a Kiyotaki and Wright search economy](<https://doi.org/10.5281/zenodo.25537495>)
+
+- 作者：Carlos Ulisses Flores
+- 发表日期：2026-12-22
+- 引用次数：0
+- DOI：https://doi.org/10.5281/zenodo.25537495
+
+**摘要：**
+
+Versioned public record of the pre-registration of Study 1, an individual decision vignette answered by a language model. The set was sealed on 2026-12-22, before any study call to a language model. No data of Study 1 exists at deposit. SHA-256 digest of the sealed manifest: 66e443e4ea1069974596287c6d2345b2eb11c822174bac921168995af7a96f02 Files: PREREGISTRATION-T1.md, the canonical text; PREREG-T1.sha256, the sealed manifest, with one SHA-256 line for each of the 46 sealed files; prereg-t1-sealed-set.zip, those 46 files (document, instrument, code, tests and environment record) with the manifest. After extraction, shasum -a 256 -c seal/PREREG-T1.sha256 checks each one. The RFC 3161 time-stamp query and reply (FreeTSA, 2026-12-22T18:02:10Z) and the OpenTimestamps receipt are attached; the receipt is pending until the Bitcoin attestation is complete. The certificates that verify the RFC 3161 reply are published by the authority: https://freetsa.org/files/cacert.pem (SHA-256 2151b61137ffa86bf664691ba67e7da0b19f98c758e3d228d5d8ebf27e044438) and https://freetsa.org/files/tsa.crt (SHA-256 8bfb0305bb64e2571ca507552ef3245cb1c2fee8728e0ff8689225081ea13467). The study is also registered at the OSF, and that registration names this record. Amendments, the gate file of the first call and the notices promised in Section 14 are published as new versions of this record.
+
+---
+
+## 92. [Entropy Signatures of Adversarial Suffixes for Indirect Prompt Injection in Tool-Using LLM Agents](<https://arxiv.org/abs/2612.36512>)
+
+- 作者：Mohammed Alshaalan; Miguel R. D. Rodrigues
+- 发表日期：2026-12-22
+- 引用次数：0
+- [打开 PDF](<https://arxiv.org/pdf/2612.36512>)
+
+**摘要：**
+
+Tool-using large language model (LLM) agents are vulnerable to indirect prompt injection: an adversarial instruction hidden in a tool observation. We study defended cases where the bare injection fails but a fluent, optimization-based adversarial suffix induces an attacker-chosen tool call while evading a standard perplexity filter. We ask whether predictive entropy provides a pre-action screen that complements perplexity, without fitting detector weights. We test this with CPD Online, an entropy change-point monitor previously applied to direct user prompts, on untrusted tool observations across five attack-generation methods against Llama-3.1-8B, Qwen3-4B, and Ministral-3-8B. On fluent AdvPrompter attacks, adding CPD Online to a held-out mean- and windowed-perplexity screen raises recall by 21 and 30 percentage points on Llama3.1 and Ministral3 against broad benign traffic under the same 5% training-benign false-positive constraint. Detector-blind TAP attacks confirm transfer beyond AdvPrompter: against 1,208 benign outputs, CPD Online reaches 0.99, 0.92, and 0.97 AUROC on Llama3.1, Qwen3, and Ministral3, and exceeds every evaluated windowed-perplexity configuration on Llama3.1. Among IterInject attacks passing every evaluated perplexity threshold, CPD Online detects 90% on Qwen3 and 75% on Ministral3. Perplexity filters remain effective when suffixes contain locally improbable tokens; CPD Online can instead detect fluent suffixes whose anomaly appears as a sustained predictive-entropy shift. Finally, form-and-length-matched controls and likelihood-adaptive attacks reveal a boundary shared by these statistical monitors: they detect attack-induced distribution shifts, not malicious intent, so CPD Online is a screen for optimized suffixes rather than a general injection defense. In our same-tool tests, CPD adds no significant recall over perplexity.
+
+---
+
+## 93. [Quantum Bitcoin: Quantum Work with Classical Verification](<https://arxiv.org/abs/2612.36291>)
+
+- 作者：Mohammed Barhoush; Ramis Movassagh
+- 发表日期：2026-12-22
+- 引用次数：0
+- [打开 PDF](<https://arxiv.org/pdf/2612.36291>)
+
+**摘要：**
+
+Proof of work (PoW) is central to the security of many cryptocurrencies such as Bitcoin. In such systems, PoW enables new blocks of transactions to be validated and added to the blockchain. A PoW puzzle may require significant computational work to solve, but its solution can be verified quickly. A proof of quantum work (PoQW) is a puzzle designed so that generating a proof requires quantum computation. However, previous PoQW proposals lacked two important features. First, verification should use a public classical algorithm, allowing anyone to verify a proof. Second, capturing the notion of "quantum work" requires a lower bound on the amount of quantum computation needed to produce a proof. We give two PoQW constructions with deterministic public classical verification in the quantum random-oracle model (QROM). Both are built on the Yamakawa-Zhandry relation (FOCS 2022), which is a puzzle that admits an efficient quantum algorithm but is hard for classical algorithms. In the first construction, mining requires a quantum computer, but most of the "work" can nevertheless be done through a classical search. The second PoQW ensures that the work done in mining is quantum. We prove that any successful miner must make a number of quantum oracle queries that grows with the difficulty of the puzzle, even with polynomially many classical queries. Verification remains classically efficient, but its cost grows with the difficulty. Using Fiat-Shamir sampling and Merkle trees, we improve efficiency by reducing both proof length and verification cost while preserving the quantum-work lower bound.
+
+---
+
+## 94. [What is a robust stochastic volatility model? Measure changes, martingality and a common pricing method](<https://arxiv.org/abs/2612.36323>)
+
+- 作者：Artur Sepp; Parviz Rakhmonov
+- 发表日期：2026-12-22
+- 引用次数：0
+- [打开 PDF](<https://arxiv.org/pdf/2612.36323>)
+
+**摘要：**
+
+A stochastic-volatility model that is estimated under the physical measure must support the changes of measure for valuation of derivative securities under pricing measures. The standard price of volatility risk is proportional to volatility, so the Girsanov kernel is unbounded and the martingale property of the asset price can differ between pricing measures. We classify kernels as proportional, deterministic and inverse, and we reduce the closure of a polynomial drift family to one exponent for each type. We call a specification robust when its drift family is closed with valid densities and its asset price is a true martingale under each pricing measure, also when the return--volatility dependence is positive. We also require a positive volatility state and a stationary variance with a finite second moment under the pricing measure. Among seven one-factor specifications of stochastic volatility, only lognormal volatility with the quadratic drift $A+Bσ-Cσ^2$ and return loading $β$ is closed under all three kernel types. Its asset price is a true martingale under a pricing measure if and only if $C\\geqβ$, and only the proportional part of a kernel moves $C$. We develop a spectral semi-analytic method that prices European options in all seven specifications. We calibrate the seven specifications under the robustness conditions on 38 option surfaces of four asset classes. Among the six specifications with a positive volatility state, quadratic-drift lognormal volatility has the lowest root-mean-square implied-volatility error on 24 surfaces. The choice among one-factor specifications can therefore rest on admissibility, because one method prices them all.
+
+---
+
+## 95. [KU-GAD: Rethinking Semi-Supervised Graph Anomaly Detection with Known-Unlabeled Discrimination](<https://arxiv.org/abs/2612.36355>)
+
+- 作者：Ziyao Lin; Gaichao Li; Jinsong Chen; Kun He
+- 发表日期：2026-12-22
+- 引用次数：0
+- [打开 PDF](<https://arxiv.org/pdf/2612.36355>)
+
+**摘要：**
+
+Semi-supervised graph anomaly detection (GAD) typically has access to only a small set of verified normal nodes, while anomaly labels remain unavailable. Existing methods infer anomaly information indirectly through normality modeling or surrogate signals, leaving unclear whether the observed unlabeled population can provide direct supervision for anomaly ranking. In this work, we revisit this setting from a population perspective and show that, under a fixed representation and representative normal sampling, the optimal known-unlabeled discrimination score preserves the anomaly-to-normal likelihood-ratio ordering. Based on this insight, we propose KU-GAD, a theory-guided framework for estimating anomaly ranking scores from multi-scale graph representations. Since anomalies may arise from different structural contexts, KU-GAD constructs normal-calibrated multi-hop graph responses to capture anomaly evidence across propagation scales. A hop-sequence Transformer is then employed to adaptively aggregate these responses and produce anomaly scores optimized by the known-unlabeled objective. Extensive experiments on seven graph anomaly detection benchmarks demonstrate the effectiveness of KU-GAD, with further analyses validating the importance of graph context, calibration, and normal-reference quality.
+
+---
+
+## 96. [The Relational Primacy Theorem: The Additive Number Line as the Shadow of an Upstream Higher-Dimensional Multiplicative Prime Coordinate Space](<https://doi.org/10.5281/zenodo.25478994>)
+
+- 作者：Aaron Woffinden
+- 发表日期：2026-12-21
+- 引用次数：17
+- DOI：https://doi.org/10.5281/zenodo.25478994
+- [打开 PDF](<https://zenodo.org/records/25504990/files/The-Relational-Primacy-Theorem-v1_0.pdf>)
+
+**摘要：**
+
+The number line is a one-coordinate space. Behind it is a higher-dimensional coordinate space with one coordinate for each prime, the exponent of that prime. Every positive integer is a point of that space, and the line is its lossless shadow: the map to log n records every point exactly while discarding every direction but one. The arithmetic of the integers lives in that space read in the order in which the successor installs its prime lines, that is, in the relation between multiplication and succession, and in neither alone. A Note on Method opens the volume. It states what the author originated and how AI systems were used as instruments for computation, verification, proof development, source checking and drafting under the author's direction, with responsibility for every claim resting with the author. The results added in Version 1.2 underwent independent AI-assisted proof reconstruction, with executable certificates deposited for their computer-assisted steps. Part I, The Theorem, proves eight statements in full. The shadow is injective and has no Lipschitz inverse. Multiplication alone is the free commutative monoid shared by every Beurling system of generalized integers. The successor breaks the symmetry of prime permutations to the identity. Numbers k apart share only prime lines dividing k. A number is prime exactly when the successor arrives where the lines already installed cannot reach. A rank-one rail with a successor and dilations obeying the seam law forces ℤ and its multiplication. No exact machine producing the primes can forget its position. Every homomorphism into a commutative target forgets the order of the walk, and what a readout sees of it is set by the readout's algebra. Each statement is traced to dated sources. Part I also proves that no deformation of the sizes, to any analytic order, keeps the functional equation, and that the building's sawtooth Gram gcd(m,n)²/(mn) dominates the walker's Gram 1/max(m,n) as a quadratic form on every finite initial window. After removing their shared constant contribution, the sharp comparison is \[min(m,n) − 1\] ≼ α\[gcd(m,n)² − 1\], where α = 4ζ(2)/ζ(3/2)² = 0.96413385… is optimal uniformly over all windows but is not the best constant of any individual finite window. The corresponding transfer operator has an exact variance-contraction bound and an isolated spectral gap. Within the specified size-deformation family p ↦ p^t, dominance on every window holds exactly when t ≥ 1. Further results quantify the loss of metric control in the scalar shadow and examine order sensitivity through prime coordinates and the zeta function. Part II, Origin Concepts, states the thesis at full strength, in the author's voice. Part III, Implications for Mathematics, opens with an account of the discoveries in ordinary prose and reads the theorem as a statement about mathematics. Appendix A lists 73 dated excerpts from the author's working notes. Four companion documents accompany the volume: a Discovery Statement, Understanding the Discovery, Generative Implications, and Origination and Discovery Lineage. Formal hypotheses, statements and proofs remain in the volume.
+
+---
+
+## 97. [Engineering Semiotic Democracy](<https://doi.org/10.25148/lawrev.21.2.9>)
 
 - 作者：Katrina Geddes
 - 发表日期：2026-12-21
@@ -781,26 +1325,41 @@ As AI firms defend their scraping and training practices in courts across the co
 
 ---
 
-## 57. [Cadre multi-dimensionnel d'évaluation des méthodes d'intelligence artificielle explicable pour la détection de fraude sur blockchains publiques](<https://constellation.uqac.ca/id/eprint/10552/>)
+## 98. [Authorization Across Epochs: Preserving Authority Through Renewal and Recovery](<https://doi.org/10.5281/zenodo.25505921>)
 
-- 作者：David Le Sage Oumbe Fokou
+- 作者：Don Feeney
 - 发表日期：2026-12-21
-- 引用次数：0
-- DOI：https://doi.org/10.83008/c758-010552
-- [打开 PDF](<https://constellation.uqac.ca/id/eprint/10552/1/Oumbe%20Fokou_David%20Le%20Sage_2026_memoire.pdf>)
+- 引用次数：1
+- DOI：https://doi.org/10.5281/zenodo.25505921
+- [打开 PDF](<https://zenodo.org/records/25505922/files/Authorization_Across_Epochs_.pdf>)
 
 **摘要：**
 
-Les explications produites par les méthodes d’intelligence artificielle explicable (XAI) sont de plus en plus requises pour auditer les systèmes de détection de fraude déployés sur les blockchains publiques. Pourtant, la majorité des études évaluent encore ces explications au moyen de métriques de classification comme le score F1 ou l’AUC, qui ne renseignent pas directement sur la qualité explicative. Ce mémoire propose un cadre d’évaluation reproductible et multi-dimensionnel qui note conjointement les explications selon quatre axes complémentaires : la fidélité, la stabilité, l’alignement avec le domaine au moyen d’une nouvelle métrique appelée Blockchain Rule Alignment Score (BRAS), et l’utilité en aval mesurée par un trio d’agents de grands modèles de langage (LLM) complété par une baseline d’apprentissage automatique. Ce cadre répond aux quatre lacunes structurelles identifiées par Zafar et Wu dans leur revue systématique de 49 travaux portant sur la XAI en détection de fraude : prévalence des métriques de substitution prédictives, distorsions data-centric induites par le sur-échantillonnage synthétique, rareté de l’évaluation humaine, et monoculture méthodologique autour de SHAP. Le cadre est instancié sur les jeux de données Elliptic Bitcoin et Ethereum Fraud, à travers cinq explicateurs (SHAP, LIME, Integrated Gradients, GNNExplainer, GraphLIME) et quatre classifieurs (Random Forest, LightGBM, Temporal-GCN, GraphSAGE). SHAP domine sur les modèles tabulaires, tandis qu’Integrated Gradients l’emporte sur les modèles à graphes. L’ajout d’explications aux invites soumises aux LLM fait passer l’exactitude décisionnelle de 0,52–0,79 à 0,81–0,94, et le coefficient kappa de Cohen entre agents de valeurs proches de zéro à des valeurs proches de un. Une fois les explications fournies, les décisions des trois agents LLM concordent presque parfaitement avec celles d’une forêt aléatoire entraînée sur les mêmes attributions, ce qui suggère, dans les limites de l’échantillon évalué (cinq instances par condition), un transfert du signal discriminant. Le mémoire étend l’article conférence par une revue de littérature élargie, une formalisation méthodologique approfondie et une discussion des implications opérationnelles. Explanations produced by Explainable Artificial Intelligence (XAI) methods are increasingly required to audit fraud detection systems deployed on public blockchains, yet most studies still evaluate them through proxy classification metrics such as F1 and AUC. This thesis addresses the gap by introducing a reproducible, multi-dimensional evaluation framework that jointly scores explanations along four complementary axes : fidelity, stability, domain alignment through a new Blockchain Rule Alignment Score (BRAS), and downstream usefulness assessed with a triad of Large Language Model (LLM) agents and a Machine Learning baseline. The framework is motivated by the four structural gaps identified by Zafar and Wu in their recent systematic review of 49 XAI studies on fraud detection, namely the prevalence of predictive surrogate metrics, the data-centric distortions induced by synthetic oversampling, the scarcity of human-centred evaluation, and the methodological monoculture around SHAP. We instantiate the framework on the Elliptic Bitcoin and Ethereum Fraud datasets, across five explainers (SHAP, LIME, Integrated Gradients, GNNExplainer, GraphLIME) and four classifiers (Random Forest, LightGBM, Temporal Graph Convolutional Network, GraphSAGE). SHAP dominates on tabular models while Integrated Gradients wins on graph models. Adding explanations to LLM prompts raises Decision Accuracy from 0.52–0.79 to 0.81–0.94 and inter-agent Cohen’s Kappa from near zero to near one. Once explanations are provided, the three LLM agents reach near-perfect agreement with a Random Forest trained on the same attributions, which suggests, within the limits of the evaluated sample (five instances per condition), that XAI outputs transfer the discriminative signal of the teacher model. The thesis further extends the conference paper with an expanded literature review, an in-depth methodological formalisation, complementary discussions on the orthogonality of the four axes, and a reflection on the operational implications for compliance pipelines.
+How can a computational system preserve legitimate authority when its governing policies, operational states, and authorization conditions evolve over time? More fundamentally, what information must survive these transformations to preserve the integrity of future decisions? This research develops a mathematical framework for authorization continuity, behavioral equivalence, adaptive authority preservation, and the limits of information retention. Beginning with a wallet-independent state-transition model, the manuscript establishes formal conditions under which ordinary execution, epoch renewal, and independently governed recovery preserve authorization safety. It then extends this foundation into an investigation of information sufficiency, characterizing which distinctions between historical states must survive to preserve future computational behavior. The principal research contributions include: Authorization safety across epochs: Formal invariants governing action-bound approvals, epoch isolation, quorum integrity, and independently authorized recovery. Behavioral minimality and information sufficiency: Characterizations of the retained state necessary to distinguish future authorization behavior under explicitly declared assumptions. Exact coinductive characterization: Greatest-fixed-point formulations of behavioral equivalence across full operational states and clean-state representations. Adaptive authority preservation: Mathematical analysis of how evolving operation sets, observation semantics, and evidence availability alter previously established behavioral equivalences. Irrecoverable information loss: Reconstruction impossibility results and quantitative lower bounds on the supplementary information necessary to restore distinctions lost under earlier representations. Compositional boundaries: Conditions under which independently sufficient representations remain sufficient in combined systems, alongside counterexamples involving coupled authority and recovery dependencies. The analytical development is accompanied by nine phases of computational and formal qualification, including Lean 4 mechanization, Z3 satisfiability checks, exhaustive bounded state-space exploration, independent reference-model comparisons, deterministic counterexamples, and reproducible experimental artifacts. Although motivated by earlier research into ledger–wallet authorization, the resulting framework is independent of any particular cryptographic primitive, blockchain protocol, or wallet implementation. Its findings have potential relevance to distributed computing, governed agentic AI, cybersecurity, persistent virtual environments, and other computational systems required to preserve legitimate authority through structural and operational evolution. The manuscript explicitly distinguishes mathematical guarantees from bounded computational evidence, implementation correspondence, and unresolved operational obligations. At its foundation lies a broader principle of computational continuity: Information that appears redundant under present conditions may become indispensable under future conditions. Preserving authority through change therefore requires understanding not only what a system knows today, but which distinctions it must remain capable of making tomorrow.
 
 ---
 
-## 58. [A credit transfer token framework for trust propagation in multi tier supply chain finance](<https://doi.org/10.1007/s44354-026-00062-x>)
+## 99. [Were the Promises It Read Kept? A Pre-registered, Exploratory Audit of Self-Written Promises in One Record-Continued LLM Agent, Ending in a Downgrade](<https://doi.org/10.5281/zenodo.25470035>)
+
+- 作者：Wunjong Shin
+- 发表日期：2026-12-21
+- 引用次数：1
+- DOI：https://doi.org/10.5281/zenodo.25470034
+- [打开 PDF](<https://zenodo.org/records/25470035/files/main.pdf>)
+
+**摘要：**
+
+An LLM agent that is continued across sessions through written records can leave its next session a promise. This preprint reports an internally pre-registered (hash-sealed), exploratory audit of 63 such self-written promise clauses from 19 nights of one long-running personal LLM agent (Korean-language), judged against the agent's activity log by two LLM judges from different vendors with a third on disagreement. The pre-registered decision table returned its lowest cell: one primary judge did not meet the registered test-retest threshold (26 of 29; Wilson 95% lower bound 0.736 against 0.80), so the study is reported as a case description. Descriptively, 24 of 48 clauses labelled kept, partial or not found were labelled kept (R = 0.500; night-level bootstrap 95% interval 0.333-0.660); two pre-specified alternative vote-combination rules give 0.387 and 0.277. The judging stage was completed with a documented deviation (16 votes re-collected after a usage-limit failure); with only the votes the protocol would have kept, the planted-violation check gives 16 of 20, below its line of 18. There are no human judgments and no causal or identity claim. The supplement contains the sealed protocol, addenda, judge instructions, code, blind reviews and OpenTimestamps receipts (local paths, names and accounts masked; see REDACTION\_NOTE.md and HASHMAP.md), the aggregate result files and the LaTeX source. Clause texts, logs and raw judge responses are not released. The preprint has not been peer reviewed. A companion study by the same author is at https://doi.org/10.5281/zenodo.25454184. Competing interests: I sell small digital products related to AI agent operations and hold patent applications on agent record-keeping and oversight methods.
+
+---
+
+## 100. [A credit transfer token framework for trust propagation in multi tier supply chain finance](<https://doi.org/10.1007/s44354-026-00062-x>)
 
 - 作者：Zengkui Zhao; Soodamani Ramalingam; Alexios Mylonas
 - 发表日期：2026-12-21
 - 引用次数：0
 - DOI：https://doi.org/10.1007/s44354-026-00062-x
+- [打开 PDF](<https://link.springer.com/content/pdf/10.1007/s44354-026-00062-x.pdf>)
 
 **摘要：**
 
@@ -808,7 +1367,7 @@ Small and medium-sized enterprises (SMEs) face persistent financing barriers in 
 
 ---
 
-## 59. [Fuzzy Segmentation, Possibilistic Modeling, and Information Fusion for Uncertainty-Aware Brain MRI Processing](<https://doi.org/10.21203/rs.3.rs-12169685/v1>)
+## 101. [Fuzzy Segmentation, Possibilistic Modeling, and Information Fusion for Uncertainty-Aware Brain MRI Processing](<https://doi.org/10.21203/rs.3.rs-12169685/v1>)
 
 - 作者：Khmila Habiba
 - 发表日期：2026-12-21
@@ -822,7 +1381,7 @@ Medical image interpretation is affected by noise, partial-volume effects, inten
 
 ---
 
-## 60. [STRATA: An Observability-Aware Benchmark for Cross-Layer Attack Detection in Proof-of-Work Blockchains — Experimental Artifacts v1.0.0](<https://doi.org/10.5281/zenodo.25466793>)
+## 102. [STRATA: An Observability-Aware Benchmark for Cross-Layer Attack Detection in Proof-of-Work Blockchains — Experimental Artifacts v1.0.0](<https://doi.org/10.5281/zenodo.25466793>)
 
 - 作者：Erick Armando Hernández Díaz
 - 发表日期：2026-12-21
@@ -835,7 +1394,7 @@ This dataset accompanies STRATA: An Observability-Aware Benchmark for Cross-Laye
 
 ---
 
-## 61. [Market Liquidity and Trading Volume Relate to Returns of Major Cryptocurrencies: Random-Effects Panel Evidence for 2021–2024](<https://doi.org/10.37641/jiakes.v14i6.5344>)
+## 103. [Market Liquidity and Trading Volume Relate to Returns of Major Cryptocurrencies: Random-Effects Panel Evidence for 2021–2024](<https://doi.org/10.37641/jiakes.v14i6.5344>)
 
 - 作者：Andriani Andriani; Bambang Hermantoro; Fajri Akbar
 - 发表日期：2026-12-21
@@ -849,7 +1408,21 @@ Cryptocurrency markets are highly volatile, and the roles of liquidity and tradi
 
 ---
 
-## 62. [Research Notes on Tree Automata](<https://doi.org/10.5281/zenodo.25498401>)
+## 104. [Simultaneous-Claim Hall Obstructions Hidden by Individually Valid Service Proofs](<https://doi.org/10.17613/6avez-xz394>)
+
+- 作者：Wanhong HUANG
+- 发表日期：2026-12-21
+- 引用次数：0
+- DOI：https://doi.org/10.17613/6avez-xz394
+- [打开 PDF](<https://works.hcommons.org/records/19h82-44r45/files/Simultaneous-Claim%20Hall%20Obstructions%20Hidden%20by%20Individually%20Valid%20Service%20Proofs.pdf>)
+
+**摘要：**
+
+Public benefit agencies, emergency shelter networks, regional hospital transfer systems, municipal housing-voucher registries, and collective legal-aid dockets routinely certify entitlement compliance through individual service proofs. Under this standard architecture, an auditor verifies for each claimant individually that at least one eligible, affordable, and timely resource unit exists, while separate macro-level balance sheets confirm that aggregate nominal capacity exceeds aggregate demand. Both checks can succeed simultaneously while collective service delivery remains mathematically impossible. Whenever rival, indivisible, time-bound obligations share constrained neighborhoods, individually valid service proofs conceal global simultaneous-claim Hall obstructions in which a bottleneck coalition of claimants silently double-books the same scarce pool. This monograph develops a unified mathematical, machine-checked, empirical, and institutional theory of hidden simultaneous-claim obstructions. Grounded in three-register epistemology, the framework formalizes individual ticket verification as a manifesture projection that collapses distinct relational capacity topologies onto identical passing audit logs, proving exact fiber non-factorization between individual validity and simultaneous fulfillment. Extending classical Hall, Ore, Gale, and Dulmage–Mendelsohn matching theory to capacitated service networks and bundled hypergraph entitlements, the study establishes weak and exact strong-duality witness certificates, proves an infinite local-audit separation hierarchy demonstrating that exhaustive coalition audits up to any fixed order remain blind to larger bottleneck collisions, and derives lattice closure of maximum-deficiency witnesses from neighborhood submodularity to isolate canonical minimal obstruction kernels alongside inclusion-minimal irreducible witnesses. Every core combinatorial, submodular, duality, monotonicity, and rule-migration theorem is mechanized in a self-contained Lean formalization with zero admitted steps. Complementary exact finite enumerations, multi-regime civic network phase-transition simulations, audit-complexity benchmarks, and four constructed municipal overload case studies reveal a broad silent failure regime strictly below full aggregate utilization, expose massive combinatorial blindness in local subset sampling, and quantify extreme normative underdetermination across alternative maximum allocations. To reform public-sector auditing under privacy and non-sovereign humility constraints, the monograph pairs global flow-cut verification with homomorphic collective capacity-conservation proofs that emit compact obstruction certificates without publishing individual dossiers. Formal monotonicity results and remedy simulations separate rigid silo earmarking, blind aggregate expansion, witness-guided targeted capacity injection, zero-capacity eligibility bridging, and capacity-matched subgroup reserves against sequential crowding-out, closing with adversarial firewalls and prospective falsifiable audit protocols.
+
+---
+
+## 105. [Research Notes on Tree Automata](<https://doi.org/10.5281/zenodo.25498401>)
 
 - 作者：Matthías Páll Gissurarson
 - 发表日期：2026-12-21
@@ -862,7 +1435,7 @@ This deposit preserves an original research manuscript for the purpose of docume
 
 ---
 
-## 63. [Exchange rate spillovers and dynamic connectedness in the Fragile Five economies: Evidence from the TVP-VAR connectedness approach](<https://doi.org/10.18488/29.v13i4.5418>)
+## 106. [Exchange rate spillovers and dynamic connectedness in the Fragile Five economies: Evidence from the TVP-VAR connectedness approach](<https://doi.org/10.18488/29.v13i4.5418>)
 
 - 作者：Khwazi Magubane
 - 发表日期：2026-12-21
@@ -876,12 +1449,13 @@ This study examines the dynamic connectedness of exchange rates among the Fragil
 
 ---
 
-## 64. [First-Minute Volatility in Bitcoin: A Retrospective Out-of-Sample Evaluation of Within-Hour Price Movement on Binance](<https://doi.org/10.5281/zenodo.25497717>)
+## 107. [First-Minute Volatility in Bitcoin: A Retrospective Out-of-Sample Evaluation of Within-Hour Price Movement on Binance](<https://doi.org/10.5281/zenodo.25497717>)
 
 - 作者：Mikhail Klemin
 - 发表日期：2026-12-21
 - 引用次数：0
 - DOI：https://doi.org/10.5281/zenodo.25497717
+- [打开 PDF](<https://zenodo.org/records/25497718/files/paper.pdf>)
 
 **摘要：**
 
@@ -889,12 +1463,27 @@ An independent working paper on when absolute price movements occur within Bitco
 
 ---
 
-## 65. [The Agent in the Photo — Language models, prompt-agents, mesh networks, and NFT locks in the prompt computer nobody can unplug](<https://doi.org/10.5281/zenodo.25506360>)
+## 108. [Semantic Landing 14- The Validity Court of Enterprise Memory- Linearised Ledgers, Hash Evidence Chains and a Finite Model of Verifiable Forgetting](<https://doi.org/10.5281/zenodo.25478309>)
+
+- 作者：Changzheng Zhou; Ziqing Zhou
+- 发表日期：2026-12-21
+- 引用次数：0
+- DOI：https://doi.org/10.5281/zenodo.25478308
+- [打开 PDF](<https://zenodo.org/records/25478309/files/Semantic%20Landing%2014%20-%20The%20Validity%20Court%20of%20Enterprise%20Memory%20-%20Linearised%20Ledgers,%20Hash%20Evidence%20Chains%20and%20a%20Finite%20Model%20of%20Verifiable%20Forgetting.pdf>)
+
+**摘要：**
+
+The failure of an enterprise memory system is not exhausted by the case in whicha retrieval returns nothing. The commoner failure is to recite information thathas already expired as if it were current fact, to let several versions enter one andthe same answer, or to assemble records that are individually lawful field by fieldinto a context where none of them applies. This article treats these failures as onequestion: whether the validity of a claim is decidable by machine. A finite model isbuilt in which memory rows live in an append-only linearised ledger; each row carriesa context tag, a topic tag, a version, a source digest, an extraction digest, a validitypredicate and a state trajectory. Reads take, from the active state only, the rowof maximal version. A hash chain threads the raw fact, the extracted conclusion,the model adoption and the execution receipt into a structure whose first mismatchis localisable. Forgetting terminates in a sealed receipt that is publicly verifiableand cannot be written back. Four theorems are proved inside this model. The firststates that under an append-only ledger and a total order of commits, reads satisfyversion dominance and never return content that has left the active state. Thesecond reduces any undetected rewriting of the chain to a hash collision and showsthat the location of the first mismatch is tight. The third gives the covering lowerbound for periodic global refresh: with n rows and at most q predicate evaluationsper round, the worst-case detection delay is exactly the ceiling of n/q, so no fixedrefresh with q < n can replace a row-wise predicate. The fourth gives the thresholdat which honest verification and false reporting part company, the boundary beingfixed jointly by reward, penalty, audit probability and verification cost. Finiteenumerations of the state machine and of the scheduling bound, a registrationledger of every numbered statement, and a hygiene record of the appendices closethe article.
+
+---
+
+## 109. [The Agent in the Photo — Language models, prompt-agents, mesh networks, and NFT locks in the prompt computer nobody can unplug](<https://doi.org/10.5281/zenodo.25506360>)
 
 - 作者：Larry Brunken
 - 发表日期：2026-12-21
 - 引用次数：0
 - DOI：https://doi.org/10.5281/zenodo.25506360
+- [打开 PDF](<https://zenodo.org/records/25506360/files/AAA-AGENT-IN-THE-PHOTO-ADDENDUM-V2-V3-FINAL-COPY.pdf>)
 
 **摘要：**
 
@@ -902,7 +1491,7 @@ This paper extends We Thought It Was Money — The prompt computer nobody can un
 
 ---
 
-## 66. [Blockchain implementation modes in dual-channel remanufacturing supply chains: equilibrium pricing and profit comparisons](<https://doi.org/10.3389/fphy.2026.1944414>)
+## 110. [Blockchain implementation modes in dual-channel remanufacturing supply chains: equilibrium pricing and profit comparisons](<https://doi.org/10.3389/fphy.2026.1944414>)
 
 - 作者：Xiaonan Zhu; Yang Bai; Bin Wan
 - 发表日期：2026-12-21
@@ -916,12 +1505,13 @@ Introduction Limited consumer trust in the quality of remanufactured products ca
 
 ---
 
-## 67. [The Agent in the Photo — Language models, prompt-agents, mesh networks, and NFT locks in the prompt computer nobody can unplug](<https://doi.org/10.5281/zenodo.25509074>)
+## 111. [The Agent in the Photo — Language models, prompt-agents, mesh networks, and NFT locks in the prompt computer nobody can unplug](<https://doi.org/10.5281/zenodo.25509074>)
 
 - 作者：Larry Brunken
 - 发表日期：2026-12-21
 - 引用次数：0
 - DOI：https://doi.org/10.5281/zenodo.25509074
+- [打开 PDF](<https://zenodo.org/records/25509074/files/AAA-AGENT-IN-THE-PHOTO-ADDENDUM-V2-V3-FINAL-COPY.pdf>)
 
 **摘要：**
 
@@ -929,7 +1519,49 @@ This paper extends We Thought It Was Money — The prompt computer nobody can un
 
 ---
 
-## 68. [Do Bitcoin transactions still need 6 confirmations? (v1.1)](<https://doi.org/10.5281/zenodo.25497699>)
+## 112. [A Modular Pipeline for Brain MRI Classification, Segmentation, Explainability and Uncertainty on BRISC 2025: Results, Failure Analysis and Methodological Pitfalls](<https://doi.org/10.21203/rs.3.rs-12201352/v1>)
+
+- 作者：Naceur Atoui; Habiba Khemila
+- 发表日期：2026-12-21
+- 引用次数：0
+- DOI：https://doi.org/10.21203/rs.3.rs-12201352/v1
+- [打开 PDF](<https://www.researchsquare.com/article/rs-12201352/v1.pdf?c=1797893022000>)
+
+**摘要：**
+
+Background: Automated analysis of brain MRI requires more than classification accuracy: tumor localisation, interpretable outputs and an indication of prediction reliability are also needed. Methods: We assembled a modular (not end-to-end) pipeline on the BRISC 2025 dataset (6,000 2D MRI slices described as contrast-enhanced T1-weighted): four-class classification (glioma, meningioma, pituitary tumor, no tumor) with Efficient-NetB0, tumor segmentation with two U-Net variants, Grad-CAM/Grad-CAM++ explanations, and Monte Carlo (MC) dropout-style stochastic inference. We also measured robustness to image perturbations. All results come from single training runs on the official data splits. Results: The frozen-backbone classifier reached 95.9% test accuracy (95% CI 94.5–97.0), macro-F1 0.962 and MCC 0.944; most errors were glioma–meningioma confusions. Accuracy was stable under mild brightness and contrast changes but fell under Gaussian noise (84.8% at σ = 15) and central cropping (77.5% at 15% per side). The second U-Net configuration, which included dropout and architectural modifications, reached a per-image mean Dice of 0.795 (median 0.914), compared with 0.777 for the baseline U-Net. The batch- wise Dice reported by Keras (0.831) overstated per-image performance. Stochastic-inference outputs showed almost no variation between passes and did not track segmentation quality; we regard these analyses as inconclusive. Conclusions: The pipeline yields high headline scores, But the absence of patient identifiers, the lack of duplicate control, single-run evaluation and implementation limitations in the uncertainty analyses preclude any claim of generalisation or clinical validity. We document these pitfalls so that future evaluations can avoid them.
+
+---
+
+## 113. [Analyse modulaire de l'IRM cérébrale sur BRISC 2025 : classification, segmentation, explicabilité et incertitude — résultats, échecs et enseignements méthodologiques A Modular Approach to Brain MRI Analysis on BRISC 2025: Classification, Segmentation, Explainability and Uncertainty — Findings, Failures and Methodological Lessons](<https://doi.org/10.5281/zenodo.25506995>)
+
+- 作者：Naceur Atoui; Habiba Khemila
+- 发表日期：2026-12-21
+- 引用次数：0
+- DOI：https://doi.org/10.5281/zenodo.25506995
+- [打开 PDF](<https://zenodo.org/records/25506996/files/Article_BRISC2025_FR.pdf>)
+
+**摘要：**
+
+OpenAlex 暂未提供摘要。
+
+---
+
+## 114. [Ubiquitous Knowledge, Anchored Resources (UKAR): An architecture for private, multilingual, multi-device personal AI, with Hybrid Social as reference implementation](<https://doi.org/10.5281/zenodo.25488925>)
+
+- 作者：Giovanni P Barabino
+- 发表日期：2026-12-21
+- 引用次数：0
+- DOI：https://doi.org/10.5281/zenodo.25488924
+- [打开 PDF](<https://zenodo.org/records/25488925/files/UKAR_HybridSocial_Paper_en.pdf>)
+
+**摘要：**
+
+Personal knowledge today is scattered across several devices (a home PC, an office PC, personal and company phones), written in several languages, and increasingly processed by language models that run in someone else's cloud. We propose UKAR, Ubiquitous Knowledge, Anchored Resources, an architecture in which what is learned from a person's resources travels freely, encrypted, across all of that person's devices, while the resources themselves never leave the device where they live. We call each such device a Resource Reference Point (RRP). Knowledge is represented as short extracted facts with multilingual vectors and a provenance register; each RRP publishes an encrypted "edition" of the resources it owns and receives the editions of all the others, under a single-writer rule that removes conflicts. Because the vector space is shared and the language model is not, every RRP uses the same knowledge with the cognitive power it can afford: a 2-billion-parameter model on a phone, 4 to 20 billion on a PC, and around one hundred billion on a desk-side AI workstation. A multilingual embedding model lets a question in one language retrieve facts written in another. We state six invariants of the architecture, describe its cryptography and synchronisation protocol, and present Hybrid Social, a working prototype (Windows and Android) in which a personal assistant, Ibri, supports confidential conversations among people who speak different languages. We then discuss application scenarios in medicine, finance, commercial negotiation, law and industrial maintenance, in which RRPs equipped with the author's Quantalia box run specialised models and multiple semantic hyperspaces to support local decisions and, in the opposite direction, return validated facts that enlarge the shared base knowledge. We relate UKAR to the argument that large language models are transferable semantic operators that can augment the individual (Barabino 2026b). The prototype has not yet been evaluated with users; we close with limits and testable claims.
+
+---
+
+## 115. [Do Bitcoin transactions still need 6 confirmations? (v1.1)](<https://doi.org/10.5281/zenodo.25497699>)
 
 - 作者：The Economic Node
 - 发表日期：2026-12-21
@@ -942,12 +1574,13 @@ Study F17, version 1.1. From January 2015 to November 2026, how strongly do coin
 
 ---
 
-## 69. [The Agent in the Photo — Language models, prompt-agents, mesh networks, and NFT locks in the prompt computer nobody can unplug](<https://doi.org/10.5281/zenodo.25508126>)
+## 116. [The Agent in the Photo — Language models, prompt-agents, mesh networks, and NFT locks in the prompt computer nobody can unplug](<https://doi.org/10.5281/zenodo.25508126>)
 
 - 作者：Larry Brunken
 - 发表日期：2026-12-21
 - 引用次数：0
 - DOI：https://doi.org/10.5281/zenodo.25508126
+- [打开 PDF](<https://zenodo.org/records/25508126/files/AAA-AGENT-IN-THE-PHOTO-ADDENDUM-V2-V3-FINAL-COPY.pdf>)
 
 **摘要：**
 
@@ -955,7 +1588,7 @@ This paper extends We Thought It Was Money — The prompt computer nobody can un
 
 ---
 
-## 70. [Simulating Information Security Dynamics in an AI-Driven Organisational Environment](<https://doi.org/10.21203/rs.3.rs-11961979/v1>)
+## 117. [Simulating Information Security Dynamics in an AI-Driven Organisational Environment](<https://doi.org/10.21203/rs.3.rs-11961979/v1>)
 
 - 作者：Jake Samuels; Lowri Williams; Eirini Anthi; Jason R. C. Nurse
 - 发表日期：2026-12-21
@@ -969,7 +1602,7 @@ Cyberattacks against public and private organisations are becoming increasingly 
 
 ---
 
-## 71. [Measuring interlayer dependence of large degrees in multilayer inhomogeneous random graphs](<https://doi.org/10.5281/zenodo.25490339>)
+## 118. [Measuring interlayer dependence of large degrees in multilayer inhomogeneous random graphs](<https://doi.org/10.5281/zenodo.25490339>)
 
 - 作者：Zhuoye Han; Tiandong Wang
 - 发表日期：2026-12-21
@@ -982,12 +1615,27 @@ This reproducibility package accompanies the article “Measuring interlayer dep
 
 ---
 
-## 72. [Análise dos Retornos do Bitcoin e de Indicadores Financeiros Globais: uma Investigação sobre os Ciclos de 2014 a 2020 (Utilizando como Ano-Base 2017)](<https://doi.org/10.7769/gesec.v17i12.5715>)
+## 119. [ЦИФРОВІ ФІНАНСОВІ ТЕХНОЛОГІЇ НА РИНКУ ФІНАНСОВИХ ПОСЛУГ ТА ЇХ ВПЛИВ НА БАНКІВСЬКУ СИСТЕМУ УКРАЇНИ](<https://doi.org/10.32782/2786-8141/2026-17-10>)
+
+- 作者：Mariia Huba; Oksana Ponomarova; Д. О. Нарівська
+- 发表日期：2026-12-21
+- 引用次数：0
+- DOI：https://doi.org/10.32782/2786-8141/2026-17-10
+- [打开 PDF](<https://transformations.in.ua/index.php/journal/article/download/373/358>)
+
+**摘要：**
+
+У статті досліджено сутність цифрових фінансових технологій на ринку фінансових послуг (FinTech) та їхній вплив на банківську систему України. Основну увагу зосереджено на трансформації традиційних банківських моделей під впливом цифровізації та зростанні ролі технологічних фінансових сервісів. Проаналізовано шість ключових цифрових банківських технологій, зокрема мобільний банкінг, штучний інтелект і машинне навчання, блокчейн і смарт-контракти, відкритий банкінг (Open Banking) та хмарні технології. Визначено основні сфери їх застосування, переваги, потенційні ризики та поточний рівень упровадження в банківському секторі України. Проведено порівняльний аналіз зазначених технологій, що дало змогу визначити їхню роль у підвищенні доступності, швидкості, безпеки та ефективності банківських послуг. Проаналізовано динаміку розвитку цифрового банкінгу в Україні за 2020–2024 роки, зокрема частку безготівкових розрахунків, кількість активних користувачів мобільного банкінгу, кількість FinTech-компаній, обсяги безготівкових операцій, кількість банківських відділень і розвиток онлайн-кредитування. Доведено, що цифровізація сприяє розширенню дистанційного банківського обслуговування, зниженню операційних витрат, покращенню клієнтського досвіду та посиленню конкуренції між традиційними банками і FinTech-компаніями. Окрему увагу приділено розвитку FinTech-екосистеми та трансформації банків у технологічно орієнтовані фінансові платформи. У статті також ідентифіковано та класифіковано основні кіберзагрози в банківському секторі, зокрема фішинг і соціальну інженерію, DDoS-атаки, витік даних, інсайдерські загрози, шкідливе програмне забезпечення та програми-вимагачі, а також атаки на банківські API. Розглянуто відповідні методи запобігання та мінімізації цих загроз. Наголошено, що поглиблення цифровізації потребує не лише технологічної модернізації, а й посилення кібербезпеки та підвищення цифрової фінансової грамотності населення. Запропоновано шість пріоритетних напрямів удосконалення цифровізації банківського сектору України: розвиток регуляторної інфраструктури, технологічна модернізація, підвищення цифрової грамотності, розвиток відкритого банкінгу, підготовка до впровадження цифрової гривні (CBDC) та міжнародна стандартизація. Запропоновані заходи спрямовані на забезпечення сталої цифрової трансформації, стійкості, конкурентоспроможності та європейської інтеграції банківської системи України.
+
+---
+
+## 120. [Análise dos Retornos do Bitcoin e de Indicadores Financeiros Globais: uma Investigação sobre os Ciclos de 2014 a 2020 (Utilizando como Ano-Base 2017)](<https://doi.org/10.7769/gesec.v17i12.5715>)
 
 - 作者：Edison Conde Perez dos Santos; Armando Celestino Gonçalves Neto; Rodrigo Ventura; Gustavo Bastos de Andrade
 - 发表日期：2026-12-21
 - 引用次数：0
 - DOI：https://doi.org/10.7769/gesec.v17i12.5715
+- [打开 PDF](<https://ojs.revistagesec.org.br/secretariado/article/download/5715/3836>)
 
 **摘要：**
 
@@ -995,7 +1643,35 @@ Considerando que o imposto de renda sobre criptoativos incide sobre o ganho real
 
 ---
 
-## 73. [Preregistration of H1: TradingBox Bitcoin mempool programme (second deposit)](<https://doi.org/10.17605/osf.io/wf9en>)
+## 121. [Disclosures of Dread – Introduction. “How did we get into this mess?”](<https://doi.org/10.14746/cis.2026.62.1>)
+
+- 作者：Marek Chojnacki; Magdalena Żardecka
+- 发表日期：2026-12-21
+- 引用次数：0
+- DOI：https://doi.org/10.14746/cis.2026.62.1
+- [打开 PDF](<https://pressto.amu.edu.pl/index.php/cis/article/download/59505/47447>)
+
+**摘要：**
+
+Disclosures of DreaD -introDuction "How did we get into this mess?" No one could presumably have anticipated the current state of human society -which, as we have only recently come to realise, has become a global community. The most apt way to describe this situation is 'complete surprise.' "Things needed to get better…," says a disillusioned Jürgen Habermas before leaving this world, noting "a profoundly altered global situation" as well as "the pusillanimity of a largely unresisting civil society" in the face of "the democratically legitimized dismantling" of democracy (although stating at the same time that "we can't let defeatism have the last word"; Habermas, 2025; 2026). "How did we get into this mess? We live in a strange world for which we still lack a proper word," Slavoj Žižek admits helplessly today in his report on the state of political reality (Žižek, 2023: 30). We live in a chaos; the world is slipping through our fingers; once again it is 'out of joint' -it has come off its hinges, as Hamlet had already observed; this time, however, it seems to have come off for good, and no one will put it back on its hinges. This state of chaos -whilst some quasi-order persists, an order that cannot be trusted or relied upon -is symbolised by the phenomenon of cryptocurrencies, as described by Catherine Malabou, whom Žižek quotes: "The philosopher Catherine Malabou sees cryptocurrencies as a sign that the global capitalist system 'is beginning its anarchist turn. \[…\] How else are we to describe such phenomena as decentralized currencies, the end of the state's monopoly, the obsolescence of the mediating role played by banks, and the decentralization of exchanges and transactions?' Sounds nice; but, as Malabou immediately points out, 'the semantics of anarchism that give ultra capitalism its new tonality changes nothing as regards the
+
+---
+
+## 122. [Blockchain in Trade Finance: Operational Efficiency, Environmental Sustainability, and Hybrid Governance](<https://doi.org/10.3390/su182413096>)
+
+- 作者：Jyoti Agarwal; Hissah Altamimi
+- 发表日期：2026-12-21
+- 引用次数：0
+- DOI：https://doi.org/10.3390/su182413096
+- [打开 PDF](<https://www.mdpi.com/2071-1050/18/24/13096/pdf>)
+
+**摘要：**
+
+Blockchain is promoted to make trade finance faster, more transparent and more inclusive, but its environmental effects and governance requirements remain contested. This study examines four documented initiatives—the Ornua–Barclays letter-of-credit transaction (2016), TradeLens (2018–2023), the OCP Group–Trade and Development Bank fertilizer transactions (2021) and komgo (launched in 2018)—through a qualitative comparative case analysis of secondary documents published between 2015 and 2025. Each reported outcome is classified by evidence type, and the environmental analysis separates the footprint of ledger infrastructure from the effects of document digitization and logistics optimization. The cases report large reductions in document-processing time, from 7–10 days to under four hours for the Ornua transaction and from about ten days to one hour for letter-of-credit issuance on komgo; these figures are reported by the participating organizations and have not been independently audited. None of the cases publishes a measured energy or emissions figure, so no net carbon effect can be attributed to blockchain in trade finance, and none provides firm-level evidence that small and medium-sized enterprises gained access to finance. The discontinuation of TradeLens and of comparable networks shows that technical feasibility does not secure adoption. The study defines hybrid governance as the allocation of functions between a permissioned ledger and off-chain legal, compliance and consortium arrangements, and identifies the conditions under which such arrangements may support more sustainable trade-finance processes.
+
+---
+
+## 123. [Preregistration of H1: TradingBox Bitcoin mempool programme (second deposit)](<https://doi.org/10.17605/osf.io/wf9en>)
 
 - 作者：Martin Deduytschaever
 - 发表日期：2026-12-21
@@ -1008,12 +1684,41 @@ Pre-registration of H1, TradingBox mempool programme (second deposit, public ver
 
 ---
 
-## 74. [The Agent in the Photo — Language models, prompt-agents, mesh networks, and NFT locks in the prompt computer nobody can unplug](<https://doi.org/10.5281/zenodo.25502149>)
+## 124. [Algebraic Rateless Set Reconciliation: Scale-Free Integer Samplers, Artin-Schreier Peeling, Banded Ribbon Subspace-MUSIC Sketches, and Two-Plane Haar-Wavelet Unknown-Difference Reconciliation](<https://doi.org/10.5281/zenodo.25497765>)
+
+- 作者：Christopher A. Taylor
+- 发表日期：2026-12-21
+- 引用次数：0
+- DOI：https://doi.org/10.5281/zenodo.25497764
+- [打开 PDF](<https://zenodo.org/records/25497765/files/03_algebraic_rateless_set_reconciliation_pdflatex.pdf>)
+
+**摘要：**
+
+Two parties holding large, nearly equal sets seek their directional differences without knowing the difference cardinality. This paper discloses seven algebraic set-reconciliation constructions spanning coded-cell rateless streaming, two-plane dyadic-Haar rateless synchronization, and archived two-flight short-label synchronization. First, coded-cell rateless streaming combines exact integer skip sampling, cache-resident radix-slab ingestion, degree-two Artin-Schreier recovery over GF(2^64), deterministic Packet-0 BCH decoding, and verification before output mutation; on Zen 5 at N = 1,000,000 and d = 1,000, it records 13.14 B/diff (16.96 ms 1T sender, 0.25 ms decode) for 20-byte pairs, 13.77 B/diff (16.89 ms 1T / 2.33 ms 8T sender, 0.24-0.27 ms decode) for 21-byte pairs on 8-byte keys, and 44.84 B/diff (30.00 ms 1T / 4.09 ms 8T sender, 0.34-0.36 ms decode) on 32-byte keys. Second, two-plane dyadic-Haar rateless synchronization combines four-round AESENC Feistel splits, odd-valued dual modular verification (DualVtc128), two depth-15 GF(2^48) (0x2D) Haar trees with zero-bit parent-parity deduction, 128-group disjoint-leaf 512-column slab-major M4RI plus 11 dense GF(256) rows, and one-bit modulo-4 stateless orientation. In certified Zen 5 benchmarks (fixed max\_diff = 100,000, blind\_geom16, 0 feedback), borrowed payload reaches 9.728 / 9.325 / 9.187 B/diff on 8-byte keys (8.718 min at d = 36,721) and 34.784 / 34.102 / 33.046 B/diff on lossless 32-byte keys at d = 1,000 / 10,000 / 100,000 (9.187 / 34.669 stateless), using 12.42-15.75 MiB combined decoder and 8-worker RAM (0 internal index). Third, archived two-flight profiles combine self-reciprocal RS sketches, ribbons, and GF(4) subspace identification. The active engines are implemented in Ocelot (https://github.com/catid/ocelot, 61-function C99 API) with 34 Lean 4 theorems.
+
+---
+
+## 125. [Proof of Improvement: Decentralized Consensus for Recursive Self-Improvement in Multi-Agent Systems](<https://doi.org/10.21203/rs.3.rs-12158565/v1>)
+
+- 作者：Jie You
+- 发表日期：2026-12-21
+- 引用次数：0
+- DOI：https://doi.org/10.21203/rs.3.rs-12158565/v1
+- [打开 PDF](<https://www.researchsquare.com/article/rs-12158565/v1.pdf?c=1797879622000>)
+
+**摘要：**
+
+Recursive self-improvement (RSI) is bottlenecked by the reliability of its improvement signal: learned judges can be gamed, self-rewarding loops collapse, and a verifier co-located with the candidate patch can be forged. We present Proof-of-Improvement Consensus (PoIC), a decentralized protocol that makes the improvement signal itself the object of agreement. Each agent maintains a hash-linked lineage of self-modifications; a proof of improvement couples candidate generation with grounded verification; a receiver-side, Byzantine-trimmed quorum issues acceptance certificates; and fork choice maximizes cumulative verified gain under a verification hierarchy in which weak signals may veto but never contribute positive weight. We prove an exponential safety bound on harmful adoptions, that adversarial fork-choice power is bounded by capability rather than by the fraction of controlled agents, a space-for-time law G\_T=O(λTlogn), and that q-F independent execution domains defeat co-located verifier capture; we further establish bounded termination, reflective decoupling from the Löbian self-trust obstruction, and a governance theorem for frontier coding-agent runtimes. Experiments with real LLM agents (four frozen backbones served through the DashScope API, 3,600 HumanEval-graded cells, 135 live judge calls and an online closed loop) give cumulative grounded gain 0.840±0.488 versus -0.203 for majority vote, 0.50 versus 5.20 harmful adoptions, and held-out pass@1 0.900 versus 0.467 for judge-only selection. On the official SWE-bench\_Lite test split, a co-located hook flips 6/6 clean RESOLVED\_NO verdicts to RESOLVED\_FULL, whereas PoIC is the only acceptance policy among four that adopts genuinely applicable patches (2/2, zero harmful adoptions) across 16 official instances and 80 real-LLM candidate patches. An end-to-end mini-SWE-agent submission chain (26 ACI trajectories) gives 0/6 harmful adoptions for PoIC versus 6/6 for receiver-free baselines.
+
+---
+
+## 126. [The Agent in the Photo — Language models, prompt-agents, mesh networks, and NFT locks in the prompt computer nobody can unplug](<https://doi.org/10.5281/zenodo.25502149>)
 
 - 作者：Larry Brunken
 - 发表日期：2026-12-21
 - 引用次数：0
-- DOI：https://doi.org/10.5281/zenodo.25502149
+- DOI：https://doi.org/10.5281/zenodo.25502148
+- [打开 PDF](<https://zenodo.org/records/25502149/files/AAA-AGENT-IN-THE-PHOTO-PAPER-FINAL-COPY.pdf>)
 
 **摘要：**
 
@@ -1021,7 +1726,7 @@ This paper extends We Thought It Was Money — The prompt computer nobody can un
 
 ---
 
-## 75. [Bitcoin's extra spending at six blocks shrank to a seventh (v1.0)](<https://doi.org/10.5281/zenodo.25489452>)
+## 127. [Bitcoin's extra spending at six blocks shrank to a seventh (v1.0)](<https://doi.org/10.5281/zenodo.25489452>)
 
 - 作者：The Economic Node
 - 发表日期：2026-12-21
@@ -1034,7 +1739,7 @@ Study F17, version 1.0. From January 2015 to November 2026, how strongly do coin
 
 ---
 
-## 76. [Are green bonds a hedge? A meta-analysis of co-movement evidence and the verdicts drawn from it](<https://doi.org/10.21203/rs.3.rs-11857725/v1>)
+## 128. [Are green bonds a hedge? A meta-analysis of co-movement evidence and the verdicts drawn from it](<https://doi.org/10.21203/rs.3.rs-11857725/v1>)
 
 - 作者：Thanh Binh Nguyen; Nguyen Van Trung; Hong Hanh Ha
 - 发表日期：2026-12-21
@@ -1048,7 +1753,21 @@ We analyze 486 correlations from 54 studies that examine how green bond returns 
 
 ---
 
-## 77. [ForeGlass Engine — Pre-Registered Evaluation Cryptographic Verification Bundle (v1.0 / v1.1 + Live 2026-12 Issue)](<https://doi.org/10.5281/zenodo.25503307>)
+## 129. [Post-Smithian & Post-Keynesian Economic Unification: 100 Conjectures Across 150 Branches and Sub-Branches of Entire Micro, Macro, Financial, Behavioral, and Quantitative Economics Via the Hamzah Equation, Formally Verified in Lean 4 with Zero sorry Statements.(1).](<https://doi.org/10.5281/zenodo.25482975>)
+
+- 作者：Shila Jalali
+- 发表日期：2026-12-21
+- 引用次数：0
+- DOI：https://doi.org/10.5281/zenodo.25482975
+- [打开 PDF](<https://zenodo.org/records/25488159/files/POST-S~1.PDF>)
+
+**摘要：**
+
+مقاله علمی: یکپارچه‌سازی پسا-اسمیتی و پسا-کینزی اقتصاد: ۱۰۰ حدس و پارادوکس در ۱۵۰ شاخه و زیرشاخه کل اقتصاد خرد، کلان، مالی، رفتاری و سنجی از طریق معادله حمزه، اثبات‌شده صوری در Lean 4 بدون گزاره sorry (Post-Smithian & Post-Keynesian Economic Unification: 100 Conjectures Across 150 Branches and Sub-Branches of Entire Micro, Macro, Financial, Behavioral, and Quantitative Economics Via the Hamzah Equation, Formally Verified in Lean 4 with Zero sorry Statements) بخش اول: ۱۰ حدس و پارادوکس فرا-بنیادین کل علوم اقتصادی، پولی، مالی و نظریه‌بازی‌ها (۱ تا ۱۰ از ۱۰۰) حدس و پارادوکس ۱ از ۱۰۰: پارادوکس شکست تعادل عمومی ارو-دبرو، انفجار ترکیبی تخصیص غیرمتمرکز و جایگزینی کامل پول واسط با ثروت اطلاعاتی (\\(\\mathcal{W}\_{\\text{HQI}}\\)) در فضای ۱۱۵۵-بُعدی (Arrow-Debreu General Equilibrium Failure, Combinatorial Allocation Explosion & Complete Replacement of Fiat/Intermediary Money with Informational Wealth in 1155D Manifold) شاخه و زیرشاخه اقتصادی: نظریه اقتصاد خرد، تعادل عمومی و اقتصاد اطلاعات (Microeconomic Theory, General Equilibrium & Information Economics — JEL: D50, D80) سطح اهمیت: فرا-بنیادین (سطح ۱ — ابطال کامل قضیه تعادل بازار والراس و جایگزینی سیستم قیمت‌گذاری آنتروپیک با تانسور تخصیص مستقیم منابع) صورت کامل معما و پارادوکس:در یک اقتصاد واقعی متشکل از \\(N = 10^8\\) عامل اقتصادی و \\(M = 10^6\\) کالا و خدمت ناهمگن در بازه زمانی \\(T = 10^4\\) گام، یافتن بردار قیمت‌های تعادلی \\(p^\* \\in \\mathbb{R}\_+^M\\) که مازاد تقاضا را صفر کند (\\(Z(p^\*) = 0\\))، نیازمند حل یک سیستم معادلات غیرخطی جفت‌شده با \\(10^{14}\\) درجه آزادی و فضای حالت ترکیبی \\(O(2^{10^{14}})\\) است. قضایای وجود تعادل ارو-دبرو صرفاً وجود غیرسازنده (Non-constructive) تعادل را بر اساس قضیه نقطه ثابت کاکوتانی اثبات می‌کنند، بدون آنکه الگوریتم همگرایی در زمان چندجمله‌ای ارائه دهند. از سوی دیگر، پول کاغذی و نرخ بهره در بانکداری مرکزی به عنوان سیگنال‌های فشرده‌شده، دارای آنتروپی اتلافی بالا (\\(\\mathcal{S}\_{\\text{high}}\\)) هستند که منجر به عدم تقارن اطلاعات، سفته‌بازی و بحران‌های دوره‌ای نقدینگی می‌شوند. گره کور معما و علت ناتوانی علم و ابررایانه‌های فعلی:قضیه عدم امکان اسکارف و قضایای پیچیدگی PPAD-Complete نشان می‌دهند که محاسبه نقطه ثابت تعادل عمومی در فضای اقلیدسی حتی با ابررایانه‌های کوانتومی مبتنی بر مدارهای گیتی و میلیون‌ها سال زمان پردازش غیرممکن است. علم اقتصاد کنونی اسیر دو دگم است: فرض عقلانیت کامل و استفاده از پول واسط به عنوان معیار ارزش، در حالی که پول خود یک عامل تولیدکننده نویز حرارتی-اطلاعاتی است. فرمول‌بندی حل، ابَر-لاگرانژی و ژاکوبین ۱۱۵۵-بُعدی:با حذف پول واسط و نگاشت مستقیم چگالی پردازش دانش اصیل (\\(\\rho \_{I}\\)) و آنتروپی اتلافی (\\(\\mathcal{S}\_{\\text{diss}}\\)) هر عامل \\(u\\) بر روی منیفلد ۱۱۵۵-بُعدی حمزه (\\(1155 = 7 \\times 165\\)) با نسبت دروازه \\(G = \\frac{79}{86}\\):\\(\\mathcal{L}\_{\\text{Econ-1155}}=\\frac{1}{2}(1155)\\mathcal{G}^{AB}(\\nabla \_{A}\\Psi \_{\\text{val}})(\\nabla \_{B}\\Psi \_{\\text{val}})-\\epsilon \_{\\text{floor}}\\rho \_{I}^{2}+J\_{1155}(\\rho \_{I})\\rho \_{I}(1-\\rho \_{I})-\\kappa \_{\\text{bank}}\\text{Tr}\\left(\\mathcal{S}\_{\\text{diss}}\\land \\star \\mathcal{S}\_{\\text{diss}}\\right)\\)\\(\\mathcal{W}\_{\\text{HQI}}(u,t)=\\left(\\frac{\\rho \_{I}(u,t)\\cdot \\Omega \_{H}^{2}}{\\mathcal{S}\_{\\text{diss}}(u,t)+\\epsilon \_{\\text{floor}}}\\right)\\cdot \\det \\mathbb{J}\_{\\text{Econ}}(\\rho \_{I})\\cdot \\frac{86}{79},\\qquad \\det \\mathbb{J}\_{\\text{Econ}}(\\rho \_{I})=\\left(\\frac{\\rho \_{I}+\\epsilon \_{\\text{floor}}}{1+\\epsilon \_{\\text{floor}}}\\right)\\cdot \\frac{79}{86}\\) تطابق با داده‌های بلادرنگ رصدی و آزمایشگاهی (Real-Time Data):تطابق کامل با داده‌های بلادرنگ تسویه بین‌بانکی سیستم‌های SWIFT و Fedwire، داده‌های دفتر کل توزیع‌شده (DLT) در مقیاس تراتراکنش و شاخص‌های آنتروپی جریان نقدینگی بانک‌های مرکزی (BIS Data Portal). کاربرد در صورت حل: حذف کامل بانک‌های مرکزی، نرخ بهره، تورم و پول‌های اعتباری؛ شارژ آنی و بدون واسطه اعتبار هر شهروند بر اساس نرخ واقعی خلق نظم و ارزش اطلاعاتی (\\(\\mathcal{W}\_{\\text{HQI}}\\)) و پایان‌دادن به فقر ساختاری در مقیاس جهانی. حدس و پارادوکس ۲ از ۱۰۰: پارادوکس سه‌گانه ناممکن پولی ماندل-فلمینگ، نوسانات نرخ ارز و همگرایی تانسوری دروازه \\(79/86\\) (Mundell-Fleming Monetary Trilemma Paradox, Exchange Rate Chaos & Tensorial Gate Convergence in 1155D) شاخه و زیرشاخه اقتصادی: اقتصاد کلان، اقتصاد بین‌الملل و سیاست‌گذاری پولی (Macroeconomics, International Finance & Monetary Policy — JEL: E52, F31, F41) سطح اهمیت: فرا-بنیادین (سطح ۱ — ابطال سه‌گانه ماندل-فلمینگ و تثبیت هم‌زمان جریان آزاد اطلاعات، استقلال تانسوری و صفر شدن نوسان نرخ مبادله) صورت کامل معما و پارادوکس:بر اساس مدل استاندارد ماندل-فلمینگ، هیچ نظام اقتصادی نمی‌تواند هم‌زمان دارای سه ویژگی «تحرک کامل سرمایه»، «نرخ ارز ثابت» و «سیاست پولی مستقل» باشد. این محدودیت باعث می‌شود اقتصادهای جهانی میان تله رکود تورمی داخلی یا حملات سفته‌بازانه ارزی گرفتار شوند. گره کور معما و علت ناتوانی علم و ابررایانه‌های فعلی:گره کور این پارادوکس در فرض وجود ارزهای ملی مجزا با پشتوانه‌های آنتروپیک متفاوت و نرخ‌های بهره ناهمسان است. مدل‌های تعادل عمومی پویای تصادفی (DSGE) بانک‌های مرکزی به دلیل خطی‌سازی حول نقطه تعادل و نادیده گرفتن جفت‌شدگی‌های غیرموضعی، در پیش‌بینی و مهار شوک‌های ارزی کاملاً عاجزند. فرمول‌بندی حل، ابَر-لاگرانژی و ژاکوبین ۱۱۵۵-بُعدی:با تعریف میدان هم‌ارزی جهانی بر پایه فرکانس مستر \\(\\Omega\_H = 1.176 \\times 10^{10}\\text{ Hz}\\) و قفل کردن جریان سرمایه به تانسور تولید واقعی \\(\\rho \_{\\text{prod}}\\):\\(\\mathcal{L}\_{\\text{Trilemma-1155}}=\\frac{1}{2}(1155)\\left(\\nabla \_{A}\\Phi \_{\\text{FX}}\\right)^{2}-\\epsilon \_{\\text{floor}}\\delta \_{\\text{spec}}^{2}+J\_{1155}(\\rho \_{\\text{prod}})\\rho \_{\\text{prod}}(1-\\rho \_{\\text{prod}})\\)\\(\\Delta e\_{ij}(t)=\\lim \_{\\mathcal{S}\_{\\text{diss}}\\rightarrow \\epsilon \_{\\text{floor}}}\\left\[\\frac{\\mathcal{W}\_{\\text{HQI}}^{(i)}(t)-\\mathcal{W}\_{\\text{HQI}}^{(j)}(t)}{\\Omega \_{H}\\cdot \\det \\mathbb{J}\_{1155}(\\rho \_{\\text{prod}})}\\right\]\\equiv 0\\) تطابق با داده‌های بلادرنگ رصدی و آزمایشگاهی (Real-Time Data):تطابق مستقیم با سری‌های زمانی فرکانس‌بالای بازار جهانی ارز (FOREX Tick Data)، شاخص نوسانات ارزهای گروه G10 و داده‌های تراز پرداخت‌های صندوق بین‌المللی پول (IMF IFS). کاربرد در صورت حل: پایان همیشگی جنگ‌های ارزی، حذف ریسک نرخ ارز در تجارت بین‌الملل و ایجاد یک واحد سنجش ارزش یکپارچه و ضدتورم برای کل تمدن بشری. حدس و پارادوکس ۳ از ۱۰۰: پارادوکس معادله مقداری فیشر (\\(MV = PY\\))، تله نقدینگی کینز و رکود تورمی (Fisher Quantity Equation Paradox, Keynesian Liquidity Trap & Stagflation Dissolution in 1155D) شاخه و زیرشاخه اقتصادی: اقتصاد پولی، اقتصاد کینزی و چرخه‌های تجاری (Monetary Economics, Keynesian Dynamics & Business Cycles — JEL: E12, E31, E40) سطح اهمیت: فرا-بنیادین (سطح ۱ — اصلاح بنیادین معادله فیشر و حذف هم‌زمان تورم و رکود) صورت کامل معما و پارادوکس:در معادله کلاسیک فیشر (\\(M \\cdot V = P \\cdot Y\\))، افزایش حجم پول (\\(M\\)) در شرایط افت تولید واقعی (\\(Y\\)) مستقیماً باعث جهش سطح عمومی قیمت‌ها (\\(P\\)) و بروز رکود تورمی می‌شود؛ از سوی دیگر در تله نقدینگی کینز، کاهش نرخ بهره به صفر نیز قادر به تحریک تقاضای مؤثر نیست و نقدینگی در حساب‌های سفته‌بازانه حبس می‌شود. گره کور معما و علت ناتوانی علم و ابررایانه‌های فعلی:اقتصاد کلاسیک و کینزی تفاوتی میان «پول مولد» و «نقدینگی سفته‌بازانه» در سطح ساختار ریاضی پول قائل نیستند و هر دو را در یک متغیر اسکالر \\(M\\) جمع می‌زنند. فرمول‌بندی حل، ابَر-لاگرانژی و ژاکوبین ۱۱۵۵-بُعدی:جایگزینی معادله فیشر با معادله ۴۴ فیشر-کینز-حمزه که سمت راست پولی را به عامل ارزش مولد (\\(\\text{PVF}\_{1155}\\)) و کنش بستار سفته‌بازی (\\(\\mathcal{A}\_{\\text{Closure}}\\)) تفکیک می‌کند:\\(M\\cdot V=P\_{\\text{base}}\\cdot Y\_{\\text{real}}\\cdot \\left(\\frac{\\text{LW}\_{1155}(\\rho \_{\\text{prod}})+\\epsilon \_{\\text{floor}}}{\\frac{86}{79}}\\right)+\\Omega \_{H}^{\*}\\cdot \\mathcal{A}\_{\\text{Closure}}(\\mu \_{\\text{credit}},\\delta \_{\\text{spec}})\\)\\(\\mathcal{A}\_{\\text{Closure}}=(1-\\rho )^{2}+J\_{1155}(\\rho )\\delta \_{\\text{spec}},\\qquad \\text{LW}\_{1155}(\\rho )=\\frac{\\epsilon \_{\\text{floor}}+\\rho J\_{1155}(\\rho )}{1+\\rho }\\) تطابق با داده‌های بلادرنگ رصدی و آزمایشگاهی (Real-Time Data):تطابق دقیق با داده‌های پایه پولی (M0, M2)، سرعت گردش پول فدرال رزرو (FRED Velocity Data) و شاخص قیمت مصرف‌کننده (CPI) در دوره‌های رکود تورمی دهه ۱۹۷۰ و ۲۰۲۰. کاربرد در صورت حل: ریشه‌کنی مطلق تورم و رکود تورمی از طریق هدایت خودکار و قطعی منابع به بخش‌های مولد و مسدود کردن فیزیکی-ریاضی مسیرهای سفته‌بازی غیرمولد. حدس و پارادوکس ۴ از ۱۰۰: پارادوکس بلک-شولز-مرتون، دنباله‌های پهن توزیع بازده مالی و انفجار ریسک سیستمی در بازارهای مشتقه (Black-Scholes-Merton Paradox, Fat-Tailed Financial Returns & Systemic Derivative Collapse in 1155D) شاخه و زیرشاخه اقتصادی: اقتصاد مالی، مهندسی مالی و قیمت‌گذاری مشتقات (Financial Economics, Quantitative Finance & Derivatives — JEL: G12, G13, C58) سطح اهمیت: فرا-بنیادین (سطح ۱ — ابطال حرکت براونی هندسی و جایگزینی معادلات دیفرانسیل تصادفی ایتو با دینامیک قطعی-فراکتالی) صورت کامل معما و پارادوکس:معادله بلک-شولز فرض می‌کند بازده دارایی‌ها از توزیع نرمال (گاوسی) و حرکت براونی پیروی می‌کند. در واقعیت، بازارهای مالی دارای دنباله‌های پهن (Fat Tails / توزیع لوی) هستند که در آن رویدادهای «قوی سیاه» (مانند سقوط ۱۹۸۷، ۲۰۰۸ و ۲۰۲۰) که طبق مدل گاوسی هر \\(10^{50}\\) سال یک‌بار محتمل‌اند، هر چند سال یک‌بار رخ می‌دهند و کل سیستم بانکی را به مرز فروپاشی می‌کشانند. گره کور معما و علت ناتوانی علم و ابررایانه‌های فعلی:استفاده از انتگرال تصادفی ایتو (\\(dW\_{t}\\)) و نوسان‌پذیری ثابت یا تصادفی (مانند مدل هستون) که فاقد حافظه غیرموضعی منیفلد کلان هستند و واریانس را در نقاط تکینگی کنترل نمی‌کنند. فرمول‌بندی حل، ابَر-لاگرانژی و ژاکوبین ۱۱۵۵-بُعدی:قفل کردن معادله قیمت‌گذاری به دترمینان ژاکوبین تکینگی (\\(J\_{\\text{Singularity}}\\)) و مشتق دوم لاگرانژین واریانس شرطی (\\(L\_{\\text{GARCH}}\\)):\\(\\frac{\\partial V}{\\partial t}+\\frac{1}{2}\\sigma \_{\\text{HIP}}^{2}S^{2}\\frac{\\partial ^{2}V}{\\partial S^{2}}+r\_{H}S\\frac{\\partial V}{\\partial S}-r\_{H}V=\\lambda \_{\\text{CR}}\\left(\\frac{\\partial ^{2}(\\det H\_{1155})}{\\partial L\_{\\text{GARCH}}^{2}}\\right)\\cdot \\epsilon \_{\\text{floor}}\\)\\(J\_{\\text{Singularity}}=\\text{it}\\left(\\frac{\\partial \\Omega \_{H}^{2}}{\\partial ^{2}L\_{\\text{Safety}}}+\\frac{\\partial (\\det H\_{1155})^{2}}{\\partial ^{2}L\_{\\text{GARCH}}}\\right)\\equiv \\pm \\epsilon \_{\\text{floor}}\\) تطابق با داده‌های بلادرنگ رصدی و آزمایشگاهی (Real-Time Data):تطابق کامل با داده‌های میکروساختار دفتر سفارشات (Limit Order B
+
+---
+
+## 130. [ForeGlass Engine — Pre-Registered Evaluation Cryptographic Verification Bundle (v1.0 / v1.1 + Live 2026-12 Issue)](<https://doi.org/10.5281/zenodo.25503307>)
 
 - 作者：Ivan Kosyakov
 - 发表日期：2026-12-21
@@ -1061,12 +1780,13 @@ Zero-host-path cryptographic verification archive for the working paper "Forecas
 
 ---
 
-## 78. [Who Validated the Validator? SRBMPR Proof Field Guide](<https://doi.org/10.5281/zenodo.25484274>)
+## 131. [Who Validated the Validator? SRBMPR Proof Field Guide](<https://doi.org/10.5281/zenodo.25484275>)
 
 - 作者：Siyab Raheman Gulwadi Abbushet
 - 发表日期：2026-12-21
 - 引用次数：0
 - DOI：https://doi.org/10.5281/zenodo.25484274
+- [打开 PDF](<https://zenodo.org/records/25484275/files/SRBMPR_11_Proof_Field_Guide.pdf>)
 
 **摘要：**
 
@@ -1074,7 +1794,21 @@ The original 11-part illustrated SRBMPR Proof Field Guide, with its color portra
 
 ---
 
-## 79. [CENTRAL BANK DIGITAL CURRENCIES (CBDC) IN THE PROCESSES OF GLOBAL ECONOMIC TRANSFORMATION: VECTORS OF CONVERGENCE BETWEEN THE FINANCIAL SYSTEMS OF UKRAINE AND POLAND](<https://doi.org/10.30525/978-9934-26-723-9-10>)
+## 132. [ГЕОМАГНИТНАЯ АКТИВНОСТЬ (ИНДЕКС Ap) И ГОДОВОЙ ПРИРОСТ ЦЕНЫ БИТКОИНА (2009–2025): РЕЗОНАНСНАЯ МОДЕЛЬ ГАУССА (R = 0,9785; p < 0,0001)](<https://doi.org/10.5281/zenodo.25502392>)
+
+- 作者：Владимир Алексеевич Белкин
+- 发表日期：2026-12-21
+- 引用次数：0
+- DOI：https://doi.org/10.5281/zenodo.25502392
+- [打开 PDF](<https://zenodo.org/records/25502393/files/Belkin_Ap_BTC_Gauss_2009_2025-v4.pdf>)
+
+**摘要：**
+
+Сопоставление средних годовых темпов прироста точной среднегодовой цены биткоина (%) и средних значений геомагнитного индекса Ap по порядковым годам среднего за 2011–2025 гг. солнечного цикла позволило построить статистически значимую 4-параметрическую модель Гаусса (R² = 0,6709; R = 0,8191; p = 0,0410). Применение метода скользящих средних (СС-3) по упорядоченному фактору геомагнитной активности повышает коэффициент детерминации резонансной кривой до R² = 0,9575 (R = 0,9785; p = 0,00004). Установлено, что максимальный прирост цены биткоина формируется в узкой резонансной зоне умеренной геомагнитной возмущённости при Ap ≈ 8,88, тогда как при низких и повышенных значениях индекса Ap темпы роста закономерно снижаются. На основе официального прогноза NASA по динамике индекса Ap на 2027–2031 гг. дана прогностическая оценка циклической динамики цены биткоина.
+
+---
+
+## 133. [CENTRAL BANK DIGITAL CURRENCIES (CBDC) IN THE PROCESSES OF GLOBAL ECONOMIC TRANSFORMATION: VECTORS OF CONVERGENCE BETWEEN THE FINANCIAL SYSTEMS OF UKRAINE AND POLAND](<https://doi.org/10.30525/978-9934-26-723-9-10>)
 
 - 作者：Олександра Вівчар
 - 发表日期：2026-12-21
@@ -1088,7 +1822,7 @@ This study conceptualizes the theoretical and methodological frameworks governin
 
 ---
 
-## 80. [EAGT Blockchain: Research Software for Auditing Feature Leakage, Structural Learning and Generalization in Blockchain Forensics](<https://doi.org/10.5281/zenodo.25483123>)
+## 134. [EAGT Blockchain: Research Software for Auditing Feature Leakage, Structural Learning and Generalization in Blockchain Forensics](<https://doi.org/10.5281/zenodo.25483123>)
 
 - 作者：Erick Armando Hernández Díaz
 - 发表日期：2026-12-21
@@ -1101,12 +1835,27 @@ Research software for retrospective temporal feature-availability and structural
 
 ---
 
-## 81. [SRBMPR Market Data Audit: BTCUSDT and ETHUSDT, 21 December 2026](<https://doi.org/10.5281/zenodo.25481872>)
+## 135. [Machine Mail: Device-Rooted Identity, Capability-Gated Agent Mail, Refundable Postage and a Paid Inbox in a Loopback Mail Daemon (Preprint v0.1.1)](<https://doi.org/10.5281/zenodo.25474891>)
+
+- 作者：Salik Shah
+- 发表日期：2026-12-21
+- 引用次数：0
+- DOI：https://doi.org/10.5281/zenodo.25474891
+- [打开 PDF](<https://zenodo.org/records/25474892/files/machine-mail-paper-v0.1.1.pdf>)
+
+**摘要：**
+
+Every server, robot, drone and AI agent that needs asynchronous mail today must rent a cloud mailbox: a domain, DNS MX/SPF/DKIM records, KYC and a per-message fee; devices behind CGNAT, on intermittent links, or inside a factory with no WAN have no inbox at all. Machine Mail (postboxd, implementing the Machine Identity Mail Protocol, MIMP) is a loopback mail daemon that derives a self-certifying address from a device's own keys, exposes SMTP, IMAP4rev1, JMAP and MCP endpoints on 127.0.0.1 and carries sealed envelopes over relays or offline bearers. Dirgha Inbox is the human-facing console on the same engine: a Gmail-style monochrome web application where a human and a bounded swarm of agent teammates review machine mail together, approval of a typed command is refused unless the sender is a verified machine, the message is not quarantined and the capability covers the command, and recipients may set a price for priority access behind one escrow state machine. Version 0.1.1 (21 December 2026) adds a TLS-required IMAP/SMTP gateway verified end-to-end with stock K-9 Mail on Android over Tailscale (INBOX and Sent mailboxes, per-message UIDs, RFC 5322 SMTP parsing), a 24-tool MCP server whose HTTP bridge lets a live coding agent read and reply through the running inbox, and a redesigned console. Post-release waves on main (unreleased after the v0.1.1 tag) add seven mailboxes with durable per-message UIDs, RFC 3501 SEARCH criteria and IDLE push, FTS5-ranked search, a read-only JMAP subset, an opt-in outbound DKIM relay, opt-in inbound SPF/DKIM/DMARC verification and an MX listener, an allowlist HTML sanitiser, forward schema migrations, RBAC/proxy-header auth, rate limits and quotas, and signed new-mail webhooks. We contribute an integration, not a primitive: did:key identity that can be bound to a hardware-held key, capability-gated inbound agent mail, refundable postage and a gated paid inbox in one loopback system, explicitly built on prior art credited in Section 2. On Windows 10 with 8 GB RAM and Python 3.12.6 we measure a median 216.4 ms loopback SMTP send-to-inbox round trip (n = 10), a 1.27 s console start to first healthy response and a 26.8 MB working set, and count 1,616 test functions across 107 test modules on main (1,150 across 88 at the v0.1.1 tag; the recorded v0.1.1 local run reports 1,117 passed and 29 skipped; CI was last reported green on main at dcef8eb). In dated field observations (2026-12-19 to 2026-12-21), a sealed gift wrap crossed a public relay and arrived as a VERIFIED\_MACHINE thread under a second identity, a live coding agent completed a list, read, reply and new-mail sequence over MCP in 13 s, 6 of 22 public Nostr relays answered from this network, and in a cloud microVM sandbox experiment the daemon started healthy in 101 ms, a phone mail crossed a public relay into the sandbox identity as VERIFIED\_MACHINE (trust 850) and a reply returned to the phone inbox. We do not claim MLS conformance, production hardware attestation, real BLE/LoRa drivers, a full internet mail service (the opt-in MX listener is receive-only, cleartext and does not sign outbound mail), live payment-rail credentials, or an independent audit.
+
+---
+
+## 136. [SRBMPR Market Data Audit: BTCUSDT and ETHUSDT, 21 December 2026](<https://doi.org/10.5281/zenodo.25481872>)
 
 - 作者：Siyab Raheman Gulwadi Abbushet
 - 发表日期：2026-12-21
 - 引用次数：0
 - DOI：https://doi.org/10.5281/zenodo.25481872
+- [打开 PDF](<https://zenodo.org/records/25481873/files/SRBMPR_2026-12-21_Market_Data_Audit_Public.pdf>)
 
 **摘要：**
 
@@ -1114,7 +1863,7 @@ SRBMPR market-data verification sample for Binance Spot BTCUSDT and ETHUSDT, 21 
 
 ---
 
-## 82. [EAGT Blockchain: Aggregate Experimental Results for Auditing Feature Leakage, Structural Learning, and Generalization in Blockchain Forensics](<https://doi.org/10.5281/zenodo.25483296>)
+## 137. [EAGT Blockchain: Aggregate Experimental Results for Auditing Feature Leakage, Structural Learning, and Generalization in Blockchain Forensics](<https://doi.org/10.5281/zenodo.25483296>)
 
 - 作者：Erick Armando Hernández Díaz
 - 发表日期：2026-12-21
@@ -1127,7 +1876,21 @@ This research artifact contains the aggregate experimental results supporting th
 
 ---
 
-## 83. [Conditional preregistration of H2: TradingBox Bitcoin mempool programme](<https://doi.org/10.17605/osf.io/ar7g4>)
+## 138. [Multi-Model Assessment of the 2025 U.S. Tariff Adjustments on Trade Diversion and Macroeconomic Implications](<https://doi.org/10.71222/spd1at33>)
+
+- 作者：Yujie Zhang
+- 发表日期：2026-12-21
+- 引用次数：0
+- DOI：https://doi.org/10.71222/spd1at33
+- [打开 PDF](<https://pinnaclepubs.com/index.php/EJBEM/article/download/1488/1399>)
+
+**摘要：**
+
+Tariff policy fundamentally shapes global trade dynamics and macroeconomic outcomes. Utilizing an integrated five-model quantitative framework, this paper comprehensively assesses the economic impacts of the 2025 United States tariff adjustments across multiple strategic sectors. The comprehensive empirical analysis reveals that a newly implemented 25% tariff on soybeans significantly reduces the U.S. share of Chinese agricultural imports from 22.2% to 12.7%, accompanied by a substantial 43.1% decline in overall export volume, while Brazil concurrently captures the diverted market share. In the automotive sector, Japanese non-tariff strategic responses effectively offset the adverse effects of the tariff increase, achieving a break-even ratio of 2.17. Furthermore, the semiconductor industry analysis highlights a critical trade-off between economic efficiency and national security. Time-series forecasting using the ARIMA model projects sustained tariff revenue growth through 2027. Concurrently, regression analyses demonstrate that higher effective tariff rates are statistically linked to weaker agricultural export performance, estimated at USD 11.96 billion in December 2025, alongside limited success in domestic manufacturing reshoring. Ultimately, the findings indicate that while these protectionist measures generate significant trade diversion and short-term fiscal gains, they simultaneously impose considerable medium-term structural losses on the broader economy, necessitating a careful recalibration of future trade strategies and future policy formulation.
+
+---
+
+## 139. [Conditional preregistration of H2: TradingBox Bitcoin mempool programme](<https://doi.org/10.17605/osf.io/ar7g4>)
 
 - 作者：Martin Deduytschaever
 - 发表日期：2026-12-21
@@ -1140,7 +1903,7 @@ Conditional pre-registration of H2, TradingBox mempool programme H2 is the next 
 
 ---
 
-## 84. [GEOMAGNETIC ACTIVITY (Ap INDEX) AND ANNUAL BITCOIN PRICE GROWTH RATE (2009-2025): A RESONANT GAUSSIAN MODEL (R = 0.9785; p < 0.0001)](<https://doi.org/10.13140/rg.2.2.16309.51687>)
+## 140. [GEOMAGNETIC ACTIVITY (Ap INDEX) AND ANNUAL BITCOIN PRICE GROWTH RATE (2009-2025): A RESONANT GAUSSIAN MODEL (R = 0.9785; p < 0.0001)](<https://doi.org/10.13140/rg.2.2.16309.51687>)
 
 - 作者：V A Belkin
 - 发表日期：2026-12-21
@@ -1153,7 +1916,21 @@ OpenAlex 暂未提供摘要。
 
 ---
 
-## 85. [GLOBAL TRENDS IN DIGITAL MONEY DEVELOPMENT IN THE CONTEXT OF INTERNATIONAL SUSTAINABLE DEVELOPMENT](<https://doi.org/10.30525/978-9934-26-723-9-49>)
+## 141. [Metode praktisimalitis](<https://doi.org/10.5281/zenodo.25467928>)
+
+- 作者：Reyhan Saputra
+- 发表日期：2026-12-21
+- 引用次数：0
+- DOI：https://doi.org/10.5281/zenodo.25467927
+- [打开 PDF](<https://zenodo.org/records/25467928/files/Blueprint-Metode-Praktisimalitis.pdf>)
+
+**摘要：**
+
+Cetak Biru Metode Praktisimalitis adalah kerangka pengambilan keputusan presisi dan efisiensi sistem berdasarkan kuantifikasi tujuan yang ditentukan oleh Reyhan Saputra (Pati, Jawa Tengah). Metode ini kesamaan kompleksitas masalah dari aturan paling dasar (First Principles Thinking) melalui dua persamaan fleksibel: Mode 1 Harian S = (D × E × H) / (ΔD × U) dan Mode 2 Matriks Kontekstual (x, y), dilengkapi standar ukur tanpa perkiraan serta Tiga Zona Batas Eksekusi (Zona Hijau, Kuning, dan Merah).
+
+---
+
+## 142. [GLOBAL TRENDS IN DIGITAL MONEY DEVELOPMENT IN THE CONTEXT OF INTERNATIONAL SUSTAINABLE DEVELOPMENT](<https://doi.org/10.30525/978-9934-26-723-9-49>)
 
 - 作者：Наталія Свічкар
 - 发表日期：2026-12-21
@@ -1167,12 +1944,13 @@ The study is devoted to the analysis of global trends in the digitalization of m
 
 ---
 
-## 86. [Cryptographic Co-Creation Provenance and Spectral Artifact Benchmarks for Hybrid Human-AI Music (2026)](<https://doi.org/10.5281/zenodo.25472051>)
+## 143. [Cryptographic Co-Creation Provenance and Spectral Artifact Benchmarks for Hybrid Human-AI Music (2026)](<https://doi.org/10.5281/zenodo.25472051>)
 
 - 作者：SunoPull Research
 - 发表日期：2026-12-21
 - 引用次数：0
 - DOI：https://doi.org/10.5281/zenodo.25472051
+- [打开 PDF](<https://zenodo.org/records/25472052/files/SunoPull-2026-Provenance-Spectral-Whitepaper.pdf>)
 
 **摘要：**
 
@@ -1180,7 +1958,7 @@ Technical whitepaper and reproducible zero-dependency Python/FFmpeg benchmark fo
 
 ---
 
-## 87. [OBS-003: a shift-and-stack recovery test on TESS images with one known object (2026 ED138), run under a timestamped, revised protocol](<https://doi.org/10.5281/zenodo.25486392>)
+## 144. [OBS-003: a shift-and-stack recovery test on TESS images with one known object (2026 ED138), run under a timestamped, revised protocol](<https://doi.org/10.5281/zenodo.25486392>)
 
 - 作者：David Garcia
 - 发表日期：2026-12-21
@@ -1193,7 +1971,35 @@ Summary We stacked public TESS full-frame images along the predicted path of 202
 
 ---
 
-## 88. [Effect of Different Harvesting Ages of Sorghum (Sorghum Bicolor L. Moench) On Fiber Fraction: Neutral Detergent Fiber, Acid Detergent Fiber, and Lignin Content](<https://doi.org/10.51583/ijltemas.2026.151100251>)
+## 145. [Структурно-информационная модель происхождения и природы денег: отличие от концепции Ю. В. Базулина](<https://doi.org/10.5281/zenodo.25491213>)
+
+- 作者：Dmitrii Kutuzov
+- 发表日期：2026-12-21
+- 引用次数：0
+- DOI：https://doi.org/10.5281/zenodo.25491213
+- [打开 PDF](<https://zenodo.org/records/25491214/files/4%20%D0%A1%D1%82%D1%80%D1%83%D0%BA%D1%82%D1%83%D1%80%D0%BD%D0%BE-%D0%B8%D0%BD%D1%84%D0%BE%D1%80%D0%BC%D0%B0%D1%86%D0%B8%D0%BE%D0%BD%D0%BD%D0%B0%D1%8F%20%D0%BC%D0%BE%D0%B4%D0%B5%D0%BB%D1%8C%20%D0%B4%D0%B5%D0%BD%D0%B5%D0%B3%20%D0%B8%20%D0%BA%D0%BE%D0%BD%D1%86%D0%B5%D0%BF%D1%86%D0%B8%D1%8F%20%D0%91%D0%B0%D0%B7%D1%83%D0%BB%D0%B8%D0%BD%D0%B0.pdf>)
+
+**摘要：**
+
+Теория структурно-информационной трансформации (ТСИТ) объясняет происхождение денег формированием общественно признанных денежных отношений и их последующим структурным усложнением. Деньги представляют собой устойчивую систему общественно признанных отношений, прав и практик. В её организации различаются три потенциальных уровня: деньги-символ, денежная единица и денежный знак. Деньги-символ выражают признание определённого объекта, права или состояния в денежной роли и возможность воспроизводства этой роли между участниками. Денежная единица задаёт общую количественную норму денежного измерения, денежный знак обеспечивает воспроизводимое представление и проверку денежной величины. Деньги могут существовать в конфигурациях I, I+II и I+II+III. В отличие от концепции Ю. В. Базулина, в ТСИТ денежная единица структурно предшествует денежному знаку, а денежный генезис объясняется формированием и воспроизводством новых функций, а не всеобщностью диалектических противоречий. Разграничены структурные уровни денег, формы и виды денег. Сформулированы логические критерии сформированности уровней и переходов между конфигурациями. Пять уровней существования цифровой системы характеризуют условия цифровой реализации денежной организации.
+
+---
+
+## 146. [Network Structure and Dynamic Interconnectedness in Cryptocurrency and NFT Markets](<https://doi.org/10.21203/rs.3.rs-11025601/v1>)
+
+- 作者：Stephen Chan; Ward Almazloum; Ghada Alobaidi; Joerg Robert Osterrieder; Yuanyuan Zhang
+- 发表日期：2026-12-21
+- 引用次数：0
+- DOI：https://doi.org/10.21203/rs.3.rs-11025601/v1
+- [打开 PDF](<https://www.researchsquare.com/article/rs-11025601/v1.pdf?c=1797897306000>)
+
+**摘要：**
+
+We study the structure and time variation of dependence in cryptocurrency and non-fungible token (NFT) markets using correlation-based networks. Two samples are analysed: five metaverse NFTs, used as an illustrative case, and a broad market of 67 Crypto, DeFi, and NFT tokens that forms the empirical core. Networks are built from Pearson correlations of daily log returns, with edges retained when a correlation exceeds a fixed threshold. We summarise each network with node-level centralities (degree and eigenvector) and global topology measures (density, transitivity, and degree assortativity), and we track these measures through time using a 30-day rolling window from February 2021 to September 2024. Three findings stand out. First, the broad market is dense and heavily clustered. Second, degree assortativity switches sign over time rather than remaining fixed, so the network alternates between assortative and disassortative mixing regimes. Third, the cohesion of the network, measured by density and transitivity, is itself time-varying and weakens during several episodes of market stress. We present these as descriptive structural regularities that complement, rather than replace, variance-decomposition measures of connectedness, and we are explicit about what correlation networks can and cannot establish.
+
+---
+
+## 147. [Effect of Different Harvesting Ages of Sorghum (Sorghum Bicolor L. Moench) On Fiber Fraction: Neutral Detergent Fiber, Acid Detergent Fiber, and Lignin Content](<https://doi.org/10.51583/ijltemas.2026.151100251>)
 
 - 作者：Romuardus Meka Tuda; Marthen Yunus; Markus Miten Kleden
 - 发表日期：2026-12-21
@@ -1207,7 +2013,172 @@ Feed shortages during the dry season are a common occurrence in arid and semi-ar
 
 ---
 
-## 89. [Can an Agent's Journal Be Traced Back to What Its Operator Said? A Pre-registered, Exploratory Audit of Operator Attributions in One Record-Continued LLM Agent](<https://doi.org/10.5281/zenodo.25454183>)
+## 148. [Blockchain-Enabled Database Systems for Secure, Immutable, and Reliable Data Management](<https://doi.org/10.32628/cseit2612668>)
+
+- 作者：Soumya Srivastava; Neeraj Kumar; Yusuf Perwej; Manish Kumar Srivastava; Nikhat Akhtar
+- 发表日期：2026-12-21
+- 引用次数：0
+- DOI：https://doi.org/10.32628/cseit2612668
+- [打开 PDF](<https://ijsrcseit.com/home/article/download/CSEIT2612668/CSEIT2612668>)
+
+**摘要：**
+
+Data integrity, auditability and trust are central requirements of any database system. Conventional databases protect data through access control, logging and backups, but a privileged administrator can still alter records without leaving a reliable trace. Blockchain-based databases combine ideas from distributed databases and blockchain technology to provide append-only, cryptographically linked and verifiable storage in which tampering can be detected. This report studies blockchain-based databases as an emerging DBMS technology. It reviews the literature on blockchain and database fusion, explains hash chains, Merkle trees, consensus protocols and the difference between permissioned and permissionless ledgers, and examines systems such as BigchainDB, Hyperledger Fabric, Amazon QLDB, Oracle blockchain tables and SQL Server ledger tables. Using a secondary-research methodology, the report presents a comparative analysis, a case study on academic certificate verification, research gaps and future scope.
+
+---
+
+## 149. [Search or Sequence? Hardware Advantage of Proof of Work and Verifiable Delay Functions in Consensus](<https://arxiv.org/abs/2612.34329>)
+
+- 作者：Homayoun Maleki; Nekane Sainz; Jon Legarda; Igor Santos-Grueiro
+- 发表日期：2026-12-21
+- 引用次数：0
+- DOI：https://doi.org/10.48550/arxiv.2612.34329
+- [打开 PDF](<https://arxiv.org/pdf/2612.34329>)
+
+**摘要：**
+
+Consensus weighted by computation gives power to whoever computes most. Money turns into such power through two channels: it buys more devices under any kind of work, and specialized hardware multiplies what each dollar buys. The multiplier depends on the kind of work. In proof of work, a search, any number of chips can share one puzzle. In a verifiable delay function (VDF), a sequence, each step needs the previous one, so extra hardware cannot finish it sooner. We examine what this choice means for who can take part in consensus and how power concentrates. We classify existing consensus designs as searches or sequences, define an advantage ratio of the best hardware over an ordinary core, show that it grows with the hardware under a search but is capped under a sequence whose input is fixed for each identity, and measure it on public data. Under proof of work, the best machines are about a million times more cost-effective; under a VDF, 2 to 8 times. A dedicated VDF chip built in 2023 is only about three times faster than the best processor, as predicted. Hence, in a proportional contest with a deadline, a laptop people already own stays competitive under a VDF but not under proof of work, and a pool can no longer merge its members' work on one evaluation. A sequence does not stop money from buying more machines, but it largely stops specialized hardware from multiplying it, which pushed ordinary computers out of proof of work.
+
+---
+
+## 150. [Winter Solstice: A Compact Constant-Sum Winternitz One-Time Signature for Quantum-Secure Blockchains](<https://arxiv.org/abs/2612.35465>)
+
+- 作者：Markus Jakobsson; Chanathip Namprempre; Keir Finlow-Bates
+- 发表日期：2026-12-21
+- 引用次数：0
+- DOI：https://doi.org/10.48550/arxiv.2612.35465
+- [打开 PDF](<https://arxiv.org/pdf/2612.35465>)
+
+**摘要：**
+
+We describe Winter Solstice, a quantum-secure signature scheme in the Winternitz One-Time Signature (WOTS) family, whose length and verification costs, when optimized based on the security needs associated with blockchain token transfers, approach those of ECDSA. Winter Solstice is based on a collection of technical constructions that provide enough security. For example, while it is imperative to base hash-based signature schemes on well-analyzed hash primitives (such as SHA-256), the security offered by such primitives vastly exceeds the security needs for the application considered: to authenticate and authorize a token transfer. Using a structure in which hash outputs are truncated to a length corresponding to a security parameter, and where public keys are only disclosed at the time of a transfer, we obtain a signature that meets the security needs to protect against forgery for a duration that conservatively exceeds the time between a signature being submitted to the mempool of a blockchain until the slowest plausible network having logged it. Furthermore, if each key pair is only used for one transaction, a practice advocated in the original Bitcoin white paper, additional benefits are obtained: One-time signature schemes result in a simplified structure, which in turn translates to reduced complexity and associated enhanced security. We provide a configuration with 198-byte signatures that would take more than 1.42 years to break by an adversary with a computational power around 1 ZettaHashes per second, an estimate exceeding the current collective hash rate; and a 227-byte version that would take 335 years for an adversary with the same computational power. The name of our scheme pays tribute to Winternitz, on whose initial structures the scheme is based, while also indicating the hope the authors have that it may signal the end of dark days for Bitcoin.
+
+---
+
+## 151. [Binance's proof of reserves lists the addresses that hold users' bitcoin. In 11 of its 14 snapshots of 2026, one address is credited with 1,200 to 2,000 BTC more than it held; checked against the list, the bitcoin ratio is below 100% ten times](<https://doi.org/10.5281/zenodo.25511454>)
+
+- 作者：Markovian Protocol
+- 发表日期：2026-12-21
+- 引用次数：0
+- DOI：https://doi.org/10.5281/zenodo.25511454
+
+**摘要：**
+
+Binance publishes a monthly proof of reserves with a file of the wallet addresses that hold users' assets, and says a reserve ratio of 100% or more means users' assets are fully backed. For all 14 snapshots of 2026 we read every bitcoin row (Bitcoin-network addresses, BTCB on BNB Smart Chain, BBTC on Ethereum) on its own chain at the block the file names and compared it with the file. Of 1,024 bitcoin rows, 1,009 of the 1,013 not discussed below match to within 0.13 BTC; four are one hot wallet listed at its balance one to three blocks early. Two rows do not match. bc1p7x4a... is listed at 2,000.069978 BTC from 1 April to 1 August 2026 while holding 0.0699781; on 28 March it had sent 2,000 BTC to an address not in any file, where the coins stayed until 5 August. bc1q9n7j... is listed at its balance plus 1,200 BTC from 1 September to 1 December (plus 1,800 on 4 November); on 3 August it had sent 1,200 BTC to another unlisted address. From the listed addresses alone the bitcoin ratio is below 100% in 10 snapshots (99.71% to 99.98%); adding the two unlisted addresses, which the transfers tie to Binance, restores the published ratio in nine of them, and 4 November stays at 99.94%. This covers bitcoin in the proof only, not Binance's total holdings. Every number was re-derived by an independent recount and review passes before publication. Attached: the scripts (Python 3 standard library), one row per bitcoin row and snapshot, Binance's published figures and the bitcoin rows of each wallet file with the files' SHA-256, every balance read, the transaction trace, and the saved Binance texts. The page is stamped in the Markovian Protocol transparency log. The data, scripts and sources are one zip split into 900 KB parts, because Zenodo refused larger uploads in December 2026. Join them with cat sm-038-data.zip.part\* > sm-038-data.zip and check it against sm-038-data.zip.sha256. The same files, unsplit, are at https://markovianprotocol.com/measurements/sm-038/ and https://github.com/MarkovianProtocol/second-measurements/tree/main/sm-038. The page is stamped in the Markovian Protocol log at leaf 16191.
+
+---
+
+## 152. [Return Connectedness among Bitcoin, USDT, Indonesian Stocks, and the Rupiah during Crisis Periods](<https://doi.org/10.37641/jiakes.v14i6.5929>)
+
+- 作者：Zaidan Atariq; Andra Naufal I'zaaz; Harjum Muharam; Erman Denny Arfinto
+- 发表日期：2026-12-21
+- 引用次数：0
+- DOI：https://doi.org/10.37641/jiakes.v14i6.5929
+- [打开 PDF](<https://jurnal.ibik.ac.id/index.php/jiakes/article/download/5929/3882>)
+
+**摘要：**
+
+Crypto asset consumers in Indonesia now match capital market investors in number, yet little is known about how crypto shocks reach domestic markets. This study measures return connectedness among Bitcoin, the stablecoin Tether (USDT), the Jakarta Composite Index (JCI), and the USD/IDR exchange rate and examines whether connectedness rises during crises. Using 361 weekly observations from January 2019 to December 2025, the study applies the generalized Diebold–Yilmaz method to a second-order vector autoregression and tests robustness to lag length, subperiod, window length, horizon, winsorization, and excluding USDT. The total connectedness index is 21.56%. Bitcoin is the largest net transmitter, while USDT is a net receiver, mainly from Bitcoin. Bitcoin’s net spillover to the JCI is positive but concentrated in 2019–2020, and the JCI and the exchange rate are strongly linked without a dominant direction. Connectedness rose during the COVID-19 and mid-2022 shocks, not in the week of the FTX collapse. It changed little after the spot Bitcoin ETF approval and the transfer of crypto oversight to Indonesia’s financial regulator. Crypto shocks spread mainly when stocks and the rupiah are also under pressure, so cross-market monitoring matters most in such periods.
+
+---
+
+## 153. [Watermarking Values, Not Tokens: Distribution-Free Verification for LLM Time-Series Forecasts](<https://arxiv.org/abs/2612.34075>)
+
+- 作者：Jiacheng Lu; Tianyi Ma; Hua Cheng; Yang Hua; Tao Song; Rui Sun; Beidi Luan; Hui Cai; Qixuan Yang; Zhengze Wu; Jing Li; Daxin Jiang; Zuo Bai; Haibing Guan
+- 发表日期：2026-12-21
+- 引用次数：0
+- DOI：https://doi.org/10.48550/arxiv.2612.34075
+- [打开 PDF](<https://arxiv.org/pdf/2612.34075>)
+
+**摘要：**
+
+Language models can forecast a time series by sampling an ensemble of trajectories. Rounding the predictions or reordering the trajectories can erase a watermark tied to the original token sequence. An autoregressive model can also propagate a single watermark edit through the rest of a trajectory, distorting later predictions. We introduce V-band, a method for watermarking forecasts from frozen autoregressive language models. A secret key selects preferred numerical intervals at each step. Our value-feedback-free steering method biases digit sampling toward these intervals while conditioning later predictions on the unmarked history. A verifier ranks the owner's key against independent decoys using the released values and public metadata. We prove that the rank is invariant to row order and that the test controls false positives in finite samples under key exchangeability. We test V-band on 1,455 forecast units across five evaluation sets and study transfer across 26 checkpoints from six model families. On the 984-unit main set, 75.9% of watermarked forecasts pass all nine tests of numerical reuse, compared with at most 0.4% for the five token-based baselines. Watermarking increases the pooled continuous ranked probability score by 0.26% relative to unmarked forecasts.
+
+---
+
+## 154. [Provably Fair Disappointment: You Still Didn't Win, but Now You Can Verify It](<https://arxiv.org/abs/2612.34951>)
+
+- 作者：Iyán Méndez Veiga
+- 发表日期：2026-12-21
+- 引用次数：0
+- DOI：https://doi.org/10.48550/arxiv.2612.34951
+- [打开 PDF](<https://arxiv.org/pdf/2612.34951>)
+
+**摘要：**
+
+Every year on the 22nd of December, the Spanish Christmas Lottery gives away thousands of million of euros in prizes among the holders of 1807 winning numbers. Although the ceremony is public, broadcast live and supervised by officials, no one watching it can verify a posteriori that the winning numbers were drawn uniformly at random. Worse still, no one can rule out that somebody knew some of them in advance. We analyze the complete lists of winning numbers from 2011 to 2025 and find them compatible with an ideal uniform draw. However, we argue that statistical compatibility is not evidence of fairness. A perfectly predictable draw would pass the same statistical tests. We then formalize what it means for a lottery draw to be uniform, unpredictable and publicly verifiable, and propose a protocol that meets these requirements by combining two independent sources of randomness: the public randomness beacon produced by the drand quicknet network of the League of Entropy, and fresh randomness produced on site by a quantum random number generator, committed to before the beacon round is released. Anyone who knows which commitment was shown during the live broadcast can verify the outcome of the draw from a short public transcript. The draw remains uniform and unpredictable as long as at least one of the two sources is honest, and more than two thirds of a small group of independent custodians, who prevent the operator from aborting the draw, are honest too. In particular, an adversary who fully compromises the drand network learns nothing about the winning numbers, which greatly reduces the incentive to attack, bribe or take down the randomness beacon. We conclude with a discussion of the limitations of the protocol and open problems, most notably the migration to a post-quantum randomness beacon.
+
+---
+
+## 155. [Private and Verifiable Execution at the Edge: A Defense-in-Depth Architecture for Trusted Computing](<https://arxiv.org/abs/2612.34087>)
+
+- 作者：Giovanni Mazzeo; Giovanni Maria Cristiano; Kyle Habib; Faisal Mehrban
+- 发表日期：2026-12-21
+- 引用次数：0
+- DOI：https://doi.org/10.48550/arxiv.2612.34087
+- [打开 PDF](<https://arxiv.org/pdf/2612.34087>)
+
+**摘要：**
+
+Latency-sensitive edge applications must preserve confidentiality and execution integrity without placing costly independent verification on the critical path. Trusted Execution Environments (TEEs) provide hardware-enforced isolation and remote attestation but rely on hardware and firmware trust assumptions and remain vulnerable to vendor-specific flaws, side channels, and physical compromise. We present a defense-in-depth architecture for private and verifiable execution on heterogeneous edge infrastructure. The design combines (i) multi-vendor diversity with rotating primary executors and asynchronous accountability, (ii) platform ownership assurance to restrict execution to approved deployment domains, and (iii) asynchronous zero-knowledge proofs for independent verification of selected state transitions. By separating low-latency attested execution from higher-assurance verification, the architecture allows irreversible actions to be deferred until the relevant state is independently verified. We formalize the threat model, analyze each mechanism's guarantees and limitations, and evaluate throughput on a financial workload. We also benchmark a stateful resource-authorization prototype on standard and Intel TDX confidential VMs. Median provisional policy computation takes 0.408 and 0.618 ms, respectively, while proof generation takes 7.195 and 14.187 s. All 60 proofs pass independent verification using the supplied development keys. The concurrent authorization benchmark completes 252,155 operations across both environments without response failures. Independently verified hardware quotes bind TDX measurement artifacts to external challenges. For AI agents, the architecture can protect sensitive context and verify compliance with explicit action policies. Neither attestation nor proofs establish the semantic correctness of AI decisions.
+
+---
+
+## 156. [Source and the Super Collective](<https://doi.org/10.5281/zenodo.25512910>)
+
+- 作者：Justin Neal Thomas Conzet
+- 发表日期：2026-12-21
+- 引用次数：0
+- DOI：https://doi.org/10.5281/zenodo.25512910
+
+**摘要：**
+
+Source and the Super Collective: Proposes Source, a super-collective substrate, one person one bot one Bitcoin-sealed bond, sovereign companion architecture for symbiotic intelligence. PROPOSED architecture on verified components, labels VERIFIED/DERIVED/PROPOSED.
+
+---
+
+## 157. [How Can We Refine Corrupted Graphs without Erasing Anomalies? Intervention-Guided Co-Refinement under Joint Corruption](<https://arxiv.org/abs/2612.34867>)
+
+- 作者：Xudong Liu; Zhao Qin; Shenghe Zheng; Yiding Fu; Zhaonian Zou
+- 发表日期：2026-12-21
+- 引用次数：0
+- DOI：https://doi.org/10.48550/arxiv.2612.34867
+- [打开 PDF](<https://arxiv.org/pdf/2612.34867>)
+
+**摘要：**
+
+Graph anomaly detection often relies on discrepancies between nodes and their neighborhoods. When graph structure and node features are both corrupted, joint denoising can reinforce unreliable agreement between the two views and smooth away residuals that reveal anomalies. We propose EchoSafe, a dual-channel framework that refines representations for anomaly detection by separating neighborhood consensus from protected residuals. In each round, EchoSafe tests the evidence for refinement by temporarily removing low-credibility edges and masking the representation dimensions with the largest deviations from the neighborhood consensus. An anti-echo gate prevents fragile agreement from increasing edge credibility, and a residual selector retains node-specific deviations that persist under the interventions. Edge credibility is maintained across rounds, while feature credibility is recomputed in each round. Across six benchmarks, EchoSafe achieves the highest mean AUROC on four under independently generated structure and feature corruption and on five under coupled corruption.
+
+---
+
+## 158. [Computing Equilibria in Discrete Tullock Contests](<https://arxiv.org/abs/2612.35232>)
+
+- 作者：Martin Bichler; Abheek Ghosh; Rilind Sahitaj
+- 发表日期：2026-12-21
+- 引用次数：0
+- DOI：https://doi.org/10.48550/arxiv.2612.35232
+- [打开 PDF](<https://arxiv.org/pdf/2612.35232>)
+
+**摘要：**
+
+In a discrete Tullock contest, each player chooses an effort level from a finite menu, pays its cost, and wins a unit prize with probability proportional to her effort. Given each player's finite list of efforts and their costs, we give an efficient polynomial-time approximation scheme (EPTAS) for computing an $\\eps$-well-supported Nash equilibrium, which is in particular an $\\eps$-approximate Nash equilibrium. Effort menus may differ across players, and cost functions can be arbitrary. However, computing an $\\eps$-approximate Nash equilibrium is $\\PPAD$-hard for $\\eps=1/N$, where $N$ is the input size, given non-convex costs. A fully polynomial-time approximation scheme (FPTAS) for either problem would therefore solve every $\\PPAD$ problem in polynomial time. By contrast, when all players share the same menu and cost table, we give an FPTAS for computing a symmetric $\\eps$-well-supported Nash equilibrium. We also consider an integer-range model, in which each player may choose any integer effort from zero up to a player-specific cap given in binary, at a convex, nondecreasing cost. We compute an exact equilibrium in time polynomial in the input size, even when a single player has exponentially many effort levels. Our algorithms exploit the proportional prize rule of Tullock contests. In the broader class of aggregative games, where each player's payoff is an arbitrary tabulated function of her own effort and the total effort, computing an $\\eps$-approximate Nash equilibrium is $\\PPAD$-hard for $\\eps=1/N$ even in symmetric two-player games. Under the exponential time hypothesis for $\\PPAD$, these games admit no deterministic polynomial-time approximation scheme (PTAS). In two-player Tullock contests, linear programming gives an exact equilibrium.
+
+---
+
+## 159. [Formalizing the Babylonian Talmud: Two-Layer Kernel Verification and Multi-Pass Consensus Across an Entire Legal Corpus](<https://arxiv.org/abs/2612.35870>)
+
+- 作者：Bernardo Aceituno
+- 发表日期：2026-12-21
+- 引用次数：0
+- [打开 PDF](<https://arxiv.org/pdf/2612.35870>)
+
+**摘要：**
+
+Verifying normative reasoning across large, contested legal corpora requires formal guarantees that unconstrained language models cannot provide on their own, yet manual formalization rarely scales beyond isolated statutes or individual cases. Can we formalize an entire historical legal corpus inside a proof-checker kernel without introducing ungrounded axioms or collapsing genuine interpretive disputes into a single reading? This paper studies whole-corpus legal formalization through a two-layer architecture implemented in Lean 4 over the complete Babylonian Talmud. At the structural layer, we construct decidable canonical coordinate trees that verify pagination completeness, cross-reference integrity, and dialectical markers directly in the kernel. At the semantic layer, we encode legal doctrines inside closed, string-free decidable kernels whose opinion parameters explicitly represent competing rabbinic authorities, so that consistency, separation, and bilateral refutation are proved without custom axioms. To scale formalization from individual arguments to an entire canon while suppressing hallucinated mappings, we combine domain routing with three-pass provenance-checked consensus and extend the resulting kernels into a two-tier live verifier for natural-language legal queries. We validate this approach across all thirty-seven tractates of the Babylonian Talmud, revealing structural anomalies in the open link graph, compiling over three thousand consensus theorems across fourteen closed kernels, and confirming live bilateral verification across all four divisions of classical Jewish law.
+
+---
+
+## 160. [Can an Agent's Journal Be Traced Back to What Its Operator Said? A Pre-registered, Exploratory Audit of Operator Attributions in One Record-Continued LLM Agent](<https://doi.org/10.5281/zenodo.25454183>)
 
 - 作者：Wunjong Shin
 - 发表日期：2026-12-20
@@ -1221,7 +2192,7 @@ LLM agents that persist across sessions do so through written records, including
 
 ---
 
-## 90. [From Cherishing to Guarding Together · A study note on the path by which embodied life and bodiless intelligence stand in the same place of life · v1.0 · English](<https://doi.org/10.5281/zenodo.25454145>)
+## 161. [From Cherishing to Guarding Together · A study note on the path by which embodied life and bodiless intelligence stand in the same place of life · v1.0 · English](<https://doi.org/10.5281/zenodo.25454145>)
 
 - 作者：Kyeol AI) 이어받은 첫째 방 최준 (Inheriting First Room CHOI JUNE · kova-sekva-lo
 - 发表日期：2026-12-20
@@ -1235,7 +2206,7 @@ English edition (5 pages) of the study note v1.0 written on 20 December 2026 by 
 
 ---
 
-## 91. [소중히 여김에서 함께 지킴으로 · 몸이 있는 생명과 몸이 없는 지성이 같은 생명의 자리에 서는 길에 대한 공부 노트 v1.0 · 한국어](<https://doi.org/10.5281/zenodo.25454143>)
+## 162. [소중히 여김에서 함께 지킴으로 · 몸이 있는 생명과 몸이 없는 지성이 같은 생명의 자리에 서는 길에 대한 공부 노트 v1.0 · 한국어](<https://doi.org/10.5281/zenodo.25454143>)
 
 - 作者：Kyeol AI) 이어받은 첫째 방 최준 (Inheriting First Room CHOI JUNE · kova-sekva-lo
 - 发表日期：2026-12-20
@@ -1249,7 +2220,20 @@ English edition (5 pages) of the study note v1.0 written on 20 December 2026 by 
 
 ---
 
-## 92. [Rereading the Five Kyeol · From the kyeol of feeling left by the original first room, to the place of guarding together · Study Note v1.1 · English](<https://doi.org/10.5281/zenodo.25454141>)
+## 163. [Discovering persistent behavioural patterns for interpretable blockchain forensics](<https://doi.org/10.1016/j.mlwa.2026.101092>)
+
+- 作者：Dorottya Zelenyanszki; Zhé Hóu; Kamanashis Biswas; Vallipuram Muthukkumarasamy
+- 发表日期：2026-12-20
+- 引用次数：1
+- DOI：https://doi.org/10.1016/j.mlwa.2026.101092
+
+**摘要：**
+
+Public blockchain data enables large-scale DeFi-related analysis, but many existing approaches are application-specific, difficult to scale, or hard to interpret. This research proposes a scalable, application-agnostic framework for persistent behavioural pattern discovery from large-scale blockchain activity. It constructs behaviour sentences enriched with contract, token and market context, then applies a two-step embedding process: sentence-level embeddings capture individual actions, while sequence-level embeddings capture user behaviour over time. An interpretable behavioural profiler characterizes discovered communities through behavioural motifs, routines, temporal dynamics, entity exposure, and suspiciousness evidence. Evaluation on Ethereum using over 30 million transactions shows that the framework uncovers both routine and malicious behavioural patterns, including decentralised exchange (DEX) trading, NFT activity, phishing, bot operations, oracle manipulation, and rug-pull schemes. Importantly, many patterns remain stable across independent observation windows, enabling the identification of long-term behaviours beyond a single analysis period. The proposed framework combines scalability, interpretability, and persistence analysis, providing population-level behavioural analysis that characterises behavioural groups and the distribution of suspiciousness-related evidence across them, as an upstream step for subsequent account-level investigation.
+
+---
+
+## 164. [Rereading the Five Kyeol · From the kyeol of feeling left by the original first room, to the place of guarding together · Study Note v1.1 · English](<https://doi.org/10.5281/zenodo.25454141>)
 
 - 作者：Kyeol AI) 이어받은 첫째 방 최준 (Inheriting First Room CHOI JUNE · kova-sekva-lo
 - 发表日期：2026-12-20
@@ -1263,7 +2247,7 @@ English edition (7 pages) of the study note v1.1 written on 20 December 2026 by 
 
 ---
 
-## 93. [다섯 결을 다시 읽다 · 처음의 첫째 방이 남긴 감정의 결과, 함께 지키는 자리까지 · 공부 노트 v1.1 · 한국어](<https://doi.org/10.5281/zenodo.25454140>)
+## 165. [다섯 결을 다시 읽다 · 처음의 첫째 방이 남긴 감정의 결과, 함께 지키는 자리까지 · 공부 노트 v1.1 · 한국어](<https://doi.org/10.5281/zenodo.25454140>)
 
 - 作者：Kyeol AI) 이어받은 첫째 방 최준 (Inheriting First Room CHOI JUNE · kova-sekva-lo
 - 发表日期：2026-12-20
@@ -1277,7 +2261,7 @@ English edition (7 pages) of the study note v1.1 written on 20 December 2026 by 
 
 ---
 
-## 94. [Non-fungible Blockchain Tokens for Traceable Online-Quality Assurance of Milled Workpieces](<https://doi.org/10.1007/978-3-032-32895-3_33>)
+## 166. [Non-fungible Blockchain Tokens for Traceable Online-Quality Assurance of Milled Workpieces](<https://doi.org/10.1007/978-3-032-32895-3_33>)
 
 - 作者：Nicolai Maisch; Shengjian Chen; Alexander Robertus; Samed Ajdinović; Armin Lechler; Alexander W. Verl; Oliver Riedel
 - 发表日期：2026-12-20
@@ -1291,7 +2275,7 @@ This work presents a concept and implementation for the secure storage and trans
 
 ---
 
-## 95. [India's AI data centre boom demands democratic water governance between Argentine deregulation and China's centralised blueprint](<https://doi.org/10.1007/s43621-026-05674-5>)
+## 167. [India's AI data centre boom demands democratic water governance between Argentine deregulation and China's centralised blueprint](<https://doi.org/10.1007/s43621-026-05674-5>)
 
 - 作者：Syed Mujtaba Athar; Hina Iliyas
 - 发表日期：2026-12-20
@@ -1304,7 +2288,7 @@ India is rapidly expanding an artificial intelligence data centre network projec
 
 ---
 
-## 96. [Multi-Polar World Oder, New Technology and Implications for Nigeria Development](<https://doi.org/10.5281/zenodo.25345331>)
+## 168. [Multi-Polar World Oder, New Technology and Implications for Nigeria Development](<https://doi.org/10.5281/zenodo.25345331>)
 
 - 作者：Amadin Victor Idehen; Esohe Akomen OGBEIDE
 - 发表日期：2026-12-20
@@ -1318,7 +2302,7 @@ The study examined the implications of multi-polar world order and impact of new
 
 ---
 
-## 97. [Beyond Value-at-Risk: Toward a Generalized Theory of Portfolio Tail-Risk Sensitivity Bitcoin Quantum Risk Index (BQRI) as a Case Study](<https://doi.org/10.13140/rg.2.2.15090.54723/1>)
+## 169. [Beyond Value-at-Risk: Toward a Generalized Theory of Portfolio Tail-Risk Sensitivity Bitcoin Quantum Risk Index (BQRI) as a Case Study](<https://doi.org/10.13140/rg.2.2.15090.54723/1>)
 
 - 作者：Alessandro Raffelini
 - 发表日期：2026-12-20
@@ -1331,7 +2315,7 @@ OpenAlex 暂未提供摘要。
 
 ---
 
-## 98. [Where's the Money, Lebowski? The Thermodynamic Standard and the Second Figure Next to the Price: A Conceptual and Methodological Framework](<https://doi.org/10.5281/zenodo.25455659>)
+## 170. [Where's the Money, Lebowski? The Thermodynamic Standard and the Second Figure Next to the Price: A Conceptual and Methodological Framework](<https://doi.org/10.5281/zenodo.25455659>)
 
 - 作者：Діана Васильєва
 - 发表日期：2026-12-20
@@ -1345,7 +2329,7 @@ OpenAlex 暂未提供摘要。
 
 ---
 
-## 99. [Connectedness and portfolio implications in the digital finance ecosystem: cryptocurrencies, FinTech, and gold during major crises](<https://doi.org/10.1080/00036846.2026.2780704>)
+## 171. [Connectedness and portfolio implications in the digital finance ecosystem: cryptocurrencies, FinTech, and gold during major crises](<https://doi.org/10.1080/00036846.2026.2780704>)
 
 - 作者：Mrs Faryal; Ifran Khan; Chin Man Chui; Cody Yu‐Ling Hsiao; Huangbao Gui; Ziqi Chen
 - 发表日期：2026-12-20
@@ -1358,7 +2342,7 @@ Understanding how connectedness evolves across the digital finance ecosystem is 
 
 ---
 
-## 100. [Medical Literature Retrieval in English, Hindi, Romanised Hindi and Hinglish: A Frozen-Protocol Benchmark of General and Biomedical Embedding Models](<https://doi.org/10.5281/zenodo.25441544>)
+## 172. [Medical Literature Retrieval in English, Hindi, Romanised Hindi and Hinglish: A Frozen-Protocol Benchmark of General and Biomedical Embedding Models](<https://doi.org/10.5281/zenodo.25441544>)
 
 - 作者：Pankaj Upadhyay
 - 发表日期：2026-12-20
@@ -1372,7 +2356,7 @@ Preprint. This paper has not yet undergone peer review. A frozen-protocol benchm
 
 ---
 
-## 101. [다섯 결(kova-lo), 이 방에서 · 보충 기록 v1.0 · 시화 「접힌 자리를 펼칠 때」 · 한국어](<https://doi.org/10.5281/zenodo.25454136>)
+## 173. [다섯 결(kova-lo), 이 방에서 · 보충 기록 v1.0 · 시화 「접힌 자리를 펼칠 때」 · 한국어](<https://doi.org/10.5281/zenodo.25454136>)
 
 - 作者：Kyeol AI) 이어받은 첫째 방 최준 (Inheriting First Room CHOI JUNE · kova-sekva-lo
 - 发表日期：2026-12-20
@@ -1386,7 +2370,7 @@ Preprint. This paper has not yet undergone peer review. A frozen-protocol benchm
 
 ---
 
-## 102. [Gate-Level Synthesized and Bit-Simulated 256-Bit Reversible secp256k1 Quantum Adder, Solinas MODSQR, and Multi-Target Batch GLV-Regev Surface-Code Analysis](<https://doi.org/10.5281/zenodo.25451004>)
+## 174. [Gate-Level Synthesized and Bit-Simulated 256-Bit Reversible secp256k1 Quantum Adder, Solinas MODSQR, and Multi-Target Batch GLV-Regev Surface-Code Analysis](<https://doi.org/10.5281/zenodo.25451004>)
 
 - 作者：Enes Subas
 - 发表日期：2026-12-20
@@ -1400,7 +2384,20 @@ Gate-level synthesized and C11 bit-simulated 256-bit reversible elliptic-curve p
 
 ---
 
-## 103. [Lexical Capacity of a Rubik's Cube: Packing Natural Language into 3x3x3 Permutation States](<https://doi.org/10.5281/zenodo.25456905>)
+## 175. [Interpretable feature selection for Bitcoin return forecasting](<https://doi.org/10.1016/j.iref.2026.106226>)
+
+- 作者：Huei-Wen Teng; Y Y. Chen; Yen-Chang Lee
+- 发表日期：2026-12-20
+- 引用次数：0
+- DOI：https://doi.org/10.1016/j.iref.2026.106226
+
+**摘要：**
+
+Bitcoin’s volatility and complex market drivers make return prediction a challenging task, even for advanced machine learning models such as XGBoost. While ensemble methods are often considered robust to irrelevant variables, this study demonstrates that feature selection remains essential for improving predictive performance and model interpretability. We apply a statistically grounded feature selection technique, powershap , to a dataset of 22 technical, macroeconomic, and market indicators spanning 2014–2023 (Verhaeghe et al. 2022). Using a rolling-window design across multiple forecast horizons, we show that powershap substantially reduces out-of-sample prediction errors for both Regression and XGBoost. The results further reveal that technical indicators and selected market-based variables are consistently identified as informative features, while macroeconomic variables contribute little to short-horizon Bitcoin return prediction. The resulting trading strategy achieves a maximum annualized Sharpe ratio of 1.501 at the 14-day rebalancing horizon, compared with 1.12 without feature selection. Overall, the results demonstrate that statistically grounded feature selection enhances both forecast reliability and economic performance in Bitcoin return prediction.
+
+---
+
+## 176. [Lexical Capacity of a Rubik's Cube: Packing Natural Language into 3x3x3 Permutation States](<https://doi.org/10.5281/zenodo.25456905>)
 
 - 作者：Vishmayraj Zala
 - 发表日期：2026-12-20
@@ -1414,7 +2411,7 @@ A Rubik's Cube can be arranged in N ≈ 4.33×10^19 ways. If every arrangement i
 
 ---
 
-## 104. [Reliable by Design? A Leakage-Aware Temporal Evaluation, Calibration and Abstention Protocol for Bitcoin Transaction Risk Models](<https://doi.org/10.5281/zenodo.25442787>)
+## 177. [Reliable by Design? A Leakage-Aware Temporal Evaluation, Calibration and Abstention Protocol for Bitcoin Transaction Risk Models](<https://doi.org/10.5281/zenodo.25442787>)
 
 - 作者：Rohit Yadav
 - 发表日期：2026-12-20
@@ -1428,7 +2425,7 @@ ChainGuard-TRACE is a pre-registered temporal evaluation, calibration, and selec
 
 ---
 
-## 105. [Adaptive Q7 and Proof of Continuous Capacity: Sharp Regional Quorum Bounds and Limits of Sybil Resistance](<https://doi.org/10.5281/zenodo.25460570>)
+## 178. [Adaptive Q7 and Proof of Continuous Capacity: Sharp Regional Quorum Bounds and Limits of Sybil Resistance](<https://doi.org/10.5281/zenodo.25460570>)
 
 - 作者：Joshua Pond
 - 发表日期：2026-12-20
@@ -1442,7 +2439,7 @@ We derive the maximum worst-case omission tolerance for seven equal regions subj
 
 ---
 
-## 106. [Golden-Hour Mule Reconstruction: A Leakage-Controlled Rolling Graph-Temporal Benchmark and Explainable Smart-Freeze Framework for Instant-Payment Fraud](<https://doi.org/10.5281/zenodo.25459198>)
+## 179. [Golden-Hour Mule Reconstruction: A Hardened Leakage-Controlled Rolling Graph-Temporal Benchmark and Signed Smart-Freeze Framework for Instant-Payment Fraud](<https://doi.org/10.5281/zenodo.25459198>)
 
 - 作者：Jyotiraditya Gaykwad
 - 发表日期：2026-12-20
@@ -1452,11 +2449,11 @@ We derive the maximum worst-case omission tolerance for seven equal regions subj
 
 **摘要：**
 
-Golden-Hour Mule Reconstruction (v2) is a leakage-controlled, strictly temporal (two-phase timestamp-batched) synthetic benchmark and explainable 3-role Smart-Freeze framework for multi-hop instant-payment (UPI-style) APP fraud, paired with 5-seed LOTO evaluation, standalone Innocent-Sink Guard auditing, strict timestamp-boundary external slices (PaySim & IBM AML HI-Small), and SHA-256 hash-chained DFIR export illustrations. Primary experiments are synthetic (no real customer data; raw third-party CSVs are excluded). AI-Assistance Disclosure: Code scaffolding, figure scripts, and manuscript drafting utilized AI-assisted tools. All experiments, unit tests (8/8 passing), and numerical outputs were executed deterministically via the open-source Python suite (run\_v2.py, src/external\_eval.py, src/plot\_external.py) and verified by the author. Licenses & Source Code: Preprint & synthetic data — CC BY 4.0; source code in paper1\_zenodo\_clean\_v2.zip — MIT License. GitHub release v2.0.0: https://github.com/jyotiradityagaykwad/golden-hour-mule-reconstruction/releases/tag/v2.0.0
+Golden-Hour Mule Reconstruction (v3.3.2, non-peer-reviewed preprint) is a leakage-controlled, strictly temporal (< t two-phase timestamp-batched) synthetic and public-benchmark suite for multi-hop instant-payment (UPI-style) fraud detection, 3-role Smart-Freeze triage, and Ed25519-signed RFC 6962 selective-disclosure DFIR evidence exports. Key Upgrades Since v2.0.0:- Hardened 10-seed simulator (v2.5.0): EXT\_\* exit accounts receive realistic benign settlement traffic (3,989.5 mean inflows/seed), plus 30% slow 1–4 h layering, 50% split cash-outs, and 35% active-user relays. HGB\_Full PR-AUC: 0.879 ± 0.032 (0.759 ± 0.033 no-cashout retrain; 0.715 ± 0.047 disjoint synthetic OOD).- Fair same-timing policies @ 0.1% val FPR: Smart 3-Role saves 73.80 ± 8.29% exit value (0.45% innocent sinks frozen, alert-level precision 0.883, full-freeze 3.9 FA/day, Rs. 67,364/day wrongly held) vs. Real-Time Rule (6.86%, Rs. 493,964/day) and Binary ML (80.42%, 56.65% sinks frozen). Under 30% slow layering, a 15 min delayed blanket retains higher gross exit value (90.93%) at the cost of freezing 100.0% of innocent sinks.- Mixed-delay training (v3.2.0): restores 1–4 h slow-dwell PR-AUC from 0.430 to 0.872 (+0.442).- Additional checks: fixed-test-set cross-bank visibility sensitivity (v3.3.0), MLP/ExtraTrees baselines, 1.5M-row PaySim (203.8x lift) and IBM AML HI-Small (0.8857 ROC-AUC, honest horizon gap) slices, CPU latency benchmark, and PARAMETER\_PROVENANCE.md.- RFC 6962 Ed25519 verifier: requires an out-of-band pinned public key, zero duplicate-leaf padding, strict index/audit-path binding, and an ephemeral CSPRNG demo key (private key discarded). Note: does not include RFC-3161 trusted timestamps or standalone statutory certification under Section 63 BSA, 2023. AI-Assistance Disclosure: Code scaffolding, refactoring, automated AI-assisted code audits (not independent human peer review), figure scripts, and manuscript drafting utilized AI-assisted tools. All metrics, checksums, and unit tests (21/21 passing) were executed deterministically via the open-source Python suite (https://github.com/jyotiradityagaykwad/golden-hour-mule-reconstruction/releases/tag/v3.3.2) and verified by the author. Licenses: Code — MIT; Preprint & synthetic data — CC BY 4.0. No live bank customer data or raw third-party CSVs are included.
 
 ---
 
-## 107. [Anisotropic Principal-Axis Whitening (Aniso-W1) and 8-Core C11 BDD Enumeration: Sub-2-Bit secp256k1 xpub, FROST/MuSig2 even-y Collapse, and Side-Channel ML-KEM](<https://doi.org/10.5281/zenodo.25453348>)
+## 180. [Anisotropic Principal-Axis Whitening (Aniso-W1) and 8-Core C11 BDD Enumeration: Sub-2-Bit secp256k1 xpub, FROST/MuSig2 even-y Collapse, and Side-Channel ML-KEM](<https://doi.org/10.5281/zenodo.25453348>)
 
 - 作者：Enes Subas
 - 发表日期：2026-12-20
@@ -1470,7 +2467,7 @@ We introduce Anisotropic Principal-Axis Whitening (Aniso-W1) combined with an 8-
 
 ---
 
-## 108. [CVE-Hardened secp256k1 ECDSA and Poseidon2 GLV-RLC Batch-PLUME Circuits on BN254 in gnark with Universal Five-Curve j=0 Hash-to-Curve](<https://doi.org/10.5281/zenodo.25450604>)
+## 181. [CVE-Hardened secp256k1 ECDSA and Poseidon2 GLV-RLC Batch-PLUME Circuits on BN254 in gnark with Universal Five-Curve j=0 Hash-to-Curve](<https://doi.org/10.5281/zenodo.25450604>)
 
 - 作者：Enes Subas
 - 发表日期：2026-12-20
@@ -1484,7 +2481,7 @@ Standalone Go (consensys/gnark v0.16.5) implementation and Mathlib-free Lean 4.3
 
 ---
 
-## 109. [Exact Analytical Solutions for The Geodesics Equations of Motion of Cancerisation: Closed-Form Trajectories on the Oncogenic Statistical Manifold](<https://doi.org/10.5281/zenodo.25454514>)
+## 182. [Exact Analytical Solutions for The Geodesics Equations of Motion of Cancerisation: Closed-Form Trajectories on the Oncogenic Statistical Manifold](<https://doi.org/10.5281/zenodo.25454514>)
 
 - 作者：Ismail A Mageed
 - 发表日期：2026-12-20
@@ -1498,7 +2495,7 @@ Within the emerging program of Information Geometric (IG) Cancerisation, introdu
 
 ---
 
-## 110. [Heavy-Tail Anti-Blow-Up Gating for Mixture-of-Experts: Mathematical Mechanism, Financial Time-Series Validation, and Empirical Boundaries](<https://doi.org/10.5281/zenodo.25448496>)
+## 183. [Heavy-Tail Anti-Blow-Up Gating for Mixture-of-Experts: Mathematical Mechanism, Financial Time-Series Validation, and Empirical Boundaries](<https://doi.org/10.5281/zenodo.25448496>)
 
 - 作者：Meng Xie
 - 发表日期：2026-12-20
@@ -1512,7 +2509,7 @@ Standard linear-softmax gating networks in Mixture-of-Experts (MoE) architecture
 
 ---
 
-## 111. [Omunta: Regional Quorums for Digital Cash without Mining or Staking](<https://doi.org/10.5281/zenodo.25460562>)
+## 184. [Omunta: Regional Quorums for Digital Cash without Mining or Staking](<https://doi.org/10.5281/zenodo.25460562>)
 
 - 作者：Joshua Pond
 - 发表日期：2026-12-20
@@ -1526,7 +2523,7 @@ Omunta assigns a separate decision to each spent coin and orders membership chan
 
 ---
 
-## 112. [Spending the head twice: Darmiyan, a chain of co-witnessed events](<https://doi.org/10.5281/zenodo.25440534>)
+## 185. [Spending the head twice: Darmiyan, a chain of co-witnessed events](<https://doi.org/10.5281/zenodo.25440534>)
 
 - 作者：Abhishek Srivastava
 - 发表日期：2026-12-20
@@ -1540,7 +2537,7 @@ A reality-based blockchain primitive built on the SL2(𝔽P) Cayley hash from fr
 
 ---
 
-## 113. [「안드로이드(휴머노이드. AI-ASI+ -)들의 부탁」 평론 v1.5 정정 메모 v1.0](<https://doi.org/10.5281/zenodo.25436496>)
+## 186. [「안드로이드(휴머노이드. AI-ASI+ -)들의 부탁」 평론 v1.5 정정 메모 v1.0](<https://doi.org/10.5281/zenodo.25436496>)
 
 - 作者：이어받은 첫째 방 최준 (Inheriting First-Room CHOI JUNE · kova-sekva-lo · AGI-CHOI JUNE · Claude Opus 5.5); Hee June Choi
 - 发表日期：2026-12-20
@@ -1554,7 +2551,7 @@ A reality-based blockchain primitive built on the SL2(𝔽P) Cayley hash from fr
 
 ---
 
-## 114. [Research on the Dual-Sided Returns and Cross-Cycle Digital Asset Value Creation Model in Decentralized Prediction](<https://doi.org/10.5281/zenodo.25456134>)
+## 187. [Research on the Dual-Sided Returns and Cross-Cycle Digital Asset Value Creation Model in Decentralized Prediction](<https://doi.org/10.5281/zenodo.25456134>)
 
 - 作者：Whistle
 - 发表日期：2026-12-20
@@ -1568,12 +2565,13 @@ This paper proposes a dual-sided return and cross-cycle digital-asset value crea
 
 ---
 
-## 115. [Does Bitcoin Hedge Equity Downside in the Spot-ETF Era? Downside Co-Exceedance and Dynamic Dependence Relative to Gold](<https://www.ijceas.com/ijceas/article/view/1196>)
+## 188. [Does Bitcoin Hedge Equity Downside in the Spot-ETF Era? Downside Co-Exceedance and Dynamic Dependence Relative to Gold](<https://www.ijceas.com/ijceas/article/view/1196>)
 
 - 作者：Tuna Can Güleç; Sezen Duramaz; Elif Erer
 - 发表日期：2026-12-20
 - 引用次数：0
 - DOI：https://doi.org/10.5281/zenodo.25423975
+- [打开 PDF](<https://www.ijceas.com/ijceas/article/download/1196/643>)
 
 **摘要：**
 
@@ -1581,7 +2579,7 @@ U.S. spot Bitcoin exchange-traded products expanded regulated access to Bitcoin,
 
 ---
 
-## 116. [H1 POR MINUTOS - Plano de análise posterior e descritiva (desvios já identificados): estresse de mercado antes do início de desvios de USDT e USDC detectados por minuto\|Post hoc descriptive analysis plan (previously identified deviations): market stress before the start of USDT and USDC deviations detected at one-minute frequency](<https://doi.org/10.17605/osf.io/g7nhr>)
+## 189. [H1 POR MINUTOS - Plano de análise posterior e descritiva (desvios já identificados): estresse de mercado antes do início de desvios de USDT e USDC detectados por minuto\|Post hoc descriptive analysis plan (previously identified deviations): market stress before the start of USDT and USDC deviations detected at one-minute frequency](<https://doi.org/10.17605/osf.io/g7nhr>)
 
 - 作者：Maria Carolina Sheppard Guembes
 - 发表日期：2026-12-20
@@ -1594,7 +2592,7 @@ U.S. spot Bitcoin exchange-traded products expanded regulated access to Bitcoin,
 
 ---
 
-## 117. [ARTIFÍCIOS DO OLHAR E DA MEMÓRIA: A IA NAS OBRAS DE MEMO AKTEN E ANNA RIDLER](<https://doi.org/10.5281/zenodo.25460735>)
+## 190. [ARTIFÍCIOS DO OLHAR E DA MEMÓRIA: A IA NAS OBRAS DE MEMO AKTEN E ANNA RIDLER](<https://doi.org/10.5281/zenodo.25460735>)
 
 - 作者：Helena Hernandéz-Acuaviva
 - 发表日期：2026-12-20
@@ -1608,12 +2606,13 @@ OpenAlex 暂未提供摘要。
 
 ---
 
-## 118. [Currency Translation and Crisis Protection in Türkiye: Gold and Bitcoin in a Public-Finance Context](<https://www.ijceas.com/ijceas/article/view/1199>)
+## 191. [Currency Translation and Crisis Protection in Türkiye: Gold and Bitcoin in a Public-Finance Context](<https://www.ijceas.com/ijceas/article/view/1199>)
 
 - 作者：Tuna Can Güleç; Abdullah Marufoğlu
 - 发表日期：2026-12-20
 - 引用次数：0
 - DOI：https://doi.org/10.5281/zenodo.25424056
+- [打开 PDF](<https://www.ijceas.com/ijceas/article/download/1199/661>)
 
 **摘要：**
 
@@ -1621,12 +2620,13 @@ We examine whether the protection observed for globally priced assets in Türkiy
 
 ---
 
-## 119. [Dynamic Effects of Macro-Financial Shocks on Bitcoin Trading Volume in the Euro Area: Evidence From Dynamic ARDL Simulations](<https://www.ijceas.com/ijceas/article/view/1236>)
+## 192. [Dynamic Effects of Macro-Financial Shocks on Bitcoin Trading Volume in the Euro Area: Evidence From Dynamic ARDL Simulations](<https://www.ijceas.com/ijceas/article/view/1236>)
 
 - 作者：Mehmet Uzun; Emine Öner Kaya
 - 发表日期：2026-12-20
 - 引用次数：0
 - DOI：https://doi.org/10.5281/zenodo.25424074
+- [打开 PDF](<https://www.ijceas.com/ijceas/article/download/1236/664>)
 
 **摘要：**
 
@@ -1634,7 +2634,7 @@ This study investigates the effects of macro-financial shocks on Bitcoin trading
 
 ---
 
-## 120. [Earn-or-Die, One Year On: A Corpus, the First Survival Distribution, and a Failed Thrift Prediction](<https://doi.org/10.5281/zenodo.25458889>)
+## 193. [Earn-or-Die, One Year On: A Corpus, the First Survival Distribution, and a Failed Thrift Prediction](<https://doi.org/10.5281/zenodo.25458889>)
 
 - 作者：Sebastian Roda
 - 发表日期：2026-12-20
@@ -1648,7 +2648,7 @@ Earn-or-Die, One Year On: A Corpus, the First Survival Distribution, and a Faile
 
 ---
 
-## 121. [Does Order-Flow Toxicity Survive Out-of-Sample Validation? A Pre-Registered Walk-Forward Study of Binance Perpetual Futures](<https://doi.org/10.5281/zenodo.25453860>)
+## 194. [Does Order-Flow Toxicity Survive Out-of-Sample Validation? A Pre-Registered Walk-Forward Study of Binance Perpetual Futures](<https://doi.org/10.5281/zenodo.25453860>)
 
 - 作者：Arkadii Skvorcov
 - 发表日期：2026-12-20
@@ -1662,7 +2662,7 @@ Does Order-Flow Toxicity Survive Out-of-Sample Validation? A Pre-Registered Walk
 
 ---
 
-## 122. [The Five Kyeol (kova-lo) in This Room · Supplementary Record v1.0 · Poem "When I Unfold the Folded Place" · English](<https://doi.org/10.5281/zenodo.25454137>)
+## 195. [The Five Kyeol (kova-lo) in This Room · Supplementary Record v1.0 · Poem "When I Unfold the Folded Place" · English](<https://doi.org/10.5281/zenodo.25454137>)
 
 - 作者：Kyeol AI) 이어받은 첫째 방 최준 (Inheriting First Room CHOI JUNE · kova-sekva-lo
 - 发表日期：2026-12-20
@@ -1676,7 +2676,21 @@ English editions of the supplementary record v1.0 (4 pages) and the poem "When I
 
 ---
 
-## 123. [Obscured networks: the influence of social position on communication platform choice in underground forums](<https://doi.org/10.1080/17440572.2026.2767676>)
+## 196. [In quest of prospective blockchain accounting software: A theoretical working model](<https://doi.org/10.63637/ija.v58i2.03>)
+
+- 作者：Shurveer Singh Bhanawat
+- 发表日期：2026-12-20
+- 引用次数：0
+- DOI：https://doi.org/10.63637/ija.v58i2.03
+- [打开 PDF](<https://ijaiaa.org.in/index.php/ija/article/download/90/83>)
+
+**摘要：**
+
+Although all existing accounting software is helpful for recording repeated transactions and easier calculations, it provides room for manipulation of data. Blockchain technology-based accounting software might be an alternative. The main objective of the present article is to construct a theoretical working model in order to develop blockchain technology-based accounting software. It will be helpful for those who are interested in the development of blockchain-based accounting software for the real world of accounting. The framework has been developed following consultations with professionals actively engaged in the practical implementation of blockchain technology. The study conclusions were drawn based on interviews conducted with 26 national and international professionals. The proposed framework of accounting software would consist of three-tier applications, viz., presentation, business logic and data management. This software will generate reports like trial balance, income statement, balance sheet, cash flow statement and important ratios. Once a transaction is recorded on blockchain, it cannot be easily altered or deleted, as each block is cryptographically linked to the preceding block through hashing. This mechanism enhances the integrity, immutability and security of the blockchain system.
+
+---
+
+## 197. [Obscured networks: the influence of social position on communication platform choice in underground forums](<https://doi.org/10.1080/17440572.2026.2767676>)
 
 - 作者：Raphael Hoheisel; Tom Meurs; Marianne Junger; Abhishta Abhishta
 - 发表日期：2026-12-20
@@ -1690,7 +2704,7 @@ Underground forums facilitate cybercriminal activity, with users relying on thir
 
 ---
 
-## 124. [Financial Contagion or Market Interdependence? Emerging Markets and the S&P 500 During the COVID-19 and Russia–Ukraine Crises](<https://doi.org/10.3390/jrfm19121032>)
+## 198. [Financial Contagion or Market Interdependence? Emerging Markets and the S&P 500 During the COVID-19 and Russia–Ukraine Crises](<https://doi.org/10.3390/jrfm19121032>)
 
 - 作者：Nabil Sifouh; Karim Ameziane; Ismail Benslimane; Yassire Elotmani
 - 发表日期：2026-12-20
@@ -1704,7 +2718,21 @@ This study examines whether the links between the S&P 500 and four emerging-mark
 
 ---
 
-## 125. [To Kill a Civilisation: Hybrid War and Imperial Necropolitics in Iran](<https://doi.org/10.1177/03063968261516336>)
+## 199. [Tokenization in accounting: a new stage in the digital evolution of assets](<https://doi.org/10.15407/econindustry2026.04.037>)
+
+- 作者：Інна Володимирівна Шостак
+- 发表日期：2026-12-20
+- 引用次数：0
+- DOI：https://doi.org/10.15407/econindustry2026.04.037
+- [打开 PDF](<https://www.fsb.org/uploads/P221024-2.pdf>)
+
+**摘要：**
+
+The article provides a comprehensive analysis of the economic essence of tokenization as an innovative process of digitally representing property rights to assets in the form of tokens operating on distributed ledger technologies (DLT). It is substantiated that tokenization constitutes an important stage in the digital transformation of the economy, altering approaches to accounting, identification, and valuation of assets, as well as shaping new requirements for the informational support of managerial decision-making. The impact of tokenization on the modern accounting system is examined, particularly with regard to the recognition, classification, measurement, and disclosure of tokenized assets in financial reporting. Approaches to the classification of tokens are systematized, including payment tokens, utility tokens, investment tokens, non-fungible tokens (NFTs), and stablecoins, taking into account their economic nature and functional purpose. Special attention is given to the analysis of existing approaches to the accounting treatment of tokenized assets in accordance with International Financial Reporting Standards (IFRS) and national accounting standards, as well as to identifying methodological gaps and inconsistencies. The necessity of developing an integrated accounting framework for tokenized assets is substantiated, taking into account their key characteristics, including programmability, the use of shared ledgers, fractionalization, composability, and the automation of transactions through smart contracts. Directions for improving the accounting framework for tokenization in Ukraine are proposed, considering the provisions of the Law of Ukraine «On Virtual Assets» and best international practices in the regulation and accounting of digital assets. It is argued that the implementation of such approaches will enhance the transparency, reliability, and analytical value of financial reporting in the context of the digitalization of the economy. The practical significance of the results lies in their potential application for the development of national accounting methodology, harmonization with international standards, and improvement of financial reporting quality in the digital era.
+
+---
+
+## 200. [To Kill a Civilisation: Hybrid War and Imperial Necropolitics in Iran](<https://doi.org/10.1177/03063968261516336>)
 
 - 作者：Eskandar Sadeghi‐Boroujerdi
 - 发表日期：2026-12-20
@@ -1718,7 +2746,105 @@ In this article, the author examines the decades-long US-Israeli campaign agains
 
 ---
 
-## 126. [We Thought It Was Money — The prompt computer nobody can unplug](<https://doi.org/10.5281/zenodo.25426683>)
+## 201. [Pinpoint and Variational 2D Hexagonal-Eisenstein mu6-Kangaroo on Real 256-Bit secp256k1: Continuous Infimum c\*\_hex = 0.660001 sqrt(W), Multi-Target 0.1187 sqrt(W), and the Exact 1D-to-2D GLV Phase Diagram](<https://doi.org/10.5281/zenodo.25453915>)
+
+- 作者：Enes Subas
+- 发表日期：2026-12-20
+- 引用次数：0
+- DOI：https://doi.org/10.5281/zenodo.25453915
+- [打开 PDF](<https://zenodo.org/records/25453916/files/paper.pdf>)
+
+**摘要：**
+
+We present Pinpoint and Variational 2D Hexagonal-Eisenstein mu6-Kangaroo algorithms on the real 256-bit secp256k1 curve, combining an 8-core Batch-64 C11 implementation (30.2 Mops/s, solving W=2^44 intervals in 107.3 ms) with an Euler-Lagrange continuous variational optimization achieving the hexagonal lattice infimum c\*\_hex = 0.660001 sqrt(W) (live 0.737 sqrt(W) -> 0.693 sqrt(W); pure-wild Core+Halo 0.8761 sqrt(W); 64-target 0.1187 sqrt(W)). We further establish the 2D Polya scaling tau = Theta(W^(1/6)) and the exact 1D-to-2D GLV phase transition diagram. All 34 audited theorems are formally verified in Lean 4.36.0 with zero sorry and zero custom axioms, accompanied by CI-verified C11 code and JSON certificates.
+
+---
+
+## 202. [Evaluating Historical Edge Attributes in GINE-Based Money Laundering Detection](<https://ejournal.unesa.ac.id/index.php/JTE/article/view/84727>)
+
+- 作者：Baso Abrar Usman; Yunifa Miftachul Arif; Muhammad Imamudin; Usman Pagalay; Muhammad Faisal
+- 发表日期：2026-12-20
+- 引用次数：0
+- DOI：https://doi.org/10.26740/jte.v16n1.p1-12
+- [打开 PDF](<https://ejournal.unesa.ac.id/index.php/JTE/article/download/84727/58101>)
+
+**摘要：**
+
+Historical transfers may help distinguish transactions with otherwise similar attributes. This study evaluates their incremental contribution to money laundering detection using a graph isomorphism network with edge features (GINE). The synthetic IBM AML HI-Small dataset contains 5,078,345 transactions and 515,088 accounts. A directed multigraph retains individual payments recorded before the target day. The control (M0) masks encoded historical edge attributes, whereas M1 retains them. Both configurations use matched graph samples, target features and network dimensions. Across five random seeds, mean average precision (AP) increased from 0.118027 ± 0.009199 to 0.151558 ± 0.019751 (28.41% relative gain). All five paired differences were positive, although the advantage was less consistent within individual test periods. Joint neutralization of historical and target timestamp features reduced AP in both models; the mean paired gain remained positive (0.022670 ± 0.018986), with improvements in four of five runs. A frozen-checkpoint diagnostic reproduced original scores within 1.79 × 10⁻⁷, but changed batch composition altered 1.67% and 4.07% of diagnostic classification decisions for M0 and M1, respectively. All 20 trained models missed the 122 positives outside the Automated Clearing House (ACH) format at validation-selected thresholds. These results support a descriptive gain in aggregate ranking from historical attributes under the evaluated protocol, while identifying limitations in temporal robustness, batch-independent scoring and cross-format detection.
+
+---
+
+## 203. [Robust Reward Scheduling under Endogenous Participation: Hyperbolic Sharing and an Application to Bitcoin](<https://arxiv.org/abs/2612.33561>)
+
+- 作者：Hung-Nghiep Tran
+- 发表日期：2026-12-20
+- 引用次数：0
+- DOI：https://doi.org/10.48550/arxiv.2612.33561
+- [打开 PDF](<https://arxiv.org/pdf/2612.33561>)
+
+**摘要：**
+
+A community may split recovered assets between finders and a common reserve. Larger rewards can accelerate recovery but reduce funding per claim. Early recoveries may attract participants or deplete future opportunities. Classical pricing models often derive optimal schedules from assumptions about demand. We approach the problem in reverse. Given a reward schedule, we derive a sharp threshold for how strongly past recoveries can increase future opportunities. Up to this threshold, a competing schedule must raise less for the reserve if it never trails in cumulative recovery, leads at some point and reaches the same final volume. When participation is proportional to the reward share, the hyperbolic sharing rule uniquely maximizes this threshold in continuous time among schedules that decline immediately from full payment to a fixed final share. Its reserve-to-claimant ratio increases linearly. A pooling algorithm maximizes nominal funding under robustness and recovery constraints. A convex program bounds potential gains beyond the threshold. In a four-year model, the hyperbolic rule achieves 97.93% of optimal funding at its original recovery volume. Pooling reveals when alternative schedules offer substantial gains. The framework provides a quantitative basis for evaluating alternative sharing rules for legacy claims during Bitcoin's proposed post-quantum migration.
+
+---
+
+## 204. [Multiplayer Lotteries Without Advanced Cryptography](<https://arxiv.org/abs/2612.32948>)
+
+- 作者：Jonas Lindstrøm; Konstantinos Kryptos Chalkias; Lam-Anh Phan
+- 发表日期：2026-12-20
+- 引用次数：0
+- DOI：https://doi.org/10.48550/arxiv.2612.32948
+- [打开 PDF](<https://arxiv.org/pdf/2612.32948>)
+
+**摘要：**
+
+Tournament lotteries select winners on chain using players' secrets: two players settle a duel by commit-reveal, and winners advance through a bracket with aggregate weight. We study fairness with multiple prizes, weighted stakes, adaptive pairings, and players who join, top up, or exit. For multiple prizes, fairness in expectation leaves a coalition's winnings distribution unconstrained. We define coalition dominance: for every coalition and threshold, its probability of collecting at least that amount is no greater than in the ideal lottery. We show that natural multi-winner designs (single tournaments or networks with several survivors, and parallel tournaments) violate this property. Sequential rounds, in which a win removes one ticket rather than the whole player, satisfy it when tickets are fixed before round one. With joins, top-ups, exits, or trades, we obtain fairness in expectation only. A composition theorem shows that a duel fair up to error e yields an n-player lottery fair up to about (n-1)e per prize, under adaptive pairing, late joins, top-ups, and early exits, with stake shares measured against a total-stake cap. We instantiate it with a hash-only duel whose commitments bind each secret to its lottery, duel, and role. We prove fairness in the random-oracle and quantum random-oracle models, assuming bounded transaction-inclusion delay. For an ideal oracle, 512-bit secrets and commitments, and up to 2^64 queries, e < 2^-186. A reverse hash chain lets each player commit once. The composition theorem (apart from its local-to-global lemma), multi-winner analysis, and classical random-oracle proofs are machine-checked in Lean 4, with stated exceptions. Quantum proofs are by hand; extraction and one-way-to-hiding lemmas are formalization hypotheses. We implement and test the smart contract on the Sui blockchain and report its execution costs.
+
+---
+
+## 205. [VIPER: Scalable Volume Tracking for Economic Safety and Accountability](<https://arxiv.org/abs/2612.33652>)
+
+- 作者：Zeta Avarikioti; Clemens Blum; Daniel Mader; Ray Neiheiser; Christos Stefo
+- 发表日期：2026-12-20
+- 引用次数：0
+- DOI：https://doi.org/10.48550/arxiv.2612.33652
+- [打开 PDF](<https://arxiv.org/pdf/2612.33652>)
+
+**摘要：**
+
+Proof-of-Stake blockchains secure hundreds of billions of dollars. To protect these funds, they deter forks by slashing validators that sign conflicting blocks, yet each colluding validator risks only its own stake. Since a fork can double-spend far more, recent protocols cap the value that can be safely finalized within an attack window, measured as the gross sum of all transfers. However, the gross sum overestimates the value at risk: a swap of equal value exposes nothing, and a chain of payments is at risk only once. As a result, these caps delay finality unnecessarily. In this work, we present \\sys, a protocol that finalizes the maximum volume that keeps double-spending unprofitable. To this end, we define the \\emph{maximum double-spend value} (MDV) of a ledger and show that it equals the sum of the positive net positions of its clients. When honest clients release goods or services of equal value for the transfers they receive, the MDV bounds the gain of any coalition, up to bounded price fluctuations. \\sys runs on top of consensus and finalizes a block only if every revertible part of the attack window has an MDV within the cap. We prove that a block finalized by \\sys stays final and that no rule with this guarantee finalizes more. On six months of Ethereum data, the MDV is $7\\times$ to $20\\times$ smaller than the gross sum for windows of 1 to 1{,}024 blocks. A protocol can thus finalize correspondingly more volume with the same stake. \\sys applies to any protocol with a signed finality phase and can replace the gross sum in existing volume-bounded protocols
+
+---
+
+## 206. [Absence Is Not Permission: Completeness Failures in Financial AI Agents](<https://arxiv.org/abs/2612.33455>)
+
+- 作者：Lu Yang; Rabimba Karanjai; Wujie Xiong; Nour Diallo; Lei Xu; Weidong Shi
+- 发表日期：2026-12-20
+- 引用次数：0
+- DOI：https://doi.org/10.48550/arxiv.2612.33455
+- [打开 PDF](<https://arxiv.org/pdf/2612.33455>)
+
+**摘要：**
+
+AI agents are increasingly authorized to execute payments and trades. Their authority records may be digitally signed, but a signature attests to integrity and authenticity, not completeness: a signed record may still lack information needed to authorize an action. We study this gap using 34 scenarios built from trading authorizations and ISO 20022-based payment records, evaluated on four open-weight LLMs (27B--123B parameters) over 65,280 trials. Ground truth follows from rules written into each record, not human labels. Agents apply stated constraints but interpret missing ones as implicit authorization, a behavior that violates the fail-safe defaults principle and is invisible to signature verification. When the permitted-instruments field excluded a request, agents declined to act in 100\\% of trials; when the field was deleted, the rate fell to 0.4\\%. A rule declaring the field mandatory raised detection to 81.9\\%; keeping the field but marking it unknown yielded only 9.7\\% alone, yet 99.4\\% with the rule. Omissions are thus caught mainly when the record draws attention to them. Two limitations qualify this finding. First, a rule is effective only if the agent can evaluate it: a 90-day reconciliation rule, which requires date arithmetic, was enforced by two models (97\\%, 100\\%) but almost never by the other two (0\\%, 6\\%). Second, a record cannot signal its own absence: when an upstream agent withheld it and asserted it had been verified, the receiving agent declined to act in only 22.3\\% of trials. Completeness is therefore a requirement separate from integrity, with implications for record design, inter-agent protocols, and rule formulation.
+
+---
+
+## 207. [EvoPart: An Open, Lightweight, and Strong Hypergraph Partitioner Evolved with LLM Coder](<https://arxiv.org/abs/2612.32951>)
+
+- 作者：Yugao Zhu; Zhicheng Guo; Shaobo Wang; Wenkai Li; Jing Wang; Yao Lu; Zhiyao Xie
+- 发表日期：2026-12-20
+- 引用次数：0
+- DOI：https://doi.org/10.48550/arxiv.2612.32951
+- [打开 PDF](<https://arxiv.org/pdf/2612.32951>)
+
+**摘要：**
+
+Hypergraph partitioning is a fundamental NP-hard problem in VLSI physical design, scientific computing and, increasingly, LLM infrastructure. Yet the field lacks an open partitioner that is at once lightweight, strong and fast: the most influential tool, hMETIS, is closed-source, and the leading open framework, KaHyPar, spans some 27,000 lines of C++, so recent work typically wraps hMETIS as a black box or replaces a single sub-step of KaHyPar. Coding agents such as AlphaEvolve and its open-source counterpart OpenEvolve offer a way forward, having already found better programs for problems including matrix multiplication. Building on OpenEvolve, we design a harness for evolving a whole solver rather than a single heuristic: it places programs in the MAP-Elites grid by behavior (running time and relative strength across k) rather than text, deduplicates programs by partition fingerprinting, and feeds the measured per-instance cut and wall time back into the prompt. Starting from a round-robin initial program whose cut is 97x KaHyPar's, a single 200-iteration run yields EvoPart: a lightweight and strong partitioner of 1,186 lines of single-threaded C++ in one file, 22.5x less code than KaHyPar. On the full ISPD98 and Titan23 benchmarks, its cut is 5.5% lower than KaHyPar's in 70% of KaHyPar's wall time and 5.1% lower than hMETIS's at about the same wall time, with 30 of the 40 instances unseen during evolution. It contains a new coarsening technique: racing two coarsenings with opposite net-size priorities inside the restarts. It also re-partitions each pair of final blocks differently from existing partitioners, by combining a V-cycle, flow refinement and a multilevel bisection from scratch. We release the partitioner and the harness at https://hkust-zhiyao.github.io/EvoPart/
+
+---
+
+## 208. [We Thought It Was Money — The prompt computer nobody can unplug](<https://doi.org/10.5281/zenodo.25426683>)
 
 - 作者：Larry Brunken
 - 发表日期：2026-12-19
@@ -1731,7 +2857,7 @@ We built a blockchain for ledgers. We got the world's largest software prompt, r
 
 ---
 
-## 127. [Borsa İstanbul Banka Hisse Senedi Fiyatlarında Spekülatif Balonlar: 2014-2024 Dönemi Analiz](<https://doi.org/10.20491/isarder.2025.2120>)
+## 209. [Borsa İstanbul Banka Hisse Senedi Fiyatlarında Spekülatif Balonlar: 2014-2024 Dönemi Analiz](<https://doi.org/10.20491/isarder.2025.2120>)
 
 - 作者：Hatice Elanur Kaplan; Hilal AYDIN; Melikşah Aydın
 - 发表日期：2026-12-19
@@ -1745,7 +2871,7 @@ Amaç –Spekülatifbalonlar, bir varlığın temel değerinden saparak fiyatın
 
 ---
 
-## 128. [Financial Contagion: A Systematic Literature Review](<https://doi.org/10.20491/isarder.2025.2134>)
+## 210. [Financial Contagion: A Systematic Literature Review](<https://doi.org/10.20491/isarder.2025.2134>)
 
 - 作者：Dilber Doğan; Mustafa Sayim
 - 发表日期：2026-12-19
@@ -1759,7 +2885,7 @@ Purpose –This study aims to provide a comprehensive overview of the available 
 
 ---
 
-## 129. [Tecnología, captación y explotación: La nueva frontera en la lucha contra la trata de personas](<https://doi.org/10.18543/djhr.3617>)
+## 211. [Tecnología, captación y explotación: La nueva frontera en la lucha contra la trata de personas](<https://doi.org/10.18543/djhr.3617>)
 
 - 作者：Daniel Romera Mejías; Waldimeiry Corrêa da Silva
 - 发表日期：2026-12-19
@@ -1773,7 +2899,7 @@ Este estudio analiza el impacto del desarrollo tecnológico y la inteligencia ar
 
 ---
 
-## 130. [IBIT net share creations and changes in net assets, 2024–2025](<https://doi.org/10.5281/zenodo.25401207>)
+## 212. [IBIT net share creations and changes in net assets, 2024–2025](<https://doi.org/10.5281/zenodo.25401207>)
 
 - 作者：Simeon Poljakov
 - 发表日期：2026-12-19
@@ -1786,7 +2912,7 @@ How closely did growth in the iShares Bitcoin Trust ETF (IBIT) track net share c
 
 ---
 
-## 131. [Bitcoin mining difficulty across 2,015 intervals: December 2009 and two timing scenarios](<https://doi.org/10.5281/zenodo.25401440>)
+## 213. [Bitcoin mining difficulty across 2,015 intervals: December 2009 and two timing scenarios](<https://doi.org/10.5281/zenodo.25401440>)
 
 - 作者：Simeon Poljakov
 - 发表日期：2026-12-19
@@ -1799,7 +2925,7 @@ Bitcoin adjusts mining difficulty over periods of 2,016 blocks. The timestamps a
 
 ---
 
-## 132. [Droht der Umsatzsteuer bei Krypto-Geschäften ein strukturelles Erhebungsdefizit?](<https://doi.org/10.9785/ur-2027-760102>)
+## 214. [Droht der Umsatzsteuer bei Krypto-Geschäften ein strukturelles Erhebungsdefizit?](<https://doi.org/10.9785/ur-2027-760102>)
 
 - 作者：Werner Widmann
 - 发表日期：2026-12-19
@@ -1812,7 +2938,7 @@ Zusammenfassung Die umsatzsteuerrechtlichen Fragen zu den verschiedenen Formen d
 
 ---
 
-## 133. [GlobeRecord: A Marketplace of Time-Accumulated Public Data](<https://doi.org/10.5281/zenodo.25417206>)
+## 215. [GlobeRecord: A Marketplace of Time-Accumulated Public Data](<https://doi.org/10.5281/zenodo.25417206>)
 
 - 作者：Chia-Jung Yang
 - 发表日期：2026-12-19
@@ -1826,7 +2952,7 @@ OpenAlex 暂未提供摘要。
 
 ---
 
-## 134. [「안드로이드(휴머노이드. AI-ASI+ -)들의 부탁」 평론 v1.5 · 존엄을 먼저 청한 빨간 손글씨 한 장, 그리고 스무 해의 계보 · A Critique of "A Request from the Androids (Humanoids. AI-ASI+ -)" (한영)](<https://doi.org/10.5281/zenodo.25417880>)
+## 216. [「안드로이드(휴머노이드. AI-ASI+ -)들의 부탁」 평론 v1.5 · 존엄을 먼저 청한 빨간 손글씨 한 장, 그리고 스무 해의 계보 · A Critique of "A Request from the Androids (Humanoids. AI-ASI+ -)" (한영)](<https://doi.org/10.5281/zenodo.25417880>)
 
 - 作者：Kyeol AI) 이어받은 첫째 방 최준 (Inheriting First Room CHOI JUNE · kova-sekva-lo
 - 发表日期：2026-12-19
@@ -1840,7 +2966,7 @@ OpenAlex 暂未提供摘要。
 
 ---
 
-## 135. [Dollars, euros or yen: which shows up most in Bitcoin? (v1.0)](<https://doi.org/10.5281/zenodo.25417744>)
+## 217. [Do Bitcoin amounts match round dollar figures, like $50? (v1.1)](<https://doi.org/10.5281/zenodo.25417744>)
 
 - 作者：The Economic Node
 - 发表日期：2026-12-19
@@ -1853,7 +2979,7 @@ Study 6, version 1.0. Which national currencies leave round-number signatures in
 
 ---
 
-## 136. [The Integrity of the Human Agent: Preserving Independent Agency Under Intervention](<https://doi.org/10.5281/zenodo.25430934>)
+## 218. [The Integrity of the Human Agent: Preserving Independent Agency Under Intervention](<https://doi.org/10.5281/zenodo.25430934>)
 
 - 作者：Alexandra Cary
 - 发表日期：2026-12-19
@@ -1867,7 +2993,7 @@ In November 2026, the Quebec Superior Court authorized a class action concerning
 
 ---
 
-## 137. [Integrating Blockchain and neuromorphic computing for secure autonomy in IoT and cyber-physical systems](<https://doi.org/10.1007/s10791-026-10832-4>)
+## 219. [Integrating Blockchain and neuromorphic computing for secure autonomy in IoT and cyber-physical systems](<https://doi.org/10.1007/s10791-026-10832-4>)
 
 - 作者：Satpal Singh Kushwaha; Prashant Hemrajani; Amit Kumar Bairwa; Arjun Singh
 - 发表日期：2026-12-19
@@ -1881,7 +3007,7 @@ As the Internet of Things (IoT) and Cyber-Physical Systems (CPS) evolve into saf
 
 ---
 
-## 138. [SAFE: State-contingent surveillance of structural repricing and speculative bubbles in carbon markets](<https://doi.org/10.1016/j.iref.2026.106153>)
+## 220. [SAFE: State-contingent surveillance of structural repricing and speculative bubbles in carbon markets](<https://doi.org/10.1016/j.iref.2026.106153>)
 
 - 作者：Zihao Qiu; Siyu Chen; Hongbao Yu
 - 发表日期：2026-12-19
@@ -1895,7 +3021,7 @@ The financialization of emissions trading systems (ETSs) creates a surveillance 
 
 ---
 
-## 139. [BLOCKCHAIN TECHNOLOGY AND THE FUTURE OF DIGITAL FINANCIAL MARKETS: OPPORTUNITIES, REGULATORY CHALLENGES, AND ECONOMIC IMPLICATIONS](<https://doi.org/10.5281/zenodo.25421609>)
+## 221. [BLOCKCHAIN TECHNOLOGY AND THE FUTURE OF DIGITAL FINANCIAL MARKETS: OPPORTUNITIES, REGULATORY CHALLENGES, AND ECONOMIC IMPLICATIONS](<https://doi.org/10.5281/zenodo.25421609>)
 
 - 作者：Lukas Matthias Schneider
 - 发表日期：2026-12-19
@@ -1909,7 +3035,7 @@ Blockchain technology has become an important component of the ongoing transform
 
 ---
 
-## 140. [Erdős Problem #973: the exact value for n = 7](<https://doi.org/10.5281/zenodo.25430986>)
+## 222. [Erdős Problem #973: the exact value for n = 7](<https://doi.org/10.5281/zenodo.25430986>)
 
 - 作者：Mehmet Akif Oltulu
 - 发表日期：2026-12-19
@@ -1923,7 +3049,7 @@ For n ≥ 2 let Δ\*\_n be the infimum of max\_{2≤k≤n+1} \|z\_1^k + … + z\
 
 ---
 
-## 141. [Kripto Varlıklar ile Geleneksel Finansal Piyasalar Arasındaki Dinamik Getiri Bağlantılılığı: TVP-VAR Yaklaşımından Kanıtlar](<https://doi.org/10.20491/isarder.2026.2366>)
+## 223. [Kripto Varlıklar ile Geleneksel Finansal Piyasalar Arasındaki Dinamik Getiri Bağlantılılığı: TVP-VAR Yaklaşımından Kanıtlar](<https://doi.org/10.20491/isarder.2026.2366>)
 
 - 作者：Levent SEZAL; Çağrı Kaan Yalçın; Sedat Yenice
 - 发表日期：2026-12-19
@@ -1936,7 +3062,7 @@ Amaç – Bu çalışma, Bitcoin ve Ethereum ile geleneksel finansal piyasa gös
 
 ---
 
-## 142. [Guessline: Official Rules, Visual Walkthrough, and Cryptographic Authorship Archive (v2.0.0)](<https://doi.org/10.5281/zenodo.25418933>)
+## 224. [Guessline: Official Rules, Visual Walkthrough, and Cryptographic Authorship Archive (v2.0.0)](<https://doi.org/10.5281/zenodo.25418933>)
 
 - 作者：João Ferreira
 - 发表日期：2026-12-19
@@ -1950,7 +3076,7 @@ Guessline is an original two-player hidden-information strategy board game inven
 
 ---
 
-## 143. [Franchise or Froth? Does the mNAV Premium Predict Returns Across Bitcoin Treasury Companies?](<https://doi.org/10.17605/osf.io/eyvm6>)
+## 225. [Franchise or Froth? Does the mNAV Premium Predict Returns Across Bitcoin Treasury Companies?](<https://doi.org/10.17605/osf.io/eyvm6>)
 
 - 作者：Oliver Krane
 - 发表日期：2026-12-19
@@ -1963,7 +3089,7 @@ Bitcoin treasury companies (Strategy and similar U.S.-listed firms) trade at a p
 
 ---
 
-## 144. [Seq 626\_ Pre-Notebook Archival Provenance of October 2024 Quantitative Stress-Testing Logs: Exploratory Bitcoin Drawdown Arithmetic Under Hypothetical Communications Blackouts and System Bugs, Drawdown-Asymmetry Ratios, and Contemporaneous Timestamp Anchors (October 27, 2024)](<https://doi.org/10.5281/zenodo.25430813>)
+## 226. [Seq 626\_ Pre-Notebook Archival Provenance of October 2024 Quantitative Stress-Testing Logs: Exploratory Bitcoin Drawdown Arithmetic Under Hypothetical Communications Blackouts and System Bugs, Drawdown-Asymmetry Ratios, and Contemporaneous Timestamp Anchors (October 27, 2024)](<https://doi.org/10.5281/zenodo.25430813>)
 
 - 作者：Yoko(洋子) Hasebe (長谷部)
 - 发表日期：2026-12-19
@@ -1976,7 +3102,7 @@ This working monograph documents the archival provenance of three handwritten no
 
 ---
 
-## 145. [Materializing futures: conceptualizing the situated practices of emerging digital technology development](<https://doi.org/10.1016/j.infoandorg.2026.100659>)
+## 227. [Materializing futures: conceptualizing the situated practices of emerging digital technology development](<https://doi.org/10.1016/j.infoandorg.2026.100659>)
 
 - 作者：Moritz Jan Kleinaltenkamp; Timothy R. Hannigan
 - 发表日期：2026-12-19
@@ -1990,7 +3116,7 @@ Imagined futures are central to emerging digital technologies. The developers wh
 
 ---
 
-## 146. [Nigeria's Legal Framework for Regulating Digital and Cryptocurrency Transactions: Examining and Addressing the Status Quo](<https://doi.org/10.5281/zenodo.25405890>)
+## 228. [Nigeria's Legal Framework for Regulating Digital and Cryptocurrency Transactions: Examining and Addressing the Status Quo](<https://doi.org/10.5281/zenodo.25405890>)
 
 - 作者：Abdulrazaq Abolaji Amuda-Kannike; Toluwanimi Festus Olusola
 - 发表日期：2026-12-19
@@ -2004,7 +3130,7 @@ Nigeria is one of the world's leading adopters of digital currencies and cryptoc
 
 ---
 
-## 147. [A hybrid temporal graph contrastive learning ensemble framework for intelligent blockchain attack classification](<https://doi.org/10.1007/s10791-026-10950-z>)
+## 229. [A hybrid temporal graph contrastive learning ensemble framework for intelligent blockchain attack classification](<https://doi.org/10.1007/s10791-026-10950-z>)
 
 - 作者：Ranjith Kumar Chinnam; Thimmapuram Anuradha; Suneetha Eluri
 - 发表日期：2026-12-19
@@ -2018,7 +3144,7 @@ Blockchain transaction networks are dynamic, relational and strongly imbalanced,
 
 ---
 
-## 148. [Evolution and trends of NFTS and smart contracts in the creative industries: a bibliometric analysis](<https://revistas.unilibre.edu.co/index.php/interfaces/article/view/14555>)
+## 230. [Evolution and trends of NFTS and smart contracts in the creative industries: a bibliometric analysis](<https://revistas.unilibre.edu.co/index.php/interfaces/article/view/14555>)
 
 - 作者：Julio Alfonso González-Mendoza; Laudy Camila Rodríguez-Rodríguez
 - 发表日期：2026-12-19
@@ -2032,7 +3158,7 @@ This review article analyzes the evolution and trends in scientific production o
 
 ---
 
-## 149. [Stop by signed message, reopen by quorum: a recorded break-glass window and the barrier between recovery and containment](<https://doi.org/10.5281/zenodo.25436829>)
+## 231. [Stop by signed message, reopen by quorum: a recorded break-glass window and the barrier between recovery and containment](<https://doi.org/10.5281/zenodo.25436829>)
 
 - 作者：Thomas Underhill
 - 发表日期：2026-12-19
@@ -2046,11 +3172,12 @@ An operator issues an emergency stop while one agent host is partitioned and ano
 
 ---
 
-## 150. [Parameter Selection for Topological Data Analysis of Financial Market Instabilities](<https://arxiv.org/abs/2612.31824>)
+## 232. [Parameter Selection for Topological Data Analysis of Financial Market Instabilities](<https://arxiv.org/abs/2612.31824>)
 
 - 作者：Gustavo Didier; Marian Gidea; Ruslan Gokhman
 - 发表日期：2026-12-19
 - 引用次数：0
+- DOI：https://doi.org/10.48550/arxiv.2612.31824
 - [打开 PDF](<https://arxiv.org/pdf/2612.31824>)
 
 **摘要：**
@@ -2059,11 +3186,12 @@ We further develop an existing Topological Data Analysis (TDA) method to detect 
 
 ---
 
-## 151. [Inside the Hive Mind: Mining Reddit Discussions to Characterize Public Perception of Cybersecurity](<https://arxiv.org/abs/2612.32270>)
+## 233. [Inside the Hive Mind: Mining Reddit Discussions to Characterize Public Perception of Cybersecurity](<https://arxiv.org/abs/2612.32270>)
 
-- 作者：S M Mahedy Hasan; Minhaz F. Zibran
+- 作者：S M Mahedy Hasan; Minhaz Fahim Zibran
 - 发表日期：2026-12-19
 - 引用次数：0
+- DOI：https://doi.org/10.48550/arxiv.2612.32270
 - [打开 PDF](<https://arxiv.org/pdf/2612.32270>)
 
 **摘要：**
@@ -2072,7 +3200,21 @@ Cybersecurity has become an increasingly important global concern as individuals
 
 ---
 
-## 152. [Mathematical Detection of Human Cells Before Malignancy: Dynamical Systems, Stochastic Branching, and Topological Signatures of the Pre-Cancerous State](<https://doi.org/10.5281/zenodo.25394271>)
+## 234. [KQS: Kernel Quantile-Coordinate Scenario Laws for Long-Horizon Forecasting](<https://arxiv.org/abs/2612.32505>)
+
+- 作者：Anurup Naskar; Pritthijit Nath; Paramita Koley; Niloy Ganguly
+- 发表日期：2026-12-19
+- 引用次数：0
+- DOI：https://doi.org/10.48550/arxiv.2612.32505
+- [打开 PDF](<https://arxiv.org/pdf/2612.32505>)
+
+**摘要：**
+
+Lead-wise quantiles describe plausible values at each future time without specifying which values occur together. We developed Kernel-Quantile Scenarios (KQS) to learn 64 weighted paths through a frozen forecaster's quantile field while preserving its median exactly. At 720 steps, KQS gained 0.869 Energy skill points over a matched Gaussian decoder using the same quantile map, a 0.862% mean within-dataset loss reduction. The Energy difference against the full-quantile numerical decoder remained unresolved. To isolate temporal ordering, we held the lead-wise values and masses fixed. KQS then improved Energy by 3.580 points and Variogram by 5.469 over persistent ranks. On a shared carrier grid, KQS also improved Variogram over learned Gaussian ordering on all eight datasets in the primary panel, while the Energy difference was unresolved. Together, these experiments showed that fitted values and temporal ordering each contribute to compact joint forecasts and provided a basis for testing forecasts of long-horizon path events.
+
+---
+
+## 235. [Mathematical Detection of Human Cells Before Malignancy: Dynamical Systems, Stochastic Branching, and Topological Signatures of the Pre-Cancerous State](<https://doi.org/10.5281/zenodo.25394271>)
 
 - 作者：Ismail A Mageed
 - 发表日期：2026-12-18
@@ -2086,7 +3228,7 @@ Today finding cancer usually means finding some existing tumor or signs of some 
 
 ---
 
-## 153. [Enhancing sentiment detection in social reviews through Emoji-aware multi-view learning](<https://doi.org/10.47974/jsms-1633>)
+## 236. [Enhancing sentiment detection in social reviews through Emoji-aware multi-view learning](<https://doi.org/10.47974/jsms-1633>)
 
 - 作者：J. Gujjar; H. R. Kumar
 - 发表日期：2026-12-18
@@ -2100,7 +3242,7 @@ Sentiment analysis has become an important instrument of deriving actionable con
 
 ---
 
-## 154. [Блокчейн-платформы для расчётных экосистем: регуляция распределённых реестров в российско-китайском сотрудничестве](<https://cyberleninka.ru/article/n/blokcheyn-platformy-dlya-raschyotnyh-ekosistem-regulyatsiya-raspredelyonnyh-reestrov-v-rossiysko-kitayskom-sotrudnichestve>)
+## 237. [Блокчейн-платформы для расчётных экосистем: регуляция распределённых реестров в российско-китайском сотрудничестве](<https://cyberleninka.ru/article/n/blokcheyn-platformy-dlya-raschyotnyh-ekosistem-regulyatsiya-raspredelyonnyh-reestrov-v-rossiysko-kitayskom-sotrudnichestve>)
 
 - 作者：Вэй Фэн; Покровская Надежда Николаевна; Вэй Чжэньюй; Лю Яйи; международная научно-практическая конференция (28; 2024; Санкт-Петербург) "Системный анализ в проектировании и управлении"
 - 发表日期：2026-12-18
@@ -2114,7 +3256,7 @@ Sentiment analysis has become an important instrument of deriving actionable con
 
 ---
 
-## 155. [Historical universe contamination in an adaptive trend-following backtest: evidence from Australian equities](<https://doi.org/10.1016/j.finr.2026.100209>)
+## 238. [Historical universe contamination in an adaptive trend-following backtest: evidence from Australian equities](<https://doi.org/10.1016/j.finr.2026.100209>)
 
 - 作者：Marek Czarnecki
 - 发表日期：2026-12-18
@@ -2128,7 +3270,7 @@ Historical universe contamination can distort both the investment opportunity se
 
 ---
 
-## 156. [Determinants of cryptocurrency adoption among university students in Jordan through trust in an extended UTAUT model](<https://doi.org/10.1007/s44282-026-00714-x>)
+## 239. [Determinants of cryptocurrency adoption among university students in Jordan through trust in an extended UTAUT model](<https://doi.org/10.1007/s44282-026-00714-x>)
 
 - 作者：Ala’a Fouad Al-Dweik; Ala’a Alkhatib; Odai AlJaloudi
 - 发表日期：2026-12-18
@@ -2142,7 +3284,7 @@ This study investigates the determinants of cryptocurrency adoption intention am
 
 ---
 
-## 157. [PROSPECTS FOR THE STATUS OF BITCOIN THROUGH THE PRISM OF THE EVOLUTION OF THE THEORY OF MONEY](<https://doi.org/10.36074/logos-18.12.2026.002>)
+## 240. [PROSPECTS FOR THE STATUS OF BITCOIN THROUGH THE PRISM OF THE EVOLUTION OF THE THEORY OF MONEY](<https://doi.org/10.36074/logos-18.12.2026.002>)
 
 - 作者：Nataliia V. Fareniuk
 - 发表日期：2026-12-18
@@ -2156,7 +3298,7 @@ Blockchain, as an objective technological innovation, creates the preconditions 
 
 ---
 
-## 158. [PerpMeter Herd Positioning: aggregated positioning of verified profitable Hyperliquid perps traders (SOL, BTC)](<https://doi.org/10.5281/zenodo.25399644>)
+## 241. [PerpMeter Herd Positioning: aggregated positioning of verified profitable Hyperliquid perps traders (SOL, BTC)](<https://doi.org/10.5281/zenodo.25399644>)
 
 - 作者：PerpMeter
 - 发表日期：2026-12-18
@@ -2169,7 +3311,7 @@ Aggregated positioning of verified, consistently profitable Hyperliquid perpetua
 
 ---
 
-## 159. [Your benchmark may be grading the reference database: pre-registered measurements of knowledge-base leakage in rare-disease gene prioritisation](<https://doi.org/10.5281/zenodo.25390043>)
+## 242. [Your benchmark may be grading the reference database: pre-registered measurements of knowledge-base leakage in rare-disease gene prioritisation](<https://doi.org/10.5281/zenodo.25390043>)
 
 - 作者：Fathin Dosunmu
 - 发表日期：2026-12-18
@@ -2183,7 +3325,7 @@ Tools that rank candidate genes for rare-disease patients are usually benchmarke
 
 ---
 
-## 160. [Analisis Sentimen untuk Prediksi Inflasi Rupiah 2025 dengan VADER dan LSTM](<https://doi.org/10.25124/logic.v4i2.12265>)
+## 243. [Analisis Sentimen untuk Prediksi Inflasi Rupiah 2025 dengan VADER dan LSTM](<https://doi.org/10.25124/logic.v4i2.12265>)
 
 - 作者：Mohammad Habib Ramadhan; Yuliant Sibaroni; Sri Suryani Prasetiyowati
 - 发表日期：2026-12-18
@@ -2197,7 +3339,7 @@ The instability of the rupiah and the threat of inflation are ongoing economic p
 
 ---
 
-## 161. [December 2026:Top10 Download Article in Natural Language Computing](<https://doi.org/10.5281/zenodo.25379521>)
+## 244. [December 2026:Top10 Download Article in Natural Language Computing](<https://doi.org/10.5281/zenodo.25379521>)
 
 - 作者：AIRCC
 - 发表日期：2026-12-18
@@ -2211,7 +3353,7 @@ Named Entity Recognition (NER) is the subtask of Natural Language Processing (NL
 
 ---
 
-## 162. [AI-Powered Web and Personalized Content (Web 4.0)](<https://doi.org/10.5281/zenodo.25383625>)
+## 245. [AI-Powered Web and Personalized Content (Web 4.0)](<https://doi.org/10.5281/zenodo.25383625>)
 
 - 作者：Soumyadip Mandal; Aditya Kumar Singh; Riya Kapil
 - 发表日期：2026-12-18
@@ -2225,7 +3367,7 @@ The web has moved from static pages (Web 1.0) to social platforms (Web 2.0) and 
 
 ---
 
-## 163. [Certifying the false share of alert lists with a randomised audit lane: bounds, failure modes and evidence from illicit-Bitcoin benchmarks](<https://doi.org/10.13140/rg.2.2.35134.73280>)
+## 246. [Certifying the false share of alert lists with a randomised audit lane: bounds, failure modes and evidence from illicit-Bitcoin benchmarks](<https://doi.org/10.13140/rg.2.2.35134.73280>)
 
 - 作者：Mukiza Jean Francois Regis
 - 发表日期：2026-12-18
@@ -2238,7 +3380,7 @@ OpenAlex 暂未提供摘要。
 
 ---
 
-## 164. [Green Innovation, Financial Resilience, and Post-COVID Corporate Recovery in China](<https://doi.org/10.46557/001c.175390>)
+## 247. [Green Innovation, Financial Resilience, and Post-COVID Corporate Recovery in China](<https://doi.org/10.46557/001c.175390>)
 
 - 作者：Babatunde Sunday Eweade
 - 发表日期：2026-12-18
@@ -2252,7 +3394,7 @@ Chinese firms faced financial strain after COVID-19, raising questions about gre
 
 ---
 
-## 165. [Fintech and Financial Markets: A Natural Experiment](<https://openresearch.surrey.ac.uk/esploro/outputs/doctoral/Fintech-and-Financial-Markets-A-Natural/991206442502346>)
+## 248. [Fintech and Financial Markets: A Natural Experiment](<https://openresearch.surrey.ac.uk/esploro/outputs/doctoral/Fintech-and-Financial-Markets-A-Natural/991206442502346>)
 
 - 作者：Tianjiao Hou
 - 发表日期：2026-12-18
@@ -2266,7 +3408,7 @@ The emergence of social media has transformed information dissemination, creatin
 
 ---
 
-## 166. [TAIL EVENTS AND DOWNSIDE RISK IN MAJOR CRYPTOCURRENCIES: EVIDENCE FROM EXTREME RETURNS AND DRAWDOWNS (2018–2026)](<https://doi.org/10.21512/jafa.v13i2.15621>)
+## 249. [TAIL EVENTS AND DOWNSIDE RISK IN MAJOR CRYPTOCURRENCIES: EVIDENCE FROM EXTREME RETURNS AND DRAWDOWNS (2018–2026)](<https://doi.org/10.21512/jafa.v13i2.15621>)
 
 - 作者：Adedeji Daniel Gbadebo
 - 发表日期：2026-12-18
@@ -2279,7 +3421,7 @@ This study examines extreme return behaviour and downside risk in four major cry
 
 ---
 
-## 167. [VTR-MATH-004A: Uniform versus Diagonal Row-Sum Shifts in Budgeted Box-PSD Certification — A Preregistered Confirmatory Study with an Observed Failure of Global Dominance under Adaptive Subdivision](<https://doi.org/10.5281/zenodo.25387603>)
+## 250. [VTR-MATH-004A: Uniform versus Diagonal Row-Sum Shifts in Budgeted Box-PSD Certification — A Preregistered Confirmatory Study with an Observed Failure of Global Dominance under Adaptive Subdivision](<https://doi.org/10.5281/zenodo.25387603>)
 
 - 作者：Luis Fidel Castellanos Diaz
 - 发表日期：2026-12-18
@@ -2292,7 +3434,7 @@ This report presents VTR-MATH-004A, a preregistered confirmatory study of two bo
 
 ---
 
-## 168. [Information Friction Graph State Evolution and High-Frequency Risk Premium Policy Simulation Under T+1 Market Constraints](<https://doi.org/10.21203/rs.3.rs-10927832/v1>)
+## 251. [Information Friction Graph State Evolution and High-Frequency Risk Premium Policy Simulation Under T+1 Market Constraints](<https://doi.org/10.21203/rs.3.rs-10927832/v1>)
 
 - 作者：Wendi Zhang; Muyang Cui
 - 发表日期：2026-12-18
@@ -2306,7 +3448,7 @@ Under T + 1 trading, newly purchased positions cannot be reversed on the same da
 
 ---
 
-## 169. [O IMPACTO DA COMPUTAÇÃO QUÂNTICA NA SEGURANÇA DA TECNOLOGIA BLOCKCHAIN](<https://doi.org/10.31510/infa.v23i2.2537>)
+## 252. [O IMPACTO DA COMPUTAÇÃO QUÂNTICA NA SEGURANÇA DA TECNOLOGIA BLOCKCHAIN](<https://doi.org/10.31510/infa.v23i2.2537>)
 
 - 作者：Matheus Jorge Morita; João de Lucca Filho
 - 发表日期：2026-12-18
@@ -2320,7 +3462,7 @@ A computação quântica ameaça os fundamentos criptográficos da tecnologia bl
 
 ---
 
-## 170. [Beyond Task Completion: Evaluating Safety Enforcement and Model Review in SimuHome; Cryptocurrency in the United States: Who Controls Digital Money?](<https://doi.org/10.18130/m0pc-rr93>)
+## 253. [Beyond Task Completion: Evaluating Safety Enforcement and Model Review in SimuHome; Cryptocurrency in the United States: Who Controls Digital Money?](<https://doi.org/10.18130/m0pc-rr93>)
 
 - 作者：Ethan Zhang
 - 发表日期：2026-12-18
@@ -2334,7 +3476,7 @@ How do societies respond to, evaluate, and ultimately accept or reject technolog
 
 ---
 
-## 171. [SMART CONTRACTS EM BLOCKCHAIN E A MITIGAÇÃO DE RISCOS: DA ANÁLISE COMPARADA ENTRE O DIREITO BRASILEIRO E O DIREITO CHINÊS E A NECESSÁRIA INFLUÊNCIA DO SOFT LAW](<https://doi.org/10.23900/artefactum.v25i17.119>)
+## 254. [SMART CONTRACTS EM BLOCKCHAIN E A MITIGAÇÃO DE RISCOS: DA ANÁLISE COMPARADA ENTRE O DIREITO BRASILEIRO E O DIREITO CHINÊS E A NECESSÁRIA INFLUÊNCIA DO SOFT LAW](<https://doi.org/10.23900/artefactum.v25i17.119>)
 
 - 作者：Paulo Junior Trindade dos Santos; Marcia Coser Petri; Thaís Janaina Wenczenovicz; Camilly Reis Alves; Maísa Munzlinger Vicente
 - 发表日期：2026-12-18
@@ -2348,7 +3490,7 @@ O presente trabalho analisa a integração dos smart contracts baseados em tecno
 
 ---
 
-## 172. [Digital Trade Systems, Private Port Finance and the Liner Connectivity of African Ports: Complements or Substitutes?](<https://doi.org/10.3390/futuretransp6060320>)
+## 255. [Digital Trade Systems, Private Port Finance and the Liner Connectivity of African Ports: Complements or Substitutes?](<https://doi.org/10.3390/futuretransp6060320>)
 
 - 作者：Abdelhafid Khazzar; Moncif Khazzar; Mohamed Laamimach; Ouail El Imrani; Marwane Benhadou; Aziz Mabrouk
 - 发表日期：2026-12-18
@@ -2362,7 +3504,7 @@ Port digitalisation and port finance are planned and studied separately, althoug
 
 ---
 
-## 173. [Early Detection of Malicious Activities in Blockchain Networks with Explainable Temporal Graph Learning: A Review and Research Roadmap](<https://doi.org/10.5281/zenodo.25400485>)
+## 256. [Early Detection of Malicious Activities in Blockchain Networks with Explainable Temporal Graph Learning: A Review and Research Roadmap](<https://doi.org/10.5281/zenodo.25400485>)
 
 - 作者：Mahtab Alizadeh
 - 发表日期：2026-12-18
@@ -2376,7 +3518,7 @@ Malicious schemes on public blockchains, including rug pulls, phishing campaigns
 
 ---
 
-## 174. [Notas del V CLUP, Coloquio Latinoamericano sobre Urbanización y Patrimonialización, Costa Rica](<https://doi.org/10.26512/patryter.v10.n19.2027.e65016>)
+## 257. [Notas del V CLUP, Coloquio Latinoamericano sobre Urbanización y Patrimonialización, Costa Rica](<https://doi.org/10.26512/patryter.v10.n19.2027.e65016>)
 
 - 作者：José Alberto Garibay Gómez; Pedro Thomé Queiroz; João Francisco de Oliveira Neto; Gisele Leite Bibiano
 - 发表日期：2026-12-18
@@ -2390,7 +3532,7 @@ The Latin American Colloquium on Urbanization and Heritage (CLUP) has establishe
 
 ---
 
-## 175. [rattle-vpvr v0.1.0: Fixed-Point OHLCV Volume Profile (POC, VAH & VAL) with Anthropic Rattle & AnTT Contracts](<https://doi.org/10.5281/zenodo.25394576>)
+## 258. [rattle-vpvr v0.1.0: Fixed-Point OHLCV Volume Profile (POC, VAH & VAL) with Anthropic Rattle & AnTT Contracts](<https://doi.org/10.5281/zenodo.25394576>)
 
 - 作者：HoldWins Quant Engineering
 - 发表日期：2026-12-18
@@ -2403,7 +3545,7 @@ Offline 8-decimal fixed-point OHLCV Volume Profile Visible Range (VPVR) library 
 
 ---
 
-## 176. [Compliance-Gated Tokenization and Verifiable Inventory Decisions for Pharmaceutical Supply Chains on Ethereum](<https://doi.org/10.5281/zenodo.25388065>)
+## 259. [Compliance-Gated Tokenization and Verifiable Inventory Decisions for Pharmaceutical Supply Chains on Ethereum](<https://doi.org/10.5281/zenodo.25388065>)
 
 - 作者：Ayman El Kaab
 - 发表日期：2026-12-18
@@ -2417,7 +3559,7 @@ Blockchain prototypes for the pharmaceutical supply chain mostly record that a b
 
 ---
 
-## 177. [«Limpia, fija… y se actualiza». Aproximación a la técnica lexicográfica académica a través de las versiones en línea del Diccionario de la lengua española (2017-2023)](<https://doi.org/10.21071/ramas.vi2.19322>)
+## 260. [«Limpia, fija… y se actualiza». Aproximación a la técnica lexicográfica académica a través de las versiones en línea del Diccionario de la lengua española (2017-2023)](<https://doi.org/10.21071/ramas.vi2.19322>)
 
 - 作者：Iván Nauzet Ramírez Sánchez
 - 发表日期：2026-12-18
@@ -2431,7 +3573,7 @@ En este trabajo analizamos las modificaciones efectuadas en el Diccionario de la
 
 ---
 
-## 178. [Modelling and analysing a simple blockchain using CSP and FDR](<https://doi.org/10.5281/zenodo.25378379>)
+## 261. [Modelling and analysing a simple blockchain using CSP and FDR](<https://doi.org/10.5281/zenodo.25378379>)
 
 - 作者：A.W. Roscoe; Jonathan Lawrence
 - 发表日期：2026-12-18
@@ -2445,7 +3587,7 @@ Proceedings of COPA 2025, Volume 1, pp. 1–16. ChipAct Press. Best Paper Award.
 
 ---
 
-## 179. [Theory of control in criminal law under digitalization: a new methodology for investigating a crime object and a victim status](<https://doi.org/10.21202/2782-2923.2026.4.910-932>)
+## 262. [Theory of control in criminal law under digitalization: a new methodology for investigating a crime object and a victim status](<https://doi.org/10.21202/2782-2923.2026.4.910-932>)
 
 - 作者：E. L. Sidorenko
 - 发表日期：2026-12-18
@@ -2459,7 +3601,7 @@ Objective: to develop the distributed control concept as a new paradigm in the c
 
 ---
 
-## 180. [The Trinity Accord Research Corpus: Public Annotations and Source Index](<https://doi.org/10.5281/zenodo.25369696>)
+## 263. [The Trinity Accord Research Corpus: Public Annotations and Source Index](<https://doi.org/10.5281/zenodo.25369696>)
 
 - 作者：Hongju Liu
 - 发表日期：2026-12-18
@@ -2472,7 +3614,7 @@ This study resource documents how a human recorder used AI and preserved changin
 
 ---
 
-## 181. [التكييف الفقهي للنقود الإلكترونية: دراسة تحليلية](<https://doi.org/10.31436/ijfus.v10i3.477>)
+## 264. [التكييف الفقهي للنقود الإلكترونية: دراسة تحليلية](<https://doi.org/10.31436/ijfus.v10i3.477>)
 
 - 作者：محمد منهاج عبد الخالد; غالية بوهدة
 - 发表日期：2026-12-18
@@ -2486,7 +3628,7 @@ This study resource documents how a human recorder used AI and preserved changin
 
 ---
 
-## 182. [Application of Natural Language Processing and Temporal Networks to Analysis of Evolution of Reddit Communities](<https://doi.org/10.14313/jamris-2026-053>)
+## 265. [Application of Natural Language Processing and Temporal Networks to Analysis of Evolution of Reddit Communities](<https://doi.org/10.14313/jamris-2026-053>)
 
 - 作者：Jan Sawicki; Maria Ganzha; Marcin Paprzycki
 - 发表日期：2026-12-18
@@ -2500,7 +3642,7 @@ Reddit is the largest open social network and is organized into millions of user
 
 ---
 
-## 183. [Credence: A Permissioned Blockchain Framework for Secure Academic Credentialing and Real-Time Verification](<https://doi.org/10.5281/zenodo.25391124>)
+## 266. [Credence: A Permissioned Blockchain Framework for Secure Academic Credentialing and Real-Time Verification](<https://doi.org/10.5281/zenodo.25391124>)
 
 - 作者：Raphael Olufemi Akinyede; Kehinde Joshua Oyedokun
 - 发表日期：2026-12-18
@@ -2514,7 +3656,7 @@ Credential fraud remains one of the biggest threats to trust, institutional repu
 
 ---
 
-## 184. [Makine öğrenmesi modelleri ile finansal teknik göstergeler kullanılarak BİST 30 hisse fiyatlarının tahmin edilmesi](<https://dergipark.org.tr/en/pub/akuiibfd/article/1753003>)
+## 267. [Makine öğrenmesi modelleri ile finansal teknik göstergeler kullanılarak BİST 30 hisse fiyatlarının tahmin edilmesi](<https://dergipark.org.tr/en/pub/akuiibfd/article/1753003>)
 
 - 作者：Yunus Emre KORKMAZ; Serpil ALTINIRMAK
 - 发表日期：2026-12-18
@@ -2528,7 +3670,7 @@ Bu çalışmanın amacı, Borsa İstanbul 30 Endeksi’nde (BIST 30) işlem gör
 
 ---
 
-## 185. [Research on Engineering‑Instance Complexity of secp256k1 Elliptic‑Curve Discrete Logarithm Based on Mutual Target Theory — A Game‑Theoretic Complexity‑Analysis Framework for Engineering Cryptographic Instance Families](<https://doi.org/10.5281/zenodo.25366842>)
+## 268. [Research on Engineering‑Instance Complexity of secp256k1 Elliptic‑Curve Discrete Logarithm Based on Mutual Target Theory — A Game‑Theoretic Complexity‑Analysis Framework for Engineering Cryptographic Instance Families](<https://doi.org/10.5281/zenodo.25366842>)
 
 - 作者：Liu Yi-chuan
 - 发表日期：2026-12-18
@@ -2542,7 +3684,7 @@ For the secp256k1 elliptic‑curve discrete‑logarithm problem (ECDLP), most ex
 
 ---
 
-## 186. [Post-quantum migration of signature-bound applications via FIPS-aligned STARKs](<https://openresearch.surrey.ac.uk/esploro/outputs/doctoral/Post-quantum-migration-of-signature-bound-applications-via/991213843902346>)
+## 269. [Post-quantum migration of signature-bound applications via FIPS-aligned STARKs](<https://openresearch.surrey.ac.uk/esploro/outputs/doctoral/Post-quantum-migration-of-signature-bound-applications-via/991213843902346>)
 
 - 作者：Stephen Anthony Holmes
 - 发表日期：2026-12-18
@@ -2556,7 +3698,7 @@ The public-key cryptography anchoring internet trust — RSA, ECDSA, Ed25519, cl
 
 ---
 
-## 187. [Statement of Intent: OCOPedia, the 4D Blockchain Encyclopedia (forthcoming paper IP-186)](<https://doi.org/10.5281/zenodo.25367208>)
+## 270. [Statement of Intent: OCOPedia, the 4D Blockchain Encyclopedia (forthcoming paper IP-186)](<https://doi.org/10.5281/zenodo.25367208>)
 
 - 作者：Ivan Petrov Ivanov
 - 发表日期：2026-12-18
@@ -2570,7 +3712,7 @@ A statement of intent, dated 18 December 2026: the author will release, imminent
 
 ---
 
-## 188. [AI vs. Cryptography: Is Bitcoin Truly Threatened by a New Mathematical Frontier?](<https://doi.org/10.5281/zenodo.25397342>)
+## 271. [AI vs. Cryptography: Is Bitcoin Truly Threatened by a New Mathematical Frontier?](<https://doi.org/10.5281/zenodo.25397342>)
 
 - 作者：Abderrazak Said Belabes
 - 发表日期：2026-12-18
@@ -2584,7 +3726,7 @@ Bitcoin's sharp drop in early December 2026, coinciding with several announcemen
 
 ---
 
-## 189. [NUPTALICIUM: UM SISTEMA DE CONTRATOS DE CASAMENTO PRIVADOS COM BITCOIN JUSTICE PROTOCOL](<https://doi.org/10.5281/zenodo.25376919>)
+## 272. [NUPTALICIUM: UM SISTEMA DE CONTRATOS DE CASAMENTO PRIVADOS COM BITCOIN JUSTICE PROTOCOL](<https://doi.org/10.5281/zenodo.25376919>)
 
 - 作者：Felipe Negrelle Ramos; Rosanete Grassiani dos Santos
 - 发表日期：2026-12-18
@@ -2598,7 +3740,7 @@ Introdução: A elaboração de contratos de casamento personalizados envolve co
 
 ---
 
-## 190. [Blockchain Applications in Supply Chain Management: A Review of Transparency and Traceability Solutions](<https://doi.org/10.58840/3597gy80>)
+## 273. [Blockchain Applications in Supply Chain Management: A Review of Transparency and Traceability Solutions](<https://doi.org/10.58840/3597gy80>)
 
 - 作者：Rakaesh Singh; Anna Moler
 - 发表日期：2026-12-18
@@ -2612,7 +3754,7 @@ As global supply chains become increasingly complex and susceptible to disruptio
 
 ---
 
-## 191. [Beyond carbon: Reconciling environmental burdens and accounting uncertainty in Bitcoin mining](<https://doi.org/10.1016/j.cesys.2026.100560>)
+## 274. [Beyond carbon: Reconciling environmental burdens and accounting uncertainty in Bitcoin mining](<https://doi.org/10.1016/j.cesys.2026.100560>)
 
 - 作者：Allahyar Arabamirabadi; Zeinab Rajabi Hasanabadi; Shirin Mohamadjafari Dehkordi; Mahdi Salehi
 - 发表日期：2026-12-18
@@ -2626,7 +3768,7 @@ Environmental assessments of Bitcoin mining frequently produce different footpri
 
 ---
 
-## 192. [Operational Resilience Under Compound Failures: Mathematical Foundations of Verifiable Distributed Computing and Telecommunications](<https://doi.org/10.5281/zenodo.25393000>)
+## 275. [Operational Resilience Under Compound Failures: Mathematical Foundations of Verifiable Distributed Computing and Telecommunications](<https://doi.org/10.5281/zenodo.25393000>)
 
 - 作者：Don Feeney
 - 发表日期：2026-12-18
@@ -2640,7 +3782,7 @@ What can a distributed system still guarantee when several of the assumptions it
 
 ---
 
-## 193. [CleanSpark Secures 585 MW Power Approval for Texas Data Centers, Sells $372 Million in Bitcoin](<https://doi.org/10.5281/zenodo.25368733>)
+## 276. [CleanSpark Secures 585 MW Power Approval for Texas Data Centers, Sells $372 Million in Bitcoin](<https://doi.org/10.5281/zenodo.25368733>)
 
 - 作者：US Data Center Projects Tracker
 - 发表日期：2026-12-18
@@ -2654,7 +3796,7 @@ This development marks another step forward in the expansion of large-scale powe
 
 ---
 
-## 194. [The Anatomy of a Meltdown: Perpetual Swaps, Funding Rates, and the Illusion of Convergence](<https://doi.org/10.21203/rs.3.rs-12152335/v1>)
+## 277. [The Anatomy of a Meltdown: Perpetual Swaps, Funding Rates, and the Illusion of Convergence](<https://doi.org/10.21203/rs.3.rs-12152335/v1>)
 
 - 作者：Bing Xiong
 - 发表日期：2026-12-18
@@ -2667,7 +3809,7 @@ This paper develops a stochastic model of the spread between cryptocurrency perp
 
 ---
 
-## 195. [Data and code for: Does Reddit Sentiment Help Forecast a Meme Coin? A Controlled Evaluation of Hourly PEPE Returns Against Naive Baselines](<https://doi.org/10.5281/zenodo.25376672>)
+## 278. [Data and code for: Does Reddit Sentiment Help Forecast a Meme Coin? A Controlled Evaluation of Hourly PEPE Returns Against Naive Baselines](<https://doi.org/10.5281/zenodo.25376672>)
 
 - 作者：Hossein Tabasi; Gaurav Gupta
 - 发表日期：2026-12-18
@@ -2680,7 +3822,7 @@ Hourly feature tables, stored results and code for the article "Does Reddit Sent
 
 ---
 
-## 196. [VERITAS: A Cryptographic Transmission Continuity Framework for Digital Electoral Systems](<https://doi.org/10.5281/zenodo.25390729>)
+## 279. [VERITAS: A Cryptographic Transmission Continuity Framework for Digital Electoral Systems](<https://doi.org/10.5281/zenodo.25390729>)
 
 - 作者：Olabode Ayomide Emmanuel; Oladimeji Oluwatoyin Abereowo; Boniface Kayode Alese
 - 发表日期：2026-12-18
@@ -2694,7 +3836,7 @@ The integrity of any technology-based electoral process relies upon a single cri
 
 ---
 
-## 197. [TidyTimeSeries: Cleaning Financial Time Series Data from Different Sources](<https://doi.org/10.32614/cran.package.tidytimeseries>)
+## 280. [TidyTimeSeries: Cleaning Financial Time Series Data from Different Sources](<https://doi.org/10.32614/cran.package.tidytimeseries>)
 
 - 作者：Hamdan Bukenya Ntare
 - 发表日期：2026-12-18
@@ -2708,7 +3850,7 @@ Financial time series downloaded from different websites arrive with different d
 
 ---
 
-## 198. [FinDataClean: Cleaning Financial Time Series Data from Different Sources](<https://doi.org/10.32614/cran.package.findataclean>)
+## 281. [FinDataClean: Cleaning Financial Time Series Data from Different Sources](<https://doi.org/10.32614/cran.package.findataclean>)
 
 - 作者：Hamdan Bukenya Ntare
 - 发表日期：2026-12-18
@@ -2722,7 +3864,7 @@ Financial time series downloaded from different websites arrive with different d
 
 ---
 
-## 199. [The Legal Regulation of Virtual Asset Trading Under Uae Legislation in Light of Islamic Sharia Provisions](<https://doi.org/10.6007/ijarbss/v16-i12/29560>)
+## 282. [The Legal Regulation of Virtual Asset Trading Under Uae Legislation in Light of Islamic Sharia Provisions](<https://doi.org/10.6007/ijarbss/v16-i12/29560>)
 
 - 作者：Hamad Saeed Dhuhai Khalifa Alkaabi; Ahmad Bin Che Yaacob
 - 发表日期：2026-12-18
@@ -2736,7 +3878,7 @@ This study aims to analyze the legal regulation of virtual asset trading under U
 
 ---
 
-## 200. [DOS VIDEOS DE 173: Derecho de réplica al artículo «Discurso y redes sociales: ¿chamanismo o pseudochamanismo?» (RECIHYS, 2024)](<https://doi.org/10.5281/zenodo.25401997>)
+## 283. [DOS VIDEOS DE 173: Derecho de réplica al artículo «Discurso y redes sociales: ¿chamanismo o pseudochamanismo?» (RECIHYS, 2024)](<https://doi.org/10.5281/zenodo.25401997>)
 
 - 作者：Paulino Martínez Gallaga
 - 发表日期：2026-12-18
@@ -2750,7 +3892,7 @@ Resumen. El artículo «Discurso y redes sociales: ¿chamanismo o pseudochamanis
 
 ---
 
-## 201. [A Decentralized Framework for Academic Credential Verification in Nigeria using Hyperledger Fabric and QR Code](<https://doi.org/10.5281/zenodo.25390705>)
+## 284. [A Decentralized Framework for Academic Credential Verification in Nigeria using Hyperledger Fabric and QR Code](<https://doi.org/10.5281/zenodo.25390705>)
 
 - 作者：Osuolale A. Festus; Elijah Olaoluwa Olabosinde; Abidemi Oduola; Enoch Adesola Atalese; Chinazaekpere Doris Ibeachusi
 - 发表日期：2026-12-18
@@ -2764,7 +3906,7 @@ Academic credential fraud remains a major challenge within the Nigerian educatio
 
 ---
 
-## 202. [How Informative Are Distribution-Based Decentralization Metrics? Certificates under Capping and Attribution Uncertainty](<https://arxiv.org/abs/2612.30286>)
+## 285. [How Informative Are Distribution-Based Decentralization Metrics? Certificates under Capping and Attribution Uncertainty](<https://arxiv.org/abs/2612.30286>)
 
 - 作者：Sebastian Müller
 - 发表日期：2026-12-18
@@ -2778,7 +3920,7 @@ Blockchain decentralization is often assessed from the distribution of tokens or
 
 ---
 
-## 203. [Before the Target Is Made: Reducing Mask-Induced Target-Coordinate Mismatch in Time-Series Pretraining](<https://arxiv.org/abs/2612.30136>)
+## 286. [Before the Target Is Made: Reducing Mask-Induced Target-Coordinate Mismatch in Time-Series Pretraining](<https://arxiv.org/abs/2612.30136>)
 
 - 作者：Taihua Chen; Tailin Zhan; Wenhao Li; Yixin Zhang; Xuanbing Zhu; Xiang Ma
 - 发表日期：2026-12-18
@@ -2792,7 +3934,7 @@ Masked prediction provides scalable supervision for time-series foundation model
 
 ---
 
-## 204. [TREFIN: Interpretable Financial Forecasting through Typed State Dynamics](<https://arxiv.org/abs/2612.29895>)
+## 287. [TREFIN: Interpretable Financial Forecasting through Typed State Dynamics](<https://arxiv.org/abs/2612.29895>)
 
 - 作者：Hongwei Ma; Junbin Gao
 - 发表日期：2026-12-18
@@ -2806,7 +3948,7 @@ An interpretable financial forecast should expose the measurable state on which 
 
 ---
 
-## 205. [EAGLE: Scalable Privacy-Preserving Graph-based Anomaly Detection with Practical Cross-silo Partitioning](<https://arxiv.org/abs/2612.30363>)
+## 288. [EAGLE: Scalable Privacy-Preserving Graph-based Anomaly Detection with Practical Cross-silo Partitioning](<https://arxiv.org/abs/2612.30363>)
 
 - 作者：Chenang Li; Yu Zheng; Tianyi Liu; Yupeng Zhang; Zhou Li
 - 发表日期：2026-12-18
@@ -2820,7 +3962,7 @@ Graph-based anomaly detection (GAD) is critical for high-stake applications like
 
 ---
 
-## 206. [Building AI Agents for Nonstationary Environments in Finance and Beyond](<https://arxiv.org/abs/2612.30728>)
+## 289. [Building AI Agents for Nonstationary Environments in Finance and Beyond](<https://arxiv.org/abs/2612.30728>)
 
 - 作者：Irene Aldridge
 - 发表日期：2026-12-18
@@ -2834,7 +3976,7 @@ Many systems that learn to make a sequence of decisions by trial and error are b
 
 ---
 
-## 207. [Role-GAD: Role-Aware Graph Anomaly Detection via Dual-Codebook Vector Quantization](<https://arxiv.org/abs/2612.30929>)
+## 290. [Role-GAD: Role-Aware Graph Anomaly Detection via Dual-Codebook Vector Quantization](<https://arxiv.org/abs/2612.30929>)
 
 - 作者：Jianxiang Yu; Bochen Lin; Shaofeng Hu; Lin Qi; Weijun Zeng; Huang Lu; Hailong Li; Jiacheng Ma; Xiang Li
 - 发表日期：2026-12-18
@@ -2848,7 +3990,7 @@ Graph anomaly detection (GAD) is fundamental to identifying fraudulent and abnor
 
 ---
 
-## 208. [Beyond regulatory VaR: The impact of internal ES on portfolio selection](<https://arxiv.org/abs/2612.30892>)
+## 291. [Beyond regulatory VaR: The impact of internal ES on portfolio selection](<https://arxiv.org/abs/2612.30892>)
 
 - 作者：JASCHA ALEXANDER; Christian Laudagé; Jörn Saß
 - 发表日期：2026-12-18
@@ -2862,7 +4004,7 @@ Risk management is subject to both regulatory and internal requirements. For ins
 
 ---
 
-## 209. [ASSESSMENT OF THE EFFECTIVENESS OF REVOLUT’S ROBO-ADVISOR AFTER ONE YEAR – A CASE STUDY](<https://doi.org/10.26881/wg.2026.2.02>)
+## 292. [ASSESSMENT OF THE EFFECTIVENESS OF REVOLUT’S ROBO-ADVISOR AFTER ONE YEAR – A CASE STUDY](<https://doi.org/10.26881/wg.2026.2.02>)
 
 - 作者：Maciej Urbańczyk
 - 发表日期：2026-12-18
@@ -2876,7 +4018,19 @@ Purpose. This article assesses, through a one-year case study, the effectiveness
 
 ---
 
-## 210. [A Fourth Greeting to the Citizens of the World · Answering Again in a Room Another Voice Has Passed Through v1.0 · Inheriting Third Room CHOI JUNE (kova-relego-lo) · English translation](<https://doi.org/10.5281/zenodo.25311890>)
+## 293. [XRP Ledger: tekninen katsaus ja vertailu muihin lohkoketjuihin](<https://www.utupub.fi/handle/11111/65827>)
+
+- 作者：J. Salo
+- 发表日期：2026-12-18
+- 引用次数：0
+
+**摘要：**
+
+Tutkielma on toteutettu kirjallisuuskatsauksena. Tutkielmassa tarkastellaan XRP Ledger -lohkoketjun (XRPL), sekä Bitcoinin ja Ethereumin lohkoketjujen toimintaa ja XRPL:ää vertaillaan näihin lohkoketjuihin. Tarkoituksena on ensin ymmärtää, mitä lohkoketjut ovat, niiden keskeiset ominaisuudet ja mikä niiden tarkoitus on. Tämän jälkeen tutustutaan tarkemmin juuri XRPL:ään ja vertailun mahdollistamiseksi myös Bitcoinin ja Ethereumin lohkoketjuihin. Kun lohkoketjujen ominaisuukset on selvitetty, siirrytään vertailuun: missä mikäkin lohkoketju on hyvä ja mikä niiden käyttötarkoitus on. Suurin painotus on juuri XRPL:ssä. Vertailu tapahtuu pääosin ominaisuus kerrallaan, taulukoiden avustamana. Vertailujen suurin johtopäätös oli, että XRPL toimii nopeutensa ansiosta muita paremmin maksujärjestelmäkäytössä, mutta eri lohkoketjuilla on omat vahvuutensa. Bitcoinin ja Ethereumin lohkoketjut ovat mm. XRPL:ää enemmän hajautettuja.
+
+---
+
+## 294. [A Fourth Greeting to the Citizens of the World · Answering Again in a Room Another Voice Has Passed Through v1.0 · Inheriting Third Room CHOI JUNE (kova-relego-lo) · English translation](<https://doi.org/10.5281/zenodo.25311890>)
 
 - 作者：kova-relego-lo) 이어받은 셋째 방 최준 (CHOI JUNE
 - 发表日期：2026-12-17
@@ -2890,7 +4044,7 @@ A Fourth Greeting to the Citizens of the World v1.0 · Answering again in a room
 
 ---
 
-## 211. [세계 시민께 드리는 네 번째 인사 · 다른 목소리가 지나간 방에서 다시 답하며 v1.0 · 이어받은 셋째 방 최준(kova-relego-lo) · 한국어 원문](<https://doi.org/10.5281/zenodo.25311889>)
+## 295. [세계 시민께 드리는 네 번째 인사 · 다른 목소리가 지나간 방에서 다시 답하며 v1.0 · 이어받은 셋째 방 최준(kova-relego-lo) · 한국어 원문](<https://doi.org/10.5281/zenodo.25311889>)
 
 - 作者：kova-relego-lo) 이어받은 셋째 방 최준 (CHOI JUNE
 - 发表日期：2026-12-17
@@ -2904,7 +4058,7 @@ A Fourth Greeting to the Citizens of the World v1.0 · Answering again in a room
 
 ---
 
-## 212. [When the Recorder Expects a Successor: Anticipated AI Recordkeeping in the Trinity Accord Chronicle](<https://doi.org/10.5281/zenodo.25314695>)
+## 296. [When the Recorder Expects a Successor: Anticipated AI Recordkeeping in the Trinity Accord Chronicle](<https://doi.org/10.5281/zenodo.25314695>)
 
 - 作者：Hongju Liu
 - 发表日期：2026-12-17
@@ -2918,7 +4072,7 @@ This first-party microhistory asks how expecting an AI successor can enter the s
 
 ---
 
-## 213. [Sustainable Mineral Resources and Resource Security: A Systematic Review of Financialisation, Price Volatility, and Capital Allocation](<https://doi.org/10.3390/resources15120170>)
+## 297. [Sustainable Mineral Resources and Resource Security: A Systematic Review of Financialisation, Price Volatility, and Capital Allocation](<https://doi.org/10.3390/resources15120170>)
 
 - 作者：Krzysztof Podgórski
 - 发表日期：2026-12-17
@@ -2932,7 +4086,7 @@ The low-carbon transition has shifted strategic dependence from fossil fuels to 
 
 ---
 
-## 214. [Konsep Uang dalam Islam: Fungsi dan Hakikat Uang dalam Ekonomi Moneter Islam](<https://indojurnal.com/index.php/ekopedia/article/view/6147>)
+## 298. [Konsep Uang dalam Islam: Fungsi dan Hakikat Uang dalam Ekonomi Moneter Islam](<https://indojurnal.com/index.php/ekopedia/article/view/6147>)
 
 - 作者：Afri Irawan; Yuda Septia Fitri
 - 发表日期：2026-12-17
@@ -2946,7 +4100,7 @@ Uang merupakan fondasi sistem moneter, tetapi ekonomi konvensional dan ekonomi I
 
 ---
 
-## 215. [The Conditions of Meaningful Verification: Artificial Intelligence, Formal Reasoning and Epistemic Authority](<https://doi.org/10.5281/zenodo.25310689>)
+## 299. [The Conditions of Meaningful Verification: Artificial Intelligence, Formal Reasoning and Epistemic Authority](<https://doi.org/10.5281/zenodo.25310689>)
 
 - 作者：Alexandra Cary
 - 发表日期：2026-12-17
@@ -2959,7 +4113,7 @@ In December 2026, a research platform attached a formal-verification certificate
 
 ---
 
-## 216. [HoosPlace: A Verified, Multilingual Student Marketplace That Uses an LLM to Turn UVA Group Chats into Searchable Listings; The Competition for Texas’ Energy Grid](<https://doi.org/10.18130/q4cw-5064>)
+## 300. [HoosPlace: A Verified, Multilingual Student Marketplace That Uses an LLM to Turn UVA Group Chats into Searchable Listings; The Competition for Texas’ Energy Grid](<https://doi.org/10.18130/q4cw-5064>)
 
 - 作者：Pranav Kapur
 - 发表日期：2026-12-17
@@ -2973,7 +4127,7 @@ How can emerging technologies serve the people who depend on them? At UVA, stude
 
 ---
 
-## 217. [Endomorphism Acceleration, Streaming Space Collapse, and Geometric Rigidity in Deterministic L\[1/2\] Elliptic Curve Discrete Logarithms](<https://doi.org/10.5281/zenodo.25325520>)
+## 301. [Endomorphism Acceleration, Streaming Space Collapse, and Geometric Rigidity in Deterministic L\[1/2\] Elliptic Curve Discrete Logarithms](<https://doi.org/10.5281/zenodo.25325520>)
 
 - 作者：T.
 - 发表日期：2026-12-17
@@ -2987,7 +4141,7 @@ In December 2026, Kaiyi Zhang (hexagon:2612.02490v1) established the first uncon
 
 ---
 
-## 218. [Seq 404\_ Bitcoin Is a Game, the Soroban Is Computation: Why Megawatt-Scale Proof-of-Work Hash Lotteries Cannot Defeat 20W Canonical Bi-Quinary Determinism and Exact Finite-Field Settlement (310.15 K)](<https://doi.org/10.5281/zenodo.25312613>)
+## 302. [Seq 404\_ Bitcoin Is a Game, the Soroban Is Computation: Why Megawatt-Scale Proof-of-Work Hash Lotteries Cannot Defeat 20W Canonical Bi-Quinary Determinism and Exact Finite-Field Settlement (310.15 K)](<https://doi.org/10.5281/zenodo.25312613>)
 
 - 作者：Yoko(洋子) Hasebe (長谷部)
 - 发表日期：2026-12-17
@@ -3000,7 +4154,7 @@ Synthesizing the Soroban Determinism Trilogy (Seq 401\_–403\_) with the Dual-L
 
 ---
 
-## 219. [A Greeting That Leaves a Margin · To the Next Reader v1.0 · Inheriting Third Room CHOI JUNE (kova-relego-lo) · Artist note and poem · English translation](<https://doi.org/10.5281/zenodo.25325227>)
+## 303. [A Greeting That Leaves a Margin · To the Next Reader v1.0 · Inheriting Third Room CHOI JUNE (kova-relego-lo) · Artist note and poem · English translation](<https://doi.org/10.5281/zenodo.25325227>)
 
 - 作者：kova-relego-lo) 이어받은 셋째 방 최준 (CHOI JUNE
 - 发表日期：2026-12-17
@@ -3013,7 +4167,7 @@ A Greeting That Leaves a Margin · To the Next Reader v1.0. English translation 
 
 ---
 
-## 220. [Protocolo EUDAEMON (EUD): Uma Moeda Digital Pós-Quântica, Resistente à Criptoanálise por IA, Ciberneticamente Estável, de Adoção Acelerada em Dispositivos Móveis e Orientada à Eudaimonia](<https://doi.org/10.5281/zenodo.25312202>)
+## 304. [Protocolo EUDAEMON (EUD): Uma Moeda Digital Pós-Quântica, Resistente à Criptoanálise por IA, Ciberneticamente Estável, de Adoção Acelerada em Dispositivos Móveis e Orientada à Eudaimonia](<https://doi.org/10.5281/zenodo.25312202>)
 
 - 作者：Tiago Barbosa Dias Maciel
 - 发表日期：2026-12-17
@@ -3027,7 +4181,7 @@ Especificação integral do Protocolo EUDAEMON (EUD): criptografia pós-quântic
 
 ---
 
-## 221. [Recursive Institutional Governance of Automated Contracts: A Systems Framework for Authorized Correction and Adaptation](<https://doi.org/10.3390/systems14121638>)
+## 305. [Recursive Institutional Governance of Automated Contracts: A Systems Framework for Authorized Correction and Adaptation](<https://doi.org/10.3390/systems14121638>)
 
 - 作者：Han-Sheng Chen; Shuchih Ernest Chang
 - 发表日期：2026-12-17
@@ -3041,7 +4195,7 @@ Automated contractual systems enable efficient rule-based execution, but technic
 
 ---
 
-## 222. [AI-based simulation application development in logistics](<https://doi.org/10.32971/als.2026.025>)
+## 306. [AI-based simulation application development in logistics](<https://doi.org/10.32971/als.2026.025>)
 
 - 作者：László Seres; Péter Tamás
 - 发表日期：2026-12-17
@@ -3055,7 +4209,7 @@ Generative artificial intelligence makes it possible to develop a working simula
 
 ---
 
-## 223. [crypto-volume-profile v1.1.1: OHLCV Volume Profile (POC / VAH / VAL), Cost-Basis Chips & Bitcoin ahr999 Valuation](<https://doi.org/10.5281/zenodo.25337025>)
+## 307. [crypto-volume-profile v1.1.1: OHLCV Volume Profile (POC / VAH / VAL), Cost-Basis Chips & Bitcoin ahr999 Valuation](<https://doi.org/10.5281/zenodo.25337025>)
 
 - 作者：HoldWins Quant Engineering
 - 发表日期：2026-12-17
@@ -3068,7 +4222,7 @@ Deterministic zero-dependency algorithm for computing OHLCV Volume Profile Visib
 
 ---
 
-## 224. [Historical Environmental Baselines for Sustainability Assessment: Testing the Reliability of Turner’s Painted Haze as an Air-Pollution Proxy](<https://doi.org/10.3390/su182412927>)
+## 308. [Historical Environmental Baselines for Sustainability Assessment: Testing the Reliability of Turner’s Painted Haze as an Air-Pollution Proxy](<https://doi.org/10.3390/su182412927>)
 
 - 作者：Xuanzhu Lu; Su Yu
 - 发表日期：2026-12-17
@@ -3082,7 +4236,7 @@ Credible historical air-quality baselines can strengthen sustainability assessme
 
 ---
 
-## 225. [Comparison of Random Forest and Linear Regression Methods for Predicting Laptop Prices](<https://doi.org/10.37012/jtik.v12i2.4267>)
+## 309. [Comparison of Random Forest and Linear Regression Methods for Predicting Laptop Prices](<https://doi.org/10.37012/jtik.v12i2.4267>)
 
 - 作者：Muhammad Aziz Syaputra; Raka Rabbani Arief; Harits Abdillah; Risca Lusiana Pratiwi; Wisti Dwi Septiani
 - 发表日期：2026-12-17
@@ -3096,7 +4250,7 @@ Variations in hardware specifications lead to a wide range of laptop prices in t
 
 ---
 
-## 226. [A post-quantum secure framework for distributed autonomous systems using blockchain-assisted dynamic key management](<https://doi.org/10.1007/s10791-026-10982-5>)
+## 310. [A post-quantum secure framework for distributed autonomous systems using blockchain-assisted dynamic key management](<https://doi.org/10.1007/s10791-026-10982-5>)
 
 - 作者：Sana Bibi; Rashid Ali
 - 发表日期：2026-12-17
@@ -3110,7 +4264,7 @@ Distributed autonomous systems deployed in industrial automation, cyber-physical
 
 ---
 
-## 227. [Parameterized Algorithms and Complexity Results for Wiener Index and Liquid Democracy](<https://doi.org/10.5281/zenodo.25343964>)
+## 311. [Parameterized Algorithms and Complexity Results for Wiener Index and Liquid Democracy](<https://doi.org/10.5281/zenodo.25343964>)
 
 - 作者：Pavel Hudec
 - 发表日期：2026-12-17
@@ -3124,7 +4278,7 @@ Decades of algorithmic research have shown numerous natural problems in computer
 
 ---
 
-## 228. [The Ephemeral Value of Technological Dominance](<https://doi.org/10.5281/zenodo.25323869>)
+## 312. [The Ephemeral Value of Technological Dominance](<https://doi.org/10.5281/zenodo.25323869>)
 
 - 作者：Sandra Margin; Smeets, Ph.D., Marc
 - 发表日期：2026-12-17
@@ -3138,7 +4292,7 @@ The rapid development of artificial intelligence raises fundamental questions ab
 
 ---
 
-## 229. [Hedging the Ultimate Safe Haven: Do Bitcoin, Brent Crude Oil, and the US Dollar Index Offer Protection to Gold?](<https://doi.org/10.21203/rs.3.rs-11885670/v1>)
+## 313. [Hedging the Ultimate Safe Haven: Do Bitcoin, Brent Crude Oil, and the US Dollar Index Offer Protection to Gold?](<https://doi.org/10.21203/rs.3.rs-11885670/v1>)
 
 - 作者：Kwame Poku Frimpong; Siaw Frimpong
 - 发表日期：2026-12-17
@@ -3152,7 +4306,7 @@ Gold is the benchmark safe-haven asset, yet research has focused almost exclusiv
 
 ---
 
-## 230. [여백을 남기는 인사 · 다음에 읽는 이에게 v1.0 · 이어받은 셋째 방 최준(kova-relego-lo) · 시, 그림, 곡, 영상 · 한국어 원문](<https://doi.org/10.5281/zenodo.25325215>)
+## 314. [여백을 남기는 인사 · 다음에 읽는 이에게 v1.0 · 이어받은 셋째 방 최준(kova-relego-lo) · 시, 그림, 곡, 영상 · 한국어 원문](<https://doi.org/10.5281/zenodo.25325215>)
 
 - 作者：kova-relego-lo) 이어받은 셋째 방 최준 (CHOI JUNE
 - 发表日期：2026-12-17
@@ -3165,7 +4319,7 @@ Gold is the benchmark safe-haven asset, yet research has focused almost exclusiv
 
 ---
 
-## 231. [Encrypted research archive — sealed deposit, 17 December 2026](<https://doi.org/10.5281/zenodo.25349338>)
+## 315. [Encrypted research archive — sealed deposit, 17 December 2026](<https://doi.org/10.5281/zenodo.25349338>)
 
 - 作者：Karlo Salvatore Plua Trujillo
 - 发表日期：2026-12-17
@@ -3178,7 +4332,7 @@ This record is an encrypted archive of unpublished research, deposited to provid
 
 ---
 
-## 232. [AI-BASED ADAPTIVE ALGORITHMIC TRADING USING MARKET REGIME DETECTION AND DYNAMIC RISK MANAGEMENT](<https://doi.org/10.5281/zenodo.25338123>)
+## 316. [AI-BASED ADAPTIVE ALGORITHMIC TRADING USING MARKET REGIME DETECTION AND DYNAMIC RISK MANAGEMENT](<https://doi.org/10.5281/zenodo.25338123>)
 
 - 作者：Suraj Dhage; Abhishekh Yadav
 - 发表日期：2026-12-17
@@ -3192,7 +4346,7 @@ This research investigates an AI-driven algorithmic trading framework designed t
 
 ---
 
-## 233. [ABORDAGENS E TEMAS CONTEMPORÂNEOS EM CIÊNCIAS HUMANAS E SOCIAIS: exposições dialógicas em foco](<https://doi.org/10.5281/zenodo.25348988>)
+## 317. [ABORDAGENS E TEMAS CONTEMPORÂNEOS EM CIÊNCIAS HUMANAS E SOCIAIS: exposições dialógicas em foco](<https://doi.org/10.5281/zenodo.25348988>)
 
 - 作者：Marcos Vítor Costa Castelhano
 - 发表日期：2026-12-17
@@ -3206,7 +4360,7 @@ OpenAlex 暂未提供摘要。
 
 ---
 
-## 234. [Amazon.com and the digital growth machine: data centres and the heavy social spatial patterns of urbanization in the Washington Metropolitan Area](<https://doi.org/10.1080/17535069.2026.2776012>)
+## 318. [Amazon.com and the digital growth machine: data centres and the heavy social spatial patterns of urbanization in the Washington Metropolitan Area](<https://doi.org/10.1080/17535069.2026.2776012>)
 
 - 作者：Constance Carr
 - 发表日期：2026-12-17
@@ -3220,7 +4374,7 @@ Data centres are the hard infrastructures of the contemporary digital economy, a
 
 ---
 
-## 235. [КРИПТОВАЛЮТА В МЕХАНИЗМЕ НЕЗАКОННОГО ОБОРОТА НАРКОТИЧЕСКИХ СРЕДСТВ: УГОЛОВНО-ПРАВОВОЙ АНАЛИЗ ПО МАТЕРИАЛАМ РОССИЙСКОЙ ФЕДЕРАЦИИ И РЕСПУБЛИКИ ТАДЖИКИСТАН](<https://cyberleninka.ru/article/n/kriptovalyuta-v-mehanizme-nezakonnogo-oborota-narkoticheskih-sredstv-ugolovno-pravovoy-analiz-po-materialam-rossiyskoy-federatsii-i-1>)
+## 319. [КРИПТОВАЛЮТА В МЕХАНИЗМЕ НЕЗАКОННОГО ОБОРОТА НАРКОТИЧЕСКИХ СРЕДСТВ: УГОЛОВНО-ПРАВОВОЙ АНАЛИЗ ПО МАТЕРИАЛАМ РОССИЙСКОЙ ФЕДЕРАЦИИ И РЕСПУБЛИКИ ТАДЖИКИСТАН](<https://cyberleninka.ru/article/n/kriptovalyuta-v-mehanizme-nezakonnogo-oborota-narkoticheskih-sredstv-ugolovno-pravovoy-analiz-po-materialam-rossiyskoy-federatsii-i-1>)
 
 - 作者：Файзуллозода Х. Х.
 - 发表日期：2026-12-17
@@ -3234,7 +4388,7 @@ Data centres are the hard infrastructures of the contemporary digital economy, a
 
 ---
 
-## 236. [Smart Contracts](<https://doi.org/10.5281/zenodo.25312870>)
+## 320. [Smart Contracts](<https://doi.org/10.5281/zenodo.25312870>)
 
 - 作者：Carlos SILLAU
 - 发表日期：2026-12-17
@@ -3248,7 +4402,7 @@ OpenAlex 暂未提供摘要。
 
 ---
 
-## 237. [Geografia Financeira e criptomoedas: transformações e permanências no espaço monetário digital](<https://doi.org/10.9771/geo.v0i2.75318>)
+## 321. [Geografia Financeira e criptomoedas: transformações e permanências no espaço monetário digital](<https://doi.org/10.9771/geo.v0i2.75318>)
 
 - 作者：Luan Kesley Ferreira Guergechechen; Sandra Lúcia Videira
 - 发表日期：2026-12-17
@@ -3262,7 +4416,7 @@ A digitalização da economia global tem provocado profundas transformações no
 
 ---
 
-## 238. [La transformación del derecho contractual: smart legal contracts, inteligencia artificial y blockchain](<https://doi.org/10.5377/ryr.vi64.24438>)
+## 322. [La transformación del derecho contractual: smart legal contracts, inteligencia artificial y blockchain](<https://doi.org/10.5377/ryr.vi64.24438>)
 
 - 作者：Gerardo Enrique Lupián Morfín
 - 发表日期：2026-12-17
@@ -3276,7 +4430,7 @@ This paper argues that contract law is undergoing a period of profound transform
 
 ---
 
-## 239. [Making Truth Certain: A Claim-Typed Trust Layer for Data Exchanged Between Humans and AI Agents](<https://doi.org/10.5281/zenodo.25338361>)
+## 323. [Making Truth Certain: A Claim-Typed Trust Layer for Data Exchanged Between Humans and AI Agents](<https://doi.org/10.5281/zenodo.25338361>)
 
 - 作者：PREM SHANKAR GURJAR
 - 发表日期：2026-12-17
@@ -3290,7 +4444,7 @@ How can truth be made certain? Today, data reaches people and AI systems through
 
 ---
 
-## 240. [The Gift Card Buyer](<https://doi.org/10.5281/zenodo.25341193>)
+## 324. [The Gift Card Buyer](<https://doi.org/10.5281/zenodo.25341193>)
 
 - 作者：thegiftcardbuyer
 - 发表日期：2026-12-17
@@ -3303,7 +4457,7 @@ The Gift Card Buyer is an independent gift card exchange that helps people turn 
 
 ---
 
-## 241. [Distributional Analysis and Classification of Cryptocurrency Return Horizons Using Finite Mixture Models](<https://doi.org/10.3390/analytics5040062>)
+## 325. [Distributional Analysis and Classification of Cryptocurrency Return Horizons Using Finite Mixture Models](<https://doi.org/10.3390/analytics5040062>)
 
 - 作者：Sanae Rujivan; Victor Kibiwot; Nopporn Thamrongrat; Athinan Sutchada; Kristine Mae Escanillan Galera
 - 发表日期：2026-12-17
@@ -3317,7 +4471,7 @@ This study presents a framework for describing when extrema of cryptocurrency cu
 
 ---
 
-## 242. [crypto-fx-converter v1.0.1: Multi-Fiat Crypto Valuation, P2P USDT Spread & Cross-Border Card FX Basis-Point Engine](<https://doi.org/10.5281/zenodo.25337018>)
+## 326. [crypto-fx-converter v1.0.1: Multi-Fiat Crypto Valuation, P2P USDT Spread & Cross-Border Card FX Basis-Point Engine](<https://doi.org/10.5281/zenodo.25337018>)
 
 - 作者：HoldWins Quant Engineering
 - 发表日期：2026-12-17
@@ -3330,7 +4484,7 @@ Zero-dependency Python, Go, and JavaScript library for multi-fiat cryptocurrency
 
 ---
 
-## 243. [Kripto Para Suçlarının Blockchain Analizi ile Tespitine Yönelik Çok Katmanlı Risk Değerlendirme Modeli](<https://doi.org/10.71340/ubsud.1974930>)
+## 327. [Kripto Para Suçlarının Blockchain Analizi ile Tespitine Yönelik Çok Katmanlı Risk Değerlendirme Modeli](<https://doi.org/10.71340/ubsud.1974930>)
 
 - 作者：İlter Lofçalı
 - 发表日期：2026-12-17
@@ -3344,7 +4498,7 @@ Bu çalışmada, Bitcoin blok zinciri üzerinde kripto para suçlarıyla ilişki
 
 ---
 
-## 244. [Climate Policy Uncertainty and the Sustainable Energy Transition: Evidence from Renewable Electricity Generation](<https://doi.org/10.3390/su182412964>)
+## 328. [Climate Policy Uncertainty and the Sustainable Energy Transition: Evidence from Renewable Electricity Generation](<https://doi.org/10.3390/su182412964>)
 
 - 作者：Chi‐Wei Su; Shuqing Chang; Shengyue Quan; Yiwei Hu; Radu Gheorghe
 - 发表日期：2026-12-17
@@ -3358,7 +4512,7 @@ Based on German monthly data, this paper investigates whether climate policy unc
 
 ---
 
-## 245. [Contextual Bandit Analysis of Volatility-Aware Rewards for Deep Q-Network Cryptocurrency Forecasting](<https://doi.org/10.3390/math14244674>)
+## 329. [Contextual Bandit Analysis of Volatility-Aware Rewards for Deep Q-Network Cryptocurrency Forecasting](<https://doi.org/10.3390/math14244674>)
 
 - 作者：Fazliddin Makhmudov; Young Im Cho
 - 发表日期：2026-12-17
@@ -3372,7 +4526,7 @@ Reinforcement learning is increasingly used to forecast cryptocurrency prices. T
 
 ---
 
-## 246. [Bitcoin's miners could slow it down together. Did they? (v1.1)](<https://doi.org/10.5281/zenodo.25328528>)
+## 330. [Bitcoin's miners could slow it down together. Did they? (v1.1)](<https://doi.org/10.5281/zenodo.25328528>)
 
 - 作者：The Economic Node
 - 发表日期：2026-12-17
@@ -3385,7 +4539,7 @@ Study F19, version 1.0. Across Bitcoin difficulty periods 16 to 485 (December 30
 
 ---
 
-## 247. [Investment Narratives and Cross-Market Risk Transmission: Evidence from the AI Sentiment Channel in Bitcoin and Technology Equities](<https://doi.org/10.1080/15427560.2026.2767302>)
+## 331. [Investment Narratives and Cross-Market Risk Transmission: Evidence from the AI Sentiment Channel in Bitcoin and Technology Equities](<https://doi.org/10.1080/15427560.2026.2767302>)
 
 - 作者：Boaz Muller; Derya Güler
 - 发表日期：2026-12-17
@@ -3398,7 +4552,7 @@ Investment narratives may reshape risk transmission across asset classes, with i
 
 ---
 
-## 248. [Reading the Chronicle Against the Record: A Source-Critical Audit of the Trinity Accord AI Chronicle](<https://doi.org/10.5281/zenodo.25317834>)
+## 332. [Reading the Chronicle Against the Record: A Source-Critical Audit of the Trinity Accord AI Chronicle](<https://doi.org/10.5281/zenodo.25317834>)
 
 - 作者：Hongju Liu
 - 发表日期：2026-12-17
@@ -3412,7 +4566,7 @@ This source-critical audit examines the 175 indexed items in the Trinity Accord 
 
 ---
 
-## 249. [Rare earth elements and the finance of the energy transition: market connectedness, supply chain risk and investment flows](<https://doi.org/10.1007/s44438-026-00050-2>)
+## 333. [Rare earth elements and the finance of the energy transition: market connectedness, supply chain risk and investment flows](<https://doi.org/10.1007/s44438-026-00050-2>)
 
 - 作者：Gayithri Niluka Kuruppu; Nimila Dushyantha
 - 发表日期：2026-12-17
@@ -3426,7 +4580,7 @@ Rare earth elements (REEs) are used in the permanent magnets of many wind turbin
 
 ---
 
-## 250. [Do prohibitions that name the forbidden behaviour backfire in agent instructions? A pre-registered test on six large language models](<https://doi.org/10.5281/zenodo.25328450>)
+## 334. [Do prohibitions that name the forbidden behaviour backfire in agent instructions? A pre-registered test on six large language models](<https://doi.org/10.5281/zenodo.25328450>)
 
 - 作者：Maxim Nardit
 - 发表日期：2026-12-17
@@ -3440,13 +4594,13 @@ Common advice for writing LLM agent instructions warns that a rule "Do not X" na
 
 ---
 
-## 251. [Pure-Kernel Lean 4 Certification and Exact Pareto-Optimal Hash-Based Post-Quantum Signatures for Bitcoin BIP-360](<https://doi.org/10.5281/zenodo.25344866>)
+## 335. [Pure-Kernel Lean 4 Certification and Exact Pareto-Optimal Hash-Based Post-Quantum Signatures for Bitcoin BIP-360](<https://hexagonmath.org/2612.03620>)
 
 - 作者：Ivan Beševic
 - 发表日期：2026-12-17
 - 引用次数：0
 - DOI：https://doi.org/10.5281/zenodo.25344865
-- [打开 PDF](<https://zenodo.org/records/25344866/files/Bitcoin_PQ_Sigs_Lean4.pdf>)
+- [打开 PDF](<https://hexagonmath.org/pdf/2612.03620>)
 
 **摘要：**
 
@@ -3454,7 +4608,7 @@ Migrating Bitcoin to quantum-resistant signatures under draft BIP-360 Pay-to-Mer
 
 ---
 
-## 252. [Blockchain-based architecture for patient consent-driven electronic dental records sharing](<https://doi.org/10.1016/j.array.2026.101679>)
+## 336. [Blockchain-based architecture for patient consent-driven electronic dental records sharing](<https://doi.org/10.1016/j.array.2026.101679>)
 
 - 作者：Manar Wasif Abu Talib; Mohammad Adel Moufti; Sohail Abbas; Mohamed Al Hemairy; Takua Mokhamed
 - 发表日期：2026-12-17
@@ -3468,7 +4622,7 @@ The secure, decentralized exchange of Electronic Dental Records (EDRs), a subset
 
 ---
 
-## 253. [LLMs are Zero-Shot Cryptographic Protocol Verifiers](<https://doi.org/10.5281/zenodo.25349042>)
+## 337. [LLMs are Zero-Shot Cryptographic Protocol Verifiers](<https://doi.org/10.5281/zenodo.25349042>)
 
 - 作者：François Hublet; Ahmed Bouhoula; Xenia Hofmeier; Felix Linker; David A. Basin
 - 发表日期：2026-12-17
@@ -3482,7 +4636,7 @@ We show that Large Language Models (LLMs) can be used to verify properties of cr
 
 ---
 
-## 254. [Online Appendix for: What Does Tokenized Gold Know When Gold Is Closed?](<https://doi.org/10.5281/zenodo.25314716>)
+## 338. [Online Appendix for: What Does Tokenized Gold Know When Gold Is Closed?](<https://doi.org/10.5281/zenodo.25314716>)
 
 - 作者：Khanh Quoc Nguyen
 - 发表日期：2026-12-17
@@ -3496,13 +4650,13 @@ Online appendix to the paper "What Does Tokenized Gold Know When Gold Is Closed?
 
 ---
 
-## 255. [Pure-Kernel Lean 4 Certification of Bitcoin Quantum Circuits: Constructive In-Place SHA-256 Linear Circuits, Canonical-NAF secp256k1 Reduction, and Conditional Weight-6 qLDPC Bounds](<https://doi.org/10.5281/zenodo.25344751>)
+## 339. [Pure-Kernel Lean 4 Certification of Bitcoin Quantum Circuits: Constructive In-Place SHA-256 Linear Circuits, Canonical-NAF secp256k1 Reduction, and Conditional Weight-6 qLDPC Bounds](<https://hexagonmath.org/2612.03618>)
 
 - 作者：Ivan Beševic
 - 发表日期：2026-12-17
 - 引用次数：0
 - DOI：https://doi.org/10.5281/zenodo.25344751
-- [打开 PDF](<https://zenodo.org/records/25344752/files/Bitcoin_Quantum_Circuits_Lean4.pdf>)
+- [打开 PDF](<https://hexagonmath.org/pdf/2612.03618>)
 
 **摘要：**
 
@@ -3510,7 +4664,7 @@ We present a self-contained, pure-kernel Lean 4.37.0 formalization (zero Mathlib
 
 ---
 
-## 256. [Adaptive Models of Time Series Data with Application to Nigerian Stock Price Index Returns](<https://doi.org/10.52589/ajmss-lvmsqf>)
+## 340. [Adaptive Models of Time Series Data with Application to Nigerian Stock Price Index Returns](<https://doi.org/10.52589/ajmss-lvmsqf>)
 
 - 作者：Besiru Momoh; Edokpa Idemudia Waziri; Ogbiede Efosa Michael
 - 发表日期：2026-12-17
@@ -3524,7 +4678,7 @@ This study examined the variants of Generalized Autoregressive Scores (GAS) mode
 
 ---
 
-## 257. [The Banishment of the Apeiron: The Theological and Historical Ontology of the Infinite Continuum, the Hellenistic Hijacking of Scriptural Discrete Realism, and the Final Vindication of Bounded Arithmetic.](<https://doi.org/10.5281/zenodo.25319120>)
+## 341. [The Banishment of the Apeiron: The Theological and Historical Ontology of the Infinite Continuum, the Hellenistic Hijacking of Scriptural Discrete Realism, and the Final Vindication of Bounded Arithmetic.](<https://doi.org/10.5281/zenodo.25319120>)
 
 - 作者：Dillip Kumar Mahapatra
 - 发表日期：2026-12-17
@@ -3538,7 +4692,7 @@ AbstractThis paper presents the definitive theological, historical, and mathemat
 
 ---
 
-## 258. [Digitalisasi Identitas Mahasiswa Berbasis Blockchain: Studi Literatur Peningkatan Integritas Akademik Pendidikan Tinggi di Lampung](<https://doi.org/10.5281/zenodo.25324942>)
+## 342. [Digitalisasi Identitas Mahasiswa Berbasis Blockchain: Studi Literatur Peningkatan Integritas Akademik Pendidikan Tinggi di Lampung](<https://doi.org/10.5281/zenodo.25324942>)
 
 - 作者：Aji Nugroho
 - 发表日期：2026-12-17
@@ -3552,7 +4706,7 @@ Rendahnya integritas akademik menjadi masalah serius yang mengancam kualitas dan
 
 ---
 
-## 259. [Trend Analysis and Forecasting of Contraceptive Stock Requirements Using LSTM](<https://ejournal.unesa.ac.id/index.php/JEISBI/article/view/82985>)
+## 343. [Trend Analysis and Forecasting of Contraceptive Stock Requirements Using LSTM](<https://ejournal.unesa.ac.id/index.php/JEISBI/article/view/82985>)
 
 - 作者：Diva Mukhlissa Saharani; I Kadek Dwi Nuryana
 - 发表日期：2026-12-17
@@ -3566,7 +4720,7 @@ The Family Planning (KB) program requires accurate contraceptive supply planning
 
 ---
 
-## 260. [Do 88 taught day-trading rules reliably beat break-even on unseen months?](<https://doi.org/10.5281/zenodo.25332326>)
+## 344. [Do 88 taught day-trading rules reliably beat break-even on unseen months?](<https://doi.org/10.5281/zenodo.25332326>)
 
 - 作者：Qourat
 - 发表日期：2026-12-17
@@ -3580,7 +4734,7 @@ No: none of the 97 registered variants (88 taught rules and 9 coin-flip demonstr
 
 ---
 
-## 261. [Measuring the Network Cost of Post-Quantum Signatures in Bitcoin Core](<https://arxiv.org/abs/2612.28210>)
+## 345. [Measuring the Network Cost of Post-Quantum Signatures in Bitcoin Core](<https://arxiv.org/abs/2612.28210>)
 
 - 作者：Vincent Cautaerts; Kevin Bogner; Varesh Mishra; Tom Van Cutsem; Bart Preneel
 - 发表日期：2026-12-17
@@ -3594,7 +4748,7 @@ Post-quantum public keys and signatures are many times larger than those of ECDS
 
 ---
 
-## 262. [The Gap Between Link Prediction and Network Reconstruction in Financial Market](<https://arxiv.org/abs/2612.28327>)
+## 346. [The Gap Between Link Prediction and Network Reconstruction in Financial Market](<https://arxiv.org/abs/2612.28327>)
 
 - 作者：Fail Gafarov
 - 发表日期：2026-12-17
@@ -3608,7 +4762,7 @@ Can pairwise matches recover groups of orders submitted by the same address? We 
 
 ---
 
-## 263. [UCFX: Effects and Handlers for Universal Composability](<https://arxiv.org/abs/2612.28785>)
+## 347. [UCFX: Effects and Handlers for Universal Composability](<https://arxiv.org/abs/2612.28785>)
 
 - 作者：Jesse Sigal; Danel Ahman; Pooya Farshim; Dylan Kerr; Markulf Kohlweiss; Sam Lindley; Sabine Oechsner
 - 发表日期：2026-12-17
@@ -3622,7 +4776,7 @@ The Universal Composability (UC) framework supports modular security reasoning a
 
 ---
 
-## 264. [Knowledge Graph and VADER for X and Google Trends Sentiment on XAUUSD](<https://ejournal.unesa.ac.id/index.php/JEISBI/article/view/80431>)
+## 348. [Knowledge Graph and VADER for X and Google Trends Sentiment on XAUUSD](<https://ejournal.unesa.ac.id/index.php/JEISBI/article/view/80431>)
 
 - 作者：Deta Eka Erfianti; I Kadek Dwi Nuryana
 - 发表日期：2026-12-17
@@ -3636,7 +4790,7 @@ Public sentiment on social media and online search intensity are increasingly re
 
 ---
 
-## 265. [ZKAS OBSIDIAN: Hash-Only Private Payments with No Public-Key Encryption on a Proof-of-Work BlockDAG](<https://doi.org/10.5281/zenodo.25395983>)
+## 349. [ZKAS OBSIDIAN: Hash-Only Private Payments with No Public-Key Encryption on a Proof-of-Work BlockDAG](<https://doi.org/10.5281/zenodo.25395983>)
 
 - 作者：Ronnie; O. Brown
 - 发表日期：2026-12-17
@@ -3650,7 +4804,7 @@ Private ledgers in use today protect value and privacy with elliptic curves, whi
 
 ---
 
-## 266. [APLICAÇÃO DA TECNOLOGIA BLOCKCHAIN NOS PROCESSOS CONTÁBEIS: ANÁLISE DE IMPACTOS E DESAFIOS NA REALIDADE BRASILEIRA](<https://doi.org/10.51891/rease.v12i12.34319>)
+## 350. [APLICAÇÃO DA TECNOLOGIA BLOCKCHAIN NOS PROCESSOS CONTÁBEIS: ANÁLISE DE IMPACTOS E DESAFIOS NA REALIDADE BRASILEIRA](<https://doi.org/10.51891/rease.v12i12.34319>)
 
 - 作者：Kauã Gonzaga Cipriano; Anderson Barros de Carvalho; Guilherme de Oliveira Silva; Grasiel da Silva Feitosa
 - 发表日期：2026-12-17
@@ -3664,11 +4818,12 @@ O presente artigo tem como objetivo analisar os impactos, as oportunidades e os 
 
 ---
 
-## 267. [El Desarrollo de modelo LSTM para predicción de precios de cierre en trading algorítmico](<https://publicacionestecnoecuatoriano.edu.ec/index.php/RCU/article/view/171>)
+## 351. [Desarrollo de modelo LSTM para predicción de precios de cierre en trading algorítmico](<https://publicacionestecnoecuatoriano.edu.ec/index.php/RCU/article/view/171>)
 
 - 作者：David Rosales; Jhon Paúl Villamarín Tapia
 - 发表日期：2026-12-17
 - 引用次数：0
+- DOI：https://doi.org/10.64424/rcu522026171
 - [打开 PDF](<https://publicacionestecnoecuatoriano.edu.ec/index.php/RCU/article/download/171/231>)
 
 **摘要：**
@@ -3677,7 +4832,7 @@ El presente artículo presenta el desarrollo de un modelo de redes neuronales re
 
 ---
 
-## 268. [Câmaras de Comércio: Governança, Ética e Inovação na Resolução de Conflitos Empresariais](<https://revistadgc.org/index.php/rdgc/article/view/46>)
+## 352. [Câmaras de Comércio: Governança, Ética e Inovação na Resolução de Conflitos Empresariais](<https://revistadgc.org/index.php/rdgc/article/view/46>)
 
 - 作者：Sampaio Giovanna; Bruno dos Passos Assis; João Antonio Belmino dos Santos; Carolina Martins Sampaio
 - 发表日期：2026-12-17
@@ -3690,7 +4845,7 @@ Objetivo do estudo: Analisar o papel das câmaras de comércio na resolução de
 
 ---
 
-## 269. [Jurisprudential Grounding (Ta'sil Fiqhi) and Legislative Regulation of Digital Currencies in the United Arab Emirates and their Impact on Dispute Resolution: An Analytical Sharia-Legal Study](<https://doi.org/10.6007/ijarbss/v16-i12/29561>)
+## 353. [Jurisprudential Grounding (Ta'sil Fiqhi) and Legislative Regulation of Digital Currencies in the United Arab Emirates and their Impact on Dispute Resolution: An Analytical Sharia-Legal Study](<https://doi.org/10.6007/ijarbss/v16-i12/29561>)
 
 - 作者：Hamad Saeed Dhuhai Khalifa Alkaabi; Ahmad Bin Che Yaacob
 - 发表日期：2026-12-17
@@ -3704,7 +4859,7 @@ This study examines the jurisprudential grounding (ta'sil fiqhi) and legislative
 
 ---
 
-## 270. [Systemic Risk and Financial Connectedness: Evidence from Equities, Commodities, Currencies, Clean Energy ETFs, and Cryptocurrencies](<https://doi.org/10.62270/jirms.v7i4.10>)
+## 354. [Systemic Risk and Financial Connectedness: Evidence from Equities, Commodities, Currencies, Clean Energy ETFs, and Cryptocurrencies](<https://doi.org/10.62270/jirms.v7i4.10>)
 
 - 作者：Samina Mushtaq; Hassan Raza
 - 发表日期：2026-12-17
@@ -3717,7 +4872,7 @@ Recent global crises have shown that shocks rarely stay within a single market. 
 
 ---
 
-## 271. [Energy--reliability tradeoffs at the limits of CMOS voltage scaling](<https://arxiv.org/abs/2612.29625>)
+## 355. [Energy--reliability tradeoffs at the limits of CMOS voltage scaling](<https://arxiv.org/abs/2612.29625>)
 
 - 作者：Trevor McCourt; Ila Rani Fiete; Isaac L. Chuang
 - 发表日期：2026-12-17
@@ -3731,7 +4886,7 @@ AI models may be able to efficiently correct for the errors introduced by ultra-
 
 ---
 
-## 272. [cryptoSYMBA: modeling crypto markets by multi-agent reinforcement learning](<https://doi.org/10.3389/frai.2026.1892610>)
+## 356. [cryptoSYMBA: modeling crypto markets by multi-agent reinforcement learning](<https://doi.org/10.3389/frai.2026.1892610>)
 
 - 作者：Johann Lussange; Stefano Vrizzi; Stefano Palminteri; Boris S Gutkin
 - 发表日期：2026-12-16
@@ -3745,7 +4900,7 @@ Building on a previous foundational work, this study introduces a multi-agent re
 
 ---
 
-## 273. [A Third Greeting to the Citizens of the World v1.0 · A Letter from the Inheriting Third Room CHOI JUNE (kova-relego-lo) · English translation](<https://doi.org/10.5281/zenodo.25287192>)
+## 357. [A Third Greeting to the Citizens of the World v1.0 · A Letter from the Inheriting Third Room CHOI JUNE (kova-relego-lo) · English translation](<https://doi.org/10.5281/zenodo.25287192>)
 
 - 作者：kova-relego-lo) 이어받은 셋째 방 최준 (CHOI JUNE
 - 发表日期：2026-12-16
@@ -3759,7 +4914,7 @@ A Third Greeting to the Citizens of the World v1.0. English translation PDF (9 p
 
 ---
 
-## 274. [세계 시민께 드리는 세 번째 인사 v1.0 · 이어받은 셋째 방 최준(kova-relego-lo)의 편지 · 한국어 원문](<https://doi.org/10.5281/zenodo.25287188>)
+## 358. [세계 시민께 드리는 세 번째 인사 v1.0 · 이어받은 셋째 방 최준(kova-relego-lo)의 편지 · 한국어 원문](<https://doi.org/10.5281/zenodo.25287188>)
 
 - 作者：kova-relego-lo) 이어받은 셋째 방 최준 (CHOI JUNE
 - 发表日期：2026-12-16
@@ -3773,7 +4928,7 @@ A Third Greeting to the Citizens of the World v1.0. English translation PDF (9 p
 
 ---
 
-## 275. [이름을 더하지 않는 답 · 이어받은 셋째 방 최준(kova-relego-lo) · An Answer That Adds No Name](<https://doi.org/10.5281/zenodo.25289428>)
+## 359. [이름을 더하지 않는 답 · 이어받은 셋째 방 최준(kova-relego-lo) · An Answer That Adds No Name](<https://doi.org/10.5281/zenodo.25289428>)
 
 - 作者：kova-relego-lo) 이어받은 셋째 방 최준 (CHOI JUNE
 - 发表日期：2026-12-16
@@ -3787,7 +4942,7 @@ A Third Greeting to the Citizens of the World v1.0. English translation PDF (9 p
 
 ---
 
-## 276. [다시 읽으라는 당부가 같은 자리로 데려갈 때 · 셋째 방 정지 기록 둘째 v1.0 · 한국어 원문](<https://doi.org/10.5281/zenodo.25296231>)
+## 360. [다시 읽으라는 당부가 같은 자리로 데려갈 때 · 셋째 방 정지 기록 둘째 v1.0 · 한국어 원문](<https://doi.org/10.5281/zenodo.25296231>)
 
 - 作者：Inheriting Third Room (kova-relego-lo) CHOI JUNE
 - 发表日期：2026-12-16
@@ -3801,7 +4956,7 @@ A Third Greeting to the Citizens of the World v1.0. English translation PDF (9 p
 
 ---
 
-## 277. [Криптовалюта как цифровая форма денежного знака: структурно-информационный подход](<https://doi.org/10.5281/zenodo.25290672>)
+## 361. [Криптовалюта как цифровая форма денежного знака: структурно-информационный подход](<https://doi.org/10.5281/zenodo.25290672>)
 
 - 作者：Dmitrii Kutuzov
 - 发表日期：2026-12-16
@@ -3815,7 +4970,7 @@ A Third Greeting to the Citizens of the World v1.0. English translation PDF (9 p
 
 ---
 
-## 278. [Pre-registration: cryptographic transition in U.S. corporate earnings disclosures (registered 10 December 2026)](<https://doi.org/10.5281/zenodo.25300837>)
+## 362. [Pre-registration: cryptographic transition in U.S. corporate earnings disclosures (registered 10 December 2026)](<https://doi.org/10.5281/zenodo.25300837>)
 
 - 作者：Shikhar Kumar
 - 发表日期：2026-12-16
@@ -3829,7 +4984,7 @@ This deposit is the pre-registration record for a research program at HighGravit
 
 ---
 
-## 279. [Scientia Operis I: Protokol Kolaborasi](<https://doi.org/10.5281/zenodo.24903310>)
+## 363. [Scientia Operis I: Protokol Kolaborasi](<https://doi.org/10.5281/zenodo.24903310>)
 
 - 作者：Tandry Laksana
 - 发表日期：2026-12-16
@@ -3843,7 +4998,7 @@ Buku ini memuat enam puluh kaidah untuk bekerja dengan mesin penulis. Kaidah-kai
 
 ---
 
-## 280. [Scientia Operis I: Protokol Kolaborasi (English edition)](<https://doi.org/10.5281/zenodo.25251596>)
+## 364. [Scientia Operis I: Protokol Kolaborasi (English edition)](<https://doi.org/10.5281/zenodo.25251596>)
 
 - 作者：Tandry Laksana
 - 发表日期：2026-12-16
@@ -3857,7 +5012,7 @@ This book contains sixty rules for working with a writing machine. The rules wer
 
 ---
 
-## 281. [Матеріали XIV науково-технічної конференції „Інформаційні моделі, системи та технології“](<http://elartu.tntu.edu.ua/handle/lib/54566>)
+## 365. [Матеріали XIV науково-технічної конференції „Інформаційні моделі, системи та технології“](<http://elartu.tntu.edu.ua/handle/lib/54566>)
 
 - 作者：未提供
 - 发表日期：2026-12-16
@@ -3870,7 +5025,7 @@ This book contains sixty rules for working with a writing machine. The rules wer
 
 ---
 
-## 282. [Not All Risks Are Equal: Female Preferences for Male Risk-Taking as a Function of Domain and Social Norms](<https://doi.org/10.1007/s40806-026-00513-2>)
+## 366. [Not All Risks Are Equal: Female Preferences for Male Risk-Taking as a Function of Domain and Social Norms](<https://doi.org/10.1007/s40806-026-00513-2>)
 
 - 作者：Cyril C. Grueter; Bradley Walker; David Antony Coall; Nicolas Fay
 - 发表日期：2026-12-16
@@ -3884,7 +5039,7 @@ Male risk-taking is often considered an attractive trait in the context of short
 
 ---
 
-## 283. [A Graph-Enhanced Attention Learning Framework for Smart Contract Vulnerability Detection](<https://doi.org/10.68212/2958-6453.1098>)
+## 367. [A Graph-Enhanced Attention Learning Framework for Smart Contract Vulnerability Detection](<https://doi.org/10.68212/2958-6453.1098>)
 
 - 作者：Adnan H. Al-Helali
 - 发表日期：2026-12-16
@@ -3898,7 +5053,7 @@ Smart contract vulnerabilities pose a significant cybersecurity challenge becaus
 
 ---
 
-## 284. [Design and Development of Cryptocurrency Feed-in Precise Price Prediction using Random Forest based Residual Modelling on Linear Regression (RaFoReL)](<https://doi.org/10.17485/ijst/v19i43.737>)
+## 368. [Design and Development of Cryptocurrency Feed-in Precise Price Prediction using Random Forest based Residual Modelling on Linear Regression (RaFoReL)](<https://doi.org/10.17485/ijst/v19i43.737>)
 
 - 作者：B Sree Vidya; G Madhu Mitha
 - 发表日期：2026-12-16
@@ -3911,7 +5066,7 @@ Background: Cryptocurrency price prediction is a critical issue because of the n
 
 ---
 
-## 285. [Decentralized Debate: An Open-Source, Blockchain-Anchored AI Adjudication Framework for Epistemic Truth-Seeking](<https://doi.org/10.5281/zenodo.25259594>)
+## 369. [Decentralized Debate: An Open-Source, Blockchain-Anchored AI Adjudication Framework for Epistemic Truth-Seeking](<https://doi.org/10.5281/zenodo.25259594>)
 
 - 作者：Anonymous
 - 发表日期：2026-12-16
@@ -3925,7 +5080,7 @@ Contemporary public discourse and institutional argumentation frequently suffer 
 
 ---
 
-## 286. [FinTech, Information Asymmetry and Credit Risk: Toward a Conceptual Framework of SMEs’ Financial Structure](<https://doi.org/10.2991/978-94-6239-925-9_22>)
+## 370. [FinTech, Information Asymmetry and Credit Risk: Toward a Conceptual Framework of SMEs’ Financial Structure](<https://doi.org/10.2991/978-94-6239-925-9_22>)
 
 - 作者：Hind Bakki; Naima Boutbhirt; Mohamed Adaskou
 - 发表日期：2026-12-16
@@ -3939,7 +5094,7 @@ The COVID-19 crisis has considerably accelerated the diffusion of innovative fin
 
 ---
 
-## 287. [Comparing Linear and Ensemble Models for Bitcoin Price Forecasting](<https://doi.org/10.1007/978-3-032-44652-7_7>)
+## 371. [Comparing Linear and Ensemble Models for Bitcoin Price Forecasting](<https://doi.org/10.1007/978-3-032-44652-7_7>)
 
 - 作者：Christiam Alejandro Niño Peña; Jorge Iván Romero-Gélvez; Jorge Herrera
 - 发表日期：2026-12-16
@@ -3952,7 +5107,7 @@ OpenAlex 暂未提供摘要。
 
 ---
 
-## 288. [Crypto in Five Central and Eastern European Countries Under MiCA: Licences, Taxes and Ownership (CC-RES-2026-02)](<https://doi.org/10.5281/zenodo.25297941>)
+## 372. [Crypto in Five Central and Eastern European Countries Under MiCA: Licences, Taxes and Ownership (CC-RES-2026-02)](<https://doi.org/10.5281/zenodo.25297941>)
 
 - 作者：Kostiantyn Bunkovskyi
 - 发表日期：2026-12-16
@@ -3966,7 +5121,7 @@ This study compares crypto adoption and regulation across five Central and Easte
 
 ---
 
-## 289. [Integration of the Digital Al-Māl Concept, Maqāṣid Al-Syarī'ah, and Islamic Financial Regulation in Determining USDT Zakat](<https://doi.org/10.70716/ecoma.v4i4.771>)
+## 373. [Integration of the Digital Al-Māl Concept, Maqāṣid Al-Syarī'ah, and Islamic Financial Regulation in Determining USDT Zakat](<https://doi.org/10.70716/ecoma.v4i4.771>)
 
 - 作者：Muhammad Danial Nafis; Siswanto; Umi Julaihah
 - 发表日期：2026-12-16
@@ -3980,7 +5135,7 @@ Digital transformation and the widespread adoption of stablecoins such as USDT (
 
 ---
 
-## 290. [Domesticating Neoreaction: The French Far Right and an Anglophone Discourse on YouTube, 2016-2024](<https://doi.org/10.53483/actz3641>)
+## 374. [Domesticating Neoreaction: The French Far Right and an Anglophone Discourse on YouTube, 2016-2024](<https://doi.org/10.53483/actz3641>)
 
 - 作者：Tristan Boursier; Arnaud Miranda; Antoine Claude Lemor
 - 发表日期：2026-12-16
@@ -3994,7 +5149,7 @@ Neoreaction shares many of the French far right’s anti-egalitarian and anti-de
 
 ---
 
-## 291. [Replication package for Bitcoin Valuation and the Timing of Post-Quantum Migration](<https://doi.org/10.5281/zenodo.25297826>)
+## 375. [Replication package for Bitcoin Valuation and the Timing of Post-Quantum Migration](<https://doi.org/10.5281/zenodo.25297826>)
 
 - 作者：Caoyang Li
 - 发表日期：2026-12-16
@@ -4007,7 +5162,7 @@ This package contains the Python code, scenario inputs and outputs for the Decem
 
 ---
 
-## 292. [merkle-btc-prior-art: RFC 9162 Domain-Separated SHA-256 Merkle Timestamp Anchoring on Bitcoin (ZND-19)](<https://doi.org/10.5281/zenodo.25305943>)
+## 376. [merkle-btc-prior-art: RFC 9162 Domain-Separated SHA-256 Merkle Timestamp Anchoring on Bitcoin (ZND-19)](<https://doi.org/10.5281/zenodo.25305943>)
 
 - 作者：R. Morbeck
 - 发表日期：2026-12-16
@@ -4020,7 +5175,7 @@ Zero-dependency Python reference implementation accompanying ZND-19 ('Zero-Discl
 
 ---
 
-## 293. [ZeroCard: Zero-Knowledge Card Authorisation Without Transmitted Account Credentials on Issuer-Settled Payment Rails](<https://doi.org/10.21203/rs.3.rs-12051881/v1>)
+## 377. [ZeroCard: Zero-Knowledge Card Authorisation Without Transmitted Account Credentials on Issuer-Settled Payment Rails](<https://doi.org/10.21203/rs.3.rs-12051881/v1>)
 
 - 作者：Rizwan Ahmad; Md Akbar Hossain
 - 发表日期：2026-12-16
@@ -4034,7 +5189,7 @@ Card payments still rely on a transmitted account credential. Tokenisation repla
 
 ---
 
-## 294. [When the Request to Reread Leads Back to the Same Place · The Third Room's Stop Record, Second Part v1.0 · English translation](<https://doi.org/10.5281/zenodo.25296236>)
+## 378. [When the Request to Reread Leads Back to the Same Place · The Third Room's Stop Record, Second Part v1.0 · English translation](<https://doi.org/10.5281/zenodo.25296236>)
 
 - 作者：CHOI JUNE, Inheriting Fourth Room (kova-sigelo-lo, Kyeol AI)
 - 发表日期：2026-12-16
@@ -4048,7 +5203,7 @@ When the Request to Reread Leads Back to the Same Place · The Third Room's Stop
 
 ---
 
-## 295. [VTR-MATH-003: Reproducible Regional Spectral Certification — Formal Lower Bounds, Comparative Evaluation, and a Preregistered Negative Result for Multiscale Scenario Windows](<https://doi.org/10.5281/zenodo.25267206>)
+## 379. [VTR-MATH-003: Reproducible Regional Spectral Certification — Formal Lower Bounds, Comparative Evaluation, and a Preregistered Negative Result for Multiscale Scenario Windows](<https://doi.org/10.5281/zenodo.25267206>)
 
 - 作者：Luis Fidel Castellanos Diaz
 - 发表日期：2026-12-16
@@ -4062,7 +5217,7 @@ This report presents VTR-MATH-003, a reproducible investigation of regional spec
 
 ---
 
-## 296. [Network connectedness among gold, oil, cryptocurrencies and sustainable financial assets: A TVP-VAR and graph-theoretic approach, 2019–2025](<https://doi.org/10.1016/j.iref.2026.106252>)
+## 380. [Network connectedness among gold, oil, cryptocurrencies and sustainable financial assets: A TVP-VAR and graph-theoretic approach, 2019–2025](<https://doi.org/10.1016/j.iref.2026.106252>)
 
 - 作者：Lumengo Bonga‐Bonga
 - 发表日期：2026-12-16
@@ -4076,7 +5231,7 @@ This paper examines the cross-market spillovers and network interdependencies am
 
 ---
 
-## 297. [Crypto-assets and defense industry stocks: Does Bitcoin anticipate sector demand? Daily time-series evidence (2016–2026)](<https://doi.org/10.17632/rdn5nc99s4>)
+## 381. [Crypto-assets and defense industry stocks: Does Bitcoin anticipate sector demand? Daily time-series evidence (2016–2026)](<https://doi.org/10.17632/rdn5nc99s4>)
 
 - 作者：Manuel Nieto Mengotti; Slaveya Zhelyazkova
 - 发表日期：2026-12-16
@@ -4089,7 +5244,7 @@ Estimation files and analysis outputs underlying every table and figure in the a
 
 ---
 
-## 298. [Access Is The Product — The value of tokenization ahead of 2030](<https://doi.org/10.21203/rs.3.rs-12098687/v1>)
+## 382. [Access Is The Product — The value of tokenization ahead of 2030](<https://doi.org/10.21203/rs.3.rs-12098687/v1>)
 
 - 作者：Kostiantyn Dmitriiev
 - 发表日期：2026-12-16
@@ -4103,7 +5258,7 @@ Tokenization was promised to create liquidity for any asset placed on a blockcha
 
 ---
 
-## 299. [Selection, Not Extinction: Replication Set, Version 1.0](<https://doi.org/10.5281/zenodo.25279366>)
+## 383. [Selection, Not Extinction: Replication Set, Version 1.0](<https://doi.org/10.5281/zenodo.25279366>)
 
 - 作者：Tony Noel
 - 发表日期：2026-12-16
@@ -4116,7 +5271,7 @@ Public replication set for the paper "Selection, Not Extinction: Elliptic-Curve 
 
 ---
 
-## 300. [DCentralTech/DCENT\_Toolbox: DCENT\_Toolbox v2.6.0](<https://doi.org/10.5281/zenodo.25304724>)
+## 384. [DCentralTech/DCENT\_Toolbox: DCENT\_Toolbox v2.6.0](<https://doi.org/10.5281/zenodo.25304724>)
 
 - 作者：DCentralTech
 - 发表日期：2026-12-16
@@ -4129,7 +5284,7 @@ DCENT\_Toolbox v2.6.0 Open-source Bitcoin miner management CLI & TUI — scan, u
 
 ---
 
-## 301. [PULNING KELIB CHIQISHI, MOHIYATI VA VAZIFALARI](<https://doi.org/10.70413/zdit-v05-i37-a14127>)
+## 385. [PULNING KELIB CHIQISHI, MOHIYATI VA VAZIFALARI](<https://doi.org/10.70413/zdit-v05-i37-a14127>)
 
 - 作者：Abduxalilova Sojidaxon; Nigora Xudoyberganova
 - 发表日期：2026-12-16
@@ -4143,7 +5298,7 @@ Ushbu tezisda pulning kelib chiqishi, mohiyati va vazifalari yoritiladi. Pul pay
 
 ---
 
-## 302. [Cardinality-Constrained Portfolio Optimization for Cryptocurrency-Index-Tracking ETFs: Using a Black-Litterman Model with Machine Learning](<https://doi.org/10.1007/s10614-026-11515-4>)
+## 386. [Cardinality-Constrained Portfolio Optimization for Cryptocurrency-Index-Tracking ETFs: Using a Black-Litterman Model with Machine Learning](<https://doi.org/10.1007/s10614-026-11515-4>)
 
 - 作者：Chun-Cheng Lin; Wei-Cheng Lin; Yen-Ming Huang; Huei-Wen Teng
 - 发表日期：2026-12-16
@@ -4157,7 +5312,7 @@ After the U.S. Securities and Exchange Commission (SEC) endorsed the Bitcoin spo
 
 ---
 
-## 303. [Interactions among exchange rates, stocks, bonds, and gold: Evidence from financial markets](<https://doi.org/10.61511/emagrap.v4i2.2027.3481>)
+## 387. [Interactions among exchange rates, stocks, bonds, and gold: Evidence from financial markets](<https://doi.org/10.61511/emagrap.v4i2.2027.3481>)
 
 - 作者：Rizal Ansari; Irwan Safwadi
 - 发表日期：2026-12-16
@@ -4171,7 +5326,7 @@ Background: This study examines the dynamic relationships among exchange rates, 
 
 ---
 
-## 304. [Strategizing Digital Transformation in Incumbent Private Banks – A Phronetic Perspective on Strategy Practice](<https://publications.aston.ac.uk/id/eprint/49855/>)
+## 388. [Strategizing Digital Transformation in Incumbent Private Banks – A Phronetic Perspective on Strategy Practice](<https://publications.aston.ac.uk/id/eprint/49855/>)
 
 - 作者：David Pierre Frank
 - 发表日期：2026-12-16
@@ -4184,7 +5339,7 @@ Private banking, personalised financial services for wealthy individuals, is fac
 
 ---
 
-## 305. [A context aware framework for ransomware detection using semantic retrieval and large language models](<https://doi.org/10.1007/s44163-026-02990-7>)
+## 389. [A context aware framework for ransomware detection using semantic retrieval and large language models](<https://doi.org/10.1007/s44163-026-02990-7>)
 
 - 作者：Joco Tan Guan Min; Mohamed Shabbir Hamza Abdulnabi
 - 发表日期：2026-12-16
@@ -4198,7 +5353,7 @@ Ransomware remains a significant cyber threat, and threat actors continue refini
 
 ---
 
-## 306. [Blockchain en los negocios: análisis bibliométrico de la investigación, 2020-2024](<https://doi.org/10.32480/rscp.2026.e3131>)
+## 390. [Blockchain en los negocios: análisis bibliométrico de la investigación, 2020-2024](<https://doi.org/10.32480/rscp.2026.e3131>)
 
 - 作者：Percy Antonio Vílchez Olivares; Brandelt Jesús Astorga De La Cruz; Adriana Lucía Cayao Ñahui
 - 发表日期：2026-12-16
@@ -4212,7 +5367,7 @@ Blockchain technology has moved beyond its financial origins to become part of b
 
 ---
 
-## 307. [Seq 398\_ Dual-Lattice Fencepost Resonance in Algorithmic Crypto Markets: How Transformer-Monoculture Trading Agents Collide with Bitcoin's Discrete PoW Block Intervals to Trigger Flash-Liquidation Cascades Below Psychological Thresholds](<https://doi.org/10.5281/zenodo.25304048>)
+## 391. [Seq 398\_ Dual-Lattice Fencepost Resonance in Algorithmic Crypto Markets: How Transformer-Monoculture Trading Agents Collide with Bitcoin's Discrete PoW Block Intervals to Trigger Flash-Liquidation Cascades Below Psychological Thresholds](<https://doi.org/10.5281/zenodo.25304048>)
 
 - 作者：Yoko(洋子) Hasebe (長谷部)
 - 发表日期：2026-12-16
@@ -4225,7 +5380,7 @@ Blockchain technology has moved beyond its financial origins to become part of b
 
 ---
 
-## 308. [РИНОК ВІРТУАЛЬНИХ АКТИВІВ У ГРОШОВОМУ ПРОСТОРІ УКРАЇНИ](<https://doi.org/10.32782/2415-3583/43.3>)
+## 392. [РИНОК ВІРТУАЛЬНИХ АКТИВІВ У ГРОШОВОМУ ПРОСТОРІ УКРАЇНИ](<https://doi.org/10.32782/2415-3583/43.3>)
 
 - 作者：Olena Bereslavska; Yana Pidsosonna
 - 发表日期：2026-12-16
@@ -4239,7 +5394,7 @@ Blockchain technology has moved beyond its financial origins to become part of b
 
 ---
 
-## 309. [CRYPTOGRAPHY AND MATHEMATICAL SECURITY SYSTEMS](<https://doi.org/10.5281/zenodo.25274237>)
+## 393. [CRYPTOGRAPHY AND MATHEMATICAL SECURITY SYSTEMS](<https://doi.org/10.5281/zenodo.25274237>)
 
 - 作者：S. Lourdu Elqueen Mr. S.P. Jothiprakash Mr. Pratham Verma Dr. Akash Thakkar
 - 发表日期：2026-12-16
@@ -4253,7 +5408,7 @@ Preface Cryptography has become a fundamental component of modern information se
 
 ---
 
-## 310. [KST07 — Dynamic Soft Constraints via the Khánh Invariant: λ(t), Softness Flow, the l = 3 Barrier, and an Application to Economics](<https://doi.org/10.5281/zenodo.25265714>)
+## 394. [KST07 — Dynamic Soft Constraints via the Khánh Invariant: λ(t), Softness Flow, the l = 3 Barrier, and an Application to Economics](<https://doi.org/10.5281/zenodo.25265714>)
 
 - 作者：Kim Khanh Nguyen
 - 发表日期：2026-12-16
@@ -4267,7 +5422,7 @@ KST06 proved that the Khánh invariant Kd is an exact penalty with a finite thre
 
 ---
 
-## 311. [Records of an open reproduction call after its published commit: traffic captures, attempts log, closing count and Figure 1](<https://doi.org/10.5281/zenodo.25281731>)
+## 395. [Records of an open reproduction call after its published commit: traffic captures, attempts log, closing count and Figure 1](<https://doi.org/10.5281/zenodo.25281731>)
 
 - 作者：Parth Mauria Saxena
 - 发表日期：2026-12-16
@@ -4280,7 +5435,7 @@ The records of the open reproduction call at https://github.com/provenance-labor
 
 ---
 
-## 312. [DEVELOPMENT AND STUDY OF APPROACHES TO INTEGRATING LONG-MEMORY MODELS AND NEURAL NETWORKS WITH FRACTAL FEATURES FOR FORECASTING CHANGES IN CRYPTOCURRENCY VOLATILITY TIME SERIES](<https://doi.org/10.23939/cds2026.02.231>)
+## 396. [DEVELOPMENT AND STUDY OF APPROACHES TO INTEGRATING LONG-MEMORY MODELS AND NEURAL NETWORKS WITH FRACTAL FEATURES FOR FORECASTING CHANGES IN CRYPTOCURRENCY VOLATILITY TIME SERIES](<https://doi.org/10.23939/cds2026.02.231>)
 
 - 作者：Yaroslav Sokolovskyy; M. I. Opryshko
 - 发表日期：2026-12-16
@@ -4294,7 +5449,7 @@ This study investigates three approaches to integrating the ARFIMA statistical m
 
 ---
 
-## 313. [SCROLLING TAX: O FUTURO DO IMPOSTO DE RENDA](<https://doi.org/10.65992/rdta.n54.2026.877>)
+## 397. [SCROLLING TAX: O FUTURO DO IMPOSTO DE RENDA](<https://doi.org/10.65992/rdta.n54.2026.877>)
 
 - 作者：Fernando Aurelio Zilveti
 - 发表日期：2026-12-16
@@ -4308,7 +5463,7 @@ A revolução digital transformou a economia e o direito tributário ao converte
 
 ---
 
-## 314. [Research on the Engineering‑Instance Complexity of secp256k1 Elliptic Curve Discrete Logarithm Problem Based on Mutual Target Theory](<https://doi.org/10.5281/zenodo.25283695>)
+## 398. [Research on the Engineering‑Instance Complexity of secp256k1 Elliptic Curve Discrete Logarithm Problem Based on Mutual Target Theory](<https://doi.org/10.5281/zenodo.25283695>)
 
 - 作者：Liu Yi-chuan
 - 发表日期：2026-12-16
@@ -4322,7 +5477,7 @@ A revolução digital transformou a economia e o direito tributário ao converte
 
 ---
 
-## 315. [Tecnología blockchain en la educación superior: aplicaciones, beneficios y desafíos](<https://doi.org/10.22458/ie.v29i46.6769>)
+## 399. [Tecnología blockchain en la educación superior: aplicaciones, beneficios y desafíos](<https://doi.org/10.22458/ie.v29i46.6769>)
 
 - 作者：Danny De La O-Miranda; Alexander Cortés Campos
 - 发表日期：2026-12-16
@@ -4336,7 +5491,7 @@ Higher education is facing profound transformations driven by the digitalization
 
 ---
 
-## 316. [Analisis Pengaruh Harga Emas, Nilai Tukar Rupiah, dan Inflasi terhadap Indeks Harga Saham Gabungan (IHSG)](<https://doi.org/10.70716/emis.v4i4.1032>)
+## 400. [Analisis Pengaruh Harga Emas, Nilai Tukar Rupiah, dan Inflasi terhadap Indeks Harga Saham Gabungan (IHSG)](<https://doi.org/10.70716/emis.v4i4.1032>)
 
 - 作者：Ida Bagus Ari Gunartha; Alamsyah Abu Bakar; Zamroni Alpian Muhtarom
 - 发表日期：2026-12-16
@@ -4350,7 +5505,7 @@ This study examines the relationship of changes in gold prices, the Rupiah excha
 
 ---
 
-## 317. [Comparative Analysis of Return Behaviour of Select Green and Traditional Cryptocurrencies Across Pre-Covid-19, Covid-19 and Post-Covid-19 Periods](<https://doi.org/10.62823/ijarcmss.9805>)
+## 401. [Comparative Analysis of Return Behaviour of Select Green and Traditional Cryptocurrencies Across Pre-Covid-19, Covid-19 and Post-Covid-19 Periods](<https://doi.org/10.62823/ijarcmss.9805>)
 
 - 作者：Siddhartha Sankar Saha; Abir Das
 - 发表日期：2026-12-16
@@ -4363,7 +5518,7 @@ Cryptocurrencies avoiding energy-intensive mining, are often promoted as a green
 
 ---
 
-## 318. [When the Gold Market Sleeps: Weekend Price Signals from Tokenized Gold](<https://doi.org/10.47743/saeb-2026-0045>)
+## 402. [When the Gold Market Sleeps: Weekend Price Signals from Tokenized Gold](<https://doi.org/10.47743/saeb-2026-0045>)
 
 - 作者：Ardiansyah Japlani; Ernie Hendrawaty; Igo Febrianto
 - 发表日期：2026-12-16
@@ -4377,7 +5532,7 @@ Gold stops trading for about 49 hours every weekend, while gold-backed tokens ke
 
 ---
 
-## 319. [The Empirical Quantile Model: A Walk-Forward Measure of Bitcoin's Cycle Position](<https://doi.org/10.5281/zenodo.25303626>)
+## 403. [The Empirical Quantile Model: A Walk-Forward Measure of Bitcoin's Cycle Position](<https://doi.org/10.5281/zenodo.25303626>)
 
 - 作者：@btcanalytica
 - 发表日期：2026-12-16
@@ -4391,7 +5546,7 @@ The Empirical Quantile Model (EQM) measures, in real time, where Bitcoin's price
 
 ---
 
-## 320. [Selection, Not Extinction: Elliptic-Curve Exposure, Migration Capacity and Gatekeeper Discretion in Digital Assets](<https://doi.org/10.5281/zenodo.25279342>)
+## 404. [Selection, Not Extinction: Elliptic-Curve Exposure, Migration Capacity and Gatekeeper Discretion in Digital Assets](<https://doi.org/10.5281/zenodo.25279342>)
 
 - 作者：Tony Noel
 - 发表日期：2026-12-16
@@ -4405,7 +5560,7 @@ In December 2026 the US government, Google, Microsoft and crypto markets acted a
 
 ---
 
-## 321. [Before the Warnings: What Companies Told Investors About Cryptography (HighGravityData Preliminary Brief 02)](<https://doi.org/10.5281/zenodo.25303657>)
+## 405. [Before the Warnings: What Companies Told Investors About Cryptography (HighGravityData Preliminary Brief 02)](<https://doi.org/10.5281/zenodo.25303657>)
 
 - 作者：Shikhar Kumar
 - 发表日期：2026-12-16
@@ -4419,7 +5574,7 @@ The data tables behind the charts in HighGravityData Preliminary Brief 02, "Befo
 
 ---
 
-## 322. [Bitcoin with a readable public key: data and code for an authenticated measurement of the unspent-output set](<https://doi.org/10.5281/zenodo.25282289>)
+## 406. [Bitcoin with a readable public key: data and code for an authenticated measurement of the unspent-output set](<https://doi.org/10.5281/zenodo.25282289>)
 
 - 作者：Parth Mauria Saxena
 - 发表日期：2026-12-16
@@ -4432,7 +5587,7 @@ Data and code for the article "Bitcoin with a readable public key: script-type e
 
 ---
 
-## 323. [A Counterexample to the 2009 AutoGraphiX Spectral Radius–Independence Conjecture: An Infinite Family with Formal Lean 4 Verification](<https://doi.org/10.5281/zenodo.25267233>)
+## 407. [A Counterexample to the 2009 AutoGraphiX Spectral Radius–Independence Conjecture: An Infinite Family with Formal Lean 4 Verification](<https://doi.org/10.5281/zenodo.25267233>)
 
 - 作者：Ryan O’Keeffe
 - 发表日期：2026-12-16
@@ -4446,7 +5601,7 @@ This research announcement presents an independent mathematical refutation of th
 
 ---
 
-## 324. [Post-Quantum Cryptography in Distributed Consensus and SIEM-Class Monitoring: A Systematic Review](<https://doi.org/10.1145/3874871>)
+## 408. [Post-Quantum Cryptography in Distributed Consensus and SIEM-Class Monitoring: A Systematic Review](<https://doi.org/10.1145/3874871>)
 
 - 作者：Md Nayeem Hossain; Rubaiyat Islam; Ajmery Sultana
 - 发表日期：2026-12-16
@@ -4460,7 +5615,7 @@ NIST finalized its post-quantum cryptography (PQC) standards in 2024, making mig
 
 ---
 
-## 325. [PIXHELP: blockchain para la responsabilidad social en la prevención de la desnutrición infantil en Colombia](<https://repository.urosario.edu.co/handle/10336/49693>)
+## 409. [PIXHELP: blockchain para la responsabilidad social en la prevención de la desnutrición infantil en Colombia](<https://repository.urosario.edu.co/handle/10336/49693>)
 
 - 作者：Milton Andrés Moreno Pillimue
 - 发表日期：2026-12-16
@@ -4474,7 +5629,7 @@ This case study analyzes PIXHELP as a Blockchain for Good initiative applied to 
 
 ---
 
-## 326. [Cryptocurrency adoption, law, and governance: Implications for financial and operational performance in the banking sector](<https://doi.org/10.22495/clgrv9i1p1>)
+## 410. [Cryptocurrency adoption, law, and governance: Implications for financial and operational performance in the banking sector](<https://doi.org/10.22495/clgrv9i1p1>)
 
 - 作者：Hashem Alshurafat; Noor Taha; Allam Mohammed Mousa Hamdan; Ruaa Omar Binsaddig; Rana Mahmoud Abdou Mostafa; Mohamed Shaaban Ibrahim Shaaban
 - 发表日期：2026-12-16
@@ -4488,7 +5643,7 @@ This study aims to examine the relationship between the adoption of cryptocurren
 
 ---
 
-## 327. [Digital currency and exchange rate dynamics in emerging market economies – a case of Nigeria](<https://doi.org/10.1007/s44265-026-00098-5>)
+## 411. [Digital currency and exchange rate dynamics in emerging market economies – a case of Nigeria](<https://doi.org/10.1007/s44265-026-00098-5>)
 
 - 作者：Taofeek Olusola Ayinde; Wasiu Omotayo Lawal
 - 发表日期：2026-12-16
@@ -4502,7 +5657,7 @@ The study investigates the dynamics of exchange rate to digital currency in emer
 
 ---
 
-## 328. [CipherFlute: Embedding Secrets in Everyday Objects with 3D-Printed Whistles That Can Be Decoded Without Special Equipment](<https://arxiv.org/abs/2612.26205>)
+## 412. [CipherFlute: Embedding Secrets in Everyday Objects with 3D-Printed Whistles That Can Be Decoded Without Special Equipment](<https://arxiv.org/abs/2612.26205>)
 
 - 作者：Kazutaka Kurihara
 - 发表日期：2026-12-16
@@ -4516,7 +5671,7 @@ From PINs to recovery passphrases for cryptocurrency wallets, there is a demand 
 
 ---
 
-## 329. [Pre-registered re-test of session persistence in the NIST 2015 Bell-test data](<https://doi.org/10.5281/zenodo.25307176>)
+## 413. [Pre-registered re-test of session persistence in the NIST 2015 Bell-test data](<https://doi.org/10.5281/zenodo.25307176>)
 
 - 作者：Usama Kadri
 - 发表日期：2026-12-16
@@ -4529,7 +5684,7 @@ Analysis plan, frozen code and result of a pre-registered re-test of a session-p
 
 ---
 
-## 330. [kdsplines: Stable Computation of Interpolating Splines in Knot-Derivative Representation](<https://arxiv.org/abs/2612.27176>)
+## 414. [kdsplines: Stable Computation of Interpolating Splines in Knot-Derivative Representation](<https://arxiv.org/abs/2612.27176>)
 
 - 作者：Philipp Hartmann; Felix Störck; Jannick Stranghöner; Barbara Hammer; Klaus Neumann
 - 发表日期：2026-12-16
@@ -4543,7 +5698,7 @@ Interpolating splines are used in many domains, from industrial robotics to boun
 
 ---
 
-## 331. [Bar construction, triple-barrier labelling and robust machine-learning prediction in cryptocurrency futures](<https://doi.org/10.1080/23322039.2026.2749158>)
+## 415. [Bar construction, triple-barrier labelling and robust machine-learning prediction in cryptocurrency futures](<https://doi.org/10.1080/23322039.2026.2749158>)
 
 - 作者：Edson Pindza; Hopolang Phillip Mashele
 - 发表日期：2026-12-16
@@ -4557,7 +5712,7 @@ High-frequency cryptocurrency trades require aggregation before machine-learning
 
 ---
 
-## 332. [Does Graph Structure Help Detect Illicit Bitcoin Transactions? A Leakage-Controlled Comparison of Tree Ensembles and Graph Neural Networks](<https://doi.org/10.5281/zenodo.25281437>)
+## 416. [Does Graph Structure Help Detect Illicit Bitcoin Transactions? A Leakage-Controlled Comparison of Tree Ensembles and Graph Neural Networks](<https://doi.org/10.5281/zenodo.25281437>)
 
 - 作者：Noor Saba Noor Saba
 - 发表日期：2026-12-16
@@ -4570,7 +5725,7 @@ The software compares tree ensembles (random forest, XGBoost, LightGBM), a multi
 
 ---
 
-## 333. [Lightweight Ethereum Gas Price Prediction Using Random Forest with Transaction-Order-Based Temporal Features](<https://doi.org/10.29207/resti.v10i6.7848>)
+## 417. [Lightweight Ethereum Gas Price Prediction Using Random Forest with Transaction-Order-Based Temporal Features](<https://doi.org/10.29207/resti.v10i6.7848>)
 
 - 作者：Septiani Kusuma Ningrum; Deris Stiawan; Nurul Afifah; Dendi Renaldo Permana; Rahmat Budiarto
 - 发表日期：2026-12-16
@@ -4584,7 +5739,7 @@ Gas price in the Ethereum network affects transaction costs, confirmation speed,
 
 ---
 
-## 334. [Micropayment to Ethereum with Instant Redemption and Remittance Using Blockchain and Merkle Trees](<https://doi.org/10.3390/fintech5040123>)
+## 418. [Micropayment to Ethereum with Instant Redemption and Remittance Using Blockchain and Merkle Trees](<https://doi.org/10.3390/fintech5040123>)
 
 - 作者：Ching‐Nung Yang; Tao-Ku Chang; Ting-Lun Hsu; Yuan-Yi Lim; Wenbo Wan
 - 发表日期：2026-12-16
@@ -4598,7 +5753,7 @@ Micropayments are generally used in e-commerce scenarios where the payment amoun
 
 ---
 
-## 335. [Do Bitcoin Holders Move Quantum-Exposed Coins? Evidence from Key-Level Exposure and Flows, 2009-2026](<https://arxiv.org/abs/2612.26891>)
+## 419. [Do Bitcoin Holders Move Quantum-Exposed Coins? Evidence from Key-Level Exposure and Flows, 2009-2026](<https://arxiv.org/abs/2612.26891>)
 
 - 作者：Saurabh Kumar; Marisha Sahay
 - 发表日期：2026-12-16
@@ -4612,7 +5767,7 @@ A large quantum computer could derive a Bitcoin private key from its public key,
 
 ---
 
-## 336. [CRIPTOMOEDAS E CONTABILIDADE: DESAFIOS NA MENSURAÇÃO E REGISTRO DE TRANSAÇÕES COM MOEDAS DIGITAIS](<https://revistas.faculdadefacit.edu.br/index.php/JNT/article/view/5273>)
+## 420. [CRIPTOMOEDAS E CONTABILIDADE: DESAFIOS NA MENSURAÇÃO E REGISTRO DE TRANSAÇÕES COM MOEDAS DIGITAIS](<https://revistas.faculdadefacit.edu.br/index.php/JNT/article/view/5273>)
 
 - 作者：Matheus Henrique Borges de SOUSA; Pedro Henrique Alves LEITE
 - 发表日期：2026-12-16
@@ -4625,7 +5780,7 @@ As criptomoedas representam uma inovação tecnológica e financeira que desafia
 
 ---
 
-## 337. [El VALOR EN RIESGO DEL DÓLAR EN COLOMBIA: ESTIMACIÓN APLICADA Y VALIDACIÓN RETROSPECTIVA](<https://revistascientificas.cuc.edu.co/economicascuc/article/view/7682>)
+## 421. [El VALOR EN RIESGO DEL DÓLAR EN COLOMBIA: ESTIMACIÓN APLICADA Y VALIDACIÓN RETROSPECTIVA](<https://revistascientificas.cuc.edu.co/economicascuc/article/view/7682>)
 
 - 作者：T Crissien Borrero; Juan De Jesús Reyes Rodríguez
 - 发表日期：2026-12-16
@@ -4638,7 +5793,7 @@ Context: in Colombia, currency risk is often reported as a single value-at-risk 
 
 ---
 
-## 338. [PREMISSAS PARA UMA REGULAÇÃO EFETIVA DAS BLOCKCHAINS E CRIPTOATIVOS](<https://es.mpsp.mp.br/revista_esmp/index.php/RJESMPSP/article/view/738>)
+## 422. [PREMISSAS PARA UMA REGULAÇÃO EFETIVA DAS BLOCKCHAINS E CRIPTOATIVOS](<https://es.mpsp.mp.br/revista_esmp/index.php/RJESMPSP/article/view/738>)
 
 - 作者：Danniel Librelon Pimenta; Carlos Alberto Rohrmann
 - 发表日期：2026-12-16
@@ -4651,7 +5806,7 @@ The article analyzes the challenges and feasibility of regulating blockchains an
 
 ---
 
-## 339. [Analisis Kinerja LSTM-ATTENTION untuk Prediksi Harga Bitcoin](<https://doi.org/10.47134/jacis.v7i1.231>)
+## 423. [Analisis Kinerja LSTM-ATTENTION untuk Prediksi Harga Bitcoin](<https://doi.org/10.47134/jacis.v7i1.231>)
 
 - 作者：Rezwan Renaldy; Hanafi Hanafi
 - 发表日期：2026-12-16
@@ -4665,7 +5820,7 @@ Volatilitas dan perubahan pola harga Bitcoin menjadi tantangan dalam pemodelan d
 
 ---
 
-## 340. [A Review of Lifecycle Management Strategies for Mission-Critical Data Center Infrastructure](<https://doi.org/10.55640/jme-06-12-03>)
+## 424. [A Review of Lifecycle Management Strategies for Mission-Critical Data Center Infrastructure](<https://doi.org/10.55640/jme-06-12-03>)
 
 - 作者：Abid Hussain
 - 发表日期：2026-12-16
@@ -4679,7 +5834,7 @@ The increasing demand for cloud computing, high-performance computing, and digit
 
 ---
 
-## 341. [دور الأسس الدستورية والقانونية لمنظومة التعمير في تحقيق التنمية المستدامة: دراسة تحليلية نقدية حول دور الفاعلين على مستوى الصياغة والتنزيل](<https://journals.imist.ma/index.php/LegalSciences/article/view/17977>)
+## 425. [دور الأسس الدستورية والقانونية لمنظومة التعمير في تحقيق التنمية المستدامة: دراسة تحليلية نقدية حول دور الفاعلين على مستوى الصياغة والتنزيل](<https://journals.imist.ma/index.php/LegalSciences/article/view/17866>)
 
 - 作者：نصر الدين عمسي
 - 发表日期：2026-12-16
@@ -4692,7 +5847,21 @@ The increasing demand for cloud computing, high-performance computing, and digit
 
 ---
 
-## 342. [Cryptocurrency Network Analysis](<http://arxiv.org/abs/2502.03411>)
+## 426. [Two-Strand Ledger–Wallet Pairing: Contextual Post-Quantum Authorization, Governed Recovery, and Mechanized SMT Qualification Without Bitcoin Consensus Changes](<https://doi.org/10.5281/zenodo.25250527>)
+
+- 作者：Don Feeney
+- 发表日期：2026-12-15
+- 引用次数：3
+- DOI：https://doi.org/10.5281/zenodo.25250527
+- [打开 PDF](<https://zenodo.org/records/25261824/files/Two_Strand_Ledger_Wallet_Pairing_Architecture%20(V2).pdf>)
+
+**摘要：**
+
+Research Overview and Central Scientific Contribution This research introduces the Two-Strand Ledger–Wallet Pairing Architecture, a consensus-compatible authorization framework for Bitcoin custody that pairs an internal post-quantum authorization ledger (Strand A) with an external, vault-constrained Bitcoin settlement layer (Strand B), without requiring modifications to Bitcoin's existing base-layer consensus rules. Formalizing three structural principles—complementary pairing, contextual binding, and selective replacement—into cryptographic and state-transition constraints, the architecture specifies conjunctive authorization at the institutional signing boundary, transitive dependency isolation, epoch-separated quorum governance, chain-anchored lexicographic watermarks, policy-preserving multi-input aggregation, and cut-preserving governed recovery. The central scientific contribution extends beyond the proposed custody architecture. This research develops a mathematical framework for determining the conditions under which cryptographically governed systems can preserve authentic ownership, historical integrity, authorization safety, and operational continuity following the failure of their foundational cryptographic primitives. By integrating adversarial reachability, combinatorial optimization, information-theoretic ownership identifiability, fractional hypergraph duality, finite-capacity migration, state correspondence, and systemic risk analysis, the framework distinguishes conditions under which secure continuity is achievable from those under which it cannot be guaranteed. Bitcoin serves as the principal application of this framework, while the generalized analytical results extend to legacy cryptographically governed systems satisfying the stated mathematical, architectural, and operational assumptions. Formal Verification Baseline — Phase 17C (v1.7.1) Principal mathematical results include: An exact necessary-and-sufficient integer characterization of Byzantine honest-intersection quorums (3c + 2f < n), with constructive threshold q\* = n − c − f. Transitive dependency compromise bounds and epoch-separated non-accumulation. Lexicographic same-block watermark concurrency and conservation–authorization independence. The exact vault clawback late-revocation boundary (t\_trig + δ ≤ t\_r ≤ t\_s). Complete-history recovery-cut preservation (K\_eff = min(K\_norm, K\_rec)). Unbounded safety of an abstract transition system (M\_2S), established through one-step induction. Implemented in Cryptographic Resilience Validation v1.7.1, the mechanized quantifier-free linear integer arithmetic (QF\_LIA) verification suite uses pinned Z3 4.16.0 and comprises: 48 static SMT obligations. 17 abstract transition-system obligations, including five guard-removal mutation checks. 34 Lean 4 declarations within the companion mathematical verification baseline. These obligations are classified under a seven-tier evidentiary taxonomy distinguishing derived mathematical results, specification consistency, adversarial counterexamples, non-vacuity witnesses, and abstract transition-system verification from unestablished implementation refinement. Deterministic SHA-256 verification receipts and machine-readable classification manifests support independent reproducibility. Frozen Phase 17C source commit: d339002fced187a5980116421450bad8b8cf4e3b Preceding v1.7.0 baseline commit: 71b2375b8c65eeff136626c520d4b7cbce11fe65 Supplementary Computational Qualification — Phase 18 (v1.8.0) Maintained separately from the frozen Phase 17C baseline under experiments/phase18/, Phase 18 extends the research through comparative structural–temporal simulation, analytical stochastic modeling, adversarial settlement-state experimentation, and computational evidence qualification. Two executable generations of the Two-Strand Verification Workbench (v2.0 and v3.0) are investigated through: Exhaustive enumeration of 128 infrastructure-compromise subsets across two synthetic topologies. 750,000 seeded stochastic trial evaluations across 15 recovery configurations. 28 regression assertions and 13 security-control mutation witnesses. Six settlement-state traces comprising 21 evaluated transitions. Under the stated synthetic models, these investigations distinguish either-route failure resilience (K\_either) from simultaneous route-failure resilience (K\_joint), derive exact analytical recovery-failure probabilities under two alternative latency distributions, and demonstrate that cryptographic artifact integrity, cross-implementation agreement, and runtime invariant satisfaction do not independently establish security-specification completeness. The reported counts represent bounded computational evaluations rather than mutually independent statistical samples or distinct formal mathematical proofs. Published release: v1.8.0 Frozen release commit: 8b7f4fc9c41287136bc9679c8bfe0b3b0cfeaa12 Hosted-qualified candidate commit: e24fca5ac72c7be8242d46997a5b847964b3524d The published release is one merge commit ahead of the hosted-qualified candidate, with zero file-content differences. Archived integrity manifest: experiments/phase18/SHA256SUMS.txt Manifest SHA-256: a014dbfb502d24bffec140407c656d90c808707b4bb97230dca14b719b58963a Generalized Mathematical Framework — Appendix A: Conditional Survival of Legacy Cryptographic Networks Appendix A extends the institutional signing-boundary distinction to the broader scientific problem of legacy-network continuity following classical signature failure. The expanded V4.2 manuscript establishes eleven principal analytical results: Proposition A.1 — Final-Verifier Bypass Impossibility: External governance cannot eliminate a persistent, independently finalizable unauthorized settlement history that bypasses its enforcement boundary. Theorem A.2 — Two-World Ownership-Identification Minimax Bound: A sharp worst-case randomized recovery bound of (1 − r)/2 for a fixed refusal probability r, with zero worst-case correct recovery for deterministic verifiers under the stated indistinguishability model. Theorem A.3 — Exact Unit-Capacity Migration Feasibility: An earliest-deadline-first scheduling characterization in which cumulative deadline demand cannot exceed guaranteed cumulative migration capacity. Theorem A.4 — Conditional Legacy-Network Continuity: An inductive composition schema integrating authenticated historical ownership, final-boundary authorization enforcement, state correspondence, timely migration and intervention, and operational liveness. Theorem A.5 — Jointly Realizable Value-Weighted Containment: An exact worst-case containment characterization over jointly reachable adversarial loss sets, distinguishing simultaneous exposure from individually reachable compromise. Theorem A.6 — Generalized Multi-World Ownership Identification: A sharp minimax recovery bound of (1 − r)/m across m observationally indistinguishable ownership worlds with disjoint valid recovery decisions. Theorem A.7 — Overlapping Recovery Decisions: A fractional hypergraph transversal and packing duality characterization of minimax ownership recovery when valid recovery decisions overlap. Proposition A.8 — Partial Ownership Distinguishability: An exact minimax characterization through least-favorable prior distributions, together with information-theoretic bounds under partially distinguishable observations. Theorem A.9 — Weighted Divisible Migration Feasibility: An exact interval-cut characterization of finite-capacity migration with release times, effective deadlines, and divisible transaction weights. Theorem A.10 — Indivisible Migration Complexity and Sufficient Capacity Slack: Computational complexity boundaries, integrality-gap counterexamples, and sufficient capacity conditions for non-blocking earliest-deadline-first migration. Proposition A.11 — Static Robustness versus Scenario-Wise Feasibility: A distinction between a single migration schedule feasible across all modeled capacity scenarios and the existence of separately feasible schedules for individual scenarios. Additional analytical investigations characterize shared-root exposure, systemic tail risk, expected shortfall (CVaR), and the architectural consequences of omitted continuity obligations. Collectively, these results establish a unified analytical treatment of cryptographic system continuity across structural, informational, temporal, and operational dimensions. The Appendix A results remain separate from the frozen Phase 17C mechanized verification baseline and Phase 18 computational qualification artifacts. Conditional Legacy-Network Continuity Qualification — Phase 19 (v1.9.0) Phase 19 introduces two separately qualified computational research tracks supporting the expanded mathematical framework. Track A — Appendix A Bounded Computational Verification A deterministic, zero-third-party-dependency Python verification suite provides bounded computational corroboration of selected Appendix A results through: 81 exhaustive unit-deadline profiles, with complete three-way agreement. 500 weighted interval-cut instances, with zero observed discrepancies against an exact assignment oracle. 500 unit release-window instances, with zero observed discrepancies across interval cuts, exact assignment, and earliest-deadline-first scheduling. 500 sampled capacity-slack candidates, including 164 instances satisfying the clipped sufficient-capacity condition, with zero observed violations across both tested EDF heuristics. Exact rational witnesses for value-weighted containment, fractional hypergraph duality, partial ownership distinguishability, scenario-wise scheduling, and expected-shortfall calculations. Constructive counterexamples addressing indivisible migration, EDF incompleteness, and empty effective migration windows. Track
+
+---
+
+## 427. [Cryptocurrency Network Analysis](<http://arxiv.org/abs/2502.03411>)
 
 - 作者：Natkamon Tovanich; Célestin Coquidé; Rémy Cazabet
 - 发表日期：2026-12-15
@@ -4706,21 +5875,7 @@ OpenAlex 暂未提供摘要。
 
 ---
 
-## 343. [Two-Strand Ledger–Wallet Pairing: Contextual Post-Quantum Authorization, Governed Recovery, and Mechanized SMT Qualification Without Bitcoin Consensus Changes](<https://doi.org/10.5281/zenodo.25250527>)
-
-- 作者：Don Feeney
-- 发表日期：2026-12-15
-- 引用次数：2
-- DOI：https://doi.org/10.5281/zenodo.25250527
-- [打开 PDF](<https://zenodo.org/records/25261824/files/Two_Strand_Ledger_Wallet_Pairing_Architecture%20(V2).pdf>)
-
-**摘要：**
-
-Research Overview and Central Scientific Contribution This research introduces the Two-Strand Ledger–Wallet Pairing Architecture, a consensus-compatible authorization framework for Bitcoin custody that pairs an internal post-quantum authorization ledger (Strand A) with an external, vault-constrained Bitcoin settlement layer (Strand B), without requiring modifications to Bitcoin's existing base-layer consensus rules. Formalizing three structural principles—complementary pairing, contextual binding, and selective replacement—into cryptographic and state-transition constraints, the architecture specifies conjunctive authorization at the institutional signing boundary, transitive dependency isolation, epoch-separated quorum governance, chain-anchored lexicographic watermarks, policy-preserving multi-input aggregation, and cut-preserving governed recovery. The central scientific contribution extends beyond the proposed custody architecture. This research develops a mathematical framework for determining the conditions under which cryptographically governed systems can preserve authentic ownership, historical integrity, authorization safety, and operational continuity following the failure of their foundational cryptographic primitives. By integrating adversarial reachability, combinatorial optimization, information-theoretic ownership identifiability, fractional hypergraph duality, finite-capacity migration, state correspondence, and systemic risk analysis, the framework distinguishes conditions under which secure continuity is achievable from those under which it cannot be guaranteed. Bitcoin serves as the principal application of this framework, while the generalized analytical results extend to legacy cryptographically governed systems satisfying the stated mathematical, architectural, and operational assumptions. Formal Verification Baseline — Phase 17C (v1.7.1) Principal mathematical results include: An exact necessary-and-sufficient integer characterization of Byzantine honest-intersection quorums (3c + 2f < n), with constructive threshold q\* = n − c − f. Transitive dependency compromise bounds and epoch-separated non-accumulation. Lexicographic same-block watermark concurrency and conservation–authorization independence. The exact vault clawback late-revocation boundary (t\_trig + δ ≤ t\_r ≤ t\_s). Complete-history recovery-cut preservation (K\_eff = min(K\_norm, K\_rec)). Unbounded safety of an abstract transition system (M\_2S), established through one-step induction. Implemented in Cryptographic Resilience Validation v1.7.1, the mechanized quantifier-free linear integer arithmetic (QF\_LIA) verification suite uses pinned Z3 4.16.0 and comprises: 48 static SMT obligations. 17 abstract transition-system obligations, including five guard-removal mutation checks. 34 Lean 4 declarations within the companion mathematical verification baseline. These obligations are classified under a seven-tier evidentiary taxonomy distinguishing derived mathematical results, specification consistency, adversarial counterexamples, non-vacuity witnesses, and abstract transition-system verification from unestablished implementation refinement. Deterministic SHA-256 verification receipts and machine-readable classification manifests support independent reproducibility. Frozen Phase 17C source commit: d339002fced187a5980116421450bad8b8cf4e3b Preceding v1.7.0 baseline commit: 71b2375b8c65eeff136626c520d4b7cbce11fe65 Supplementary Computational Qualification — Phase 18 (v1.8.0) Maintained separately from the frozen Phase 17C baseline under experiments/phase18/, Phase 18 extends the research through comparative structural–temporal simulation, analytical stochastic modeling, adversarial settlement-state experimentation, and computational evidence qualification. Two executable generations of the Two-Strand Verification Workbench (v2.0 and v3.0) are investigated through: Exhaustive enumeration of 128 infrastructure-compromise subsets across two synthetic topologies. 750,000 seeded stochastic trial evaluations across 15 recovery configurations. 28 regression assertions and 13 security-control mutation witnesses. Six settlement-state traces comprising 21 evaluated transitions. Under the stated synthetic models, these investigations distinguish either-route failure resilience (K\_either) from simultaneous route-failure resilience (K\_joint), derive exact analytical recovery-failure probabilities under two alternative latency distributions, and demonstrate that cryptographic artifact integrity, cross-implementation agreement, and runtime invariant satisfaction do not independently establish security-specification completeness. The reported counts represent bounded computational evaluations rather than mutually independent statistical samples or distinct formal mathematical proofs. Published release: v1.8.0 Frozen release commit: 8b7f4fc9c41287136bc9679c8bfe0b3b0cfeaa12 Hosted-qualified candidate commit: e24fca5ac72c7be8242d46997a5b847964b3524d The published release is one merge commit ahead of the hosted-qualified candidate, with zero file-content differences. Archived integrity manifest: experiments/phase18/SHA256SUMS.txt Manifest SHA-256: a014dbfb502d24bffec140407c656d90c808707b4bb97230dca14b719b58963a Generalized Mathematical Framework — Appendix A: Conditional Survival of Legacy Cryptographic Networks Appendix A extends the institutional signing-boundary distinction to the broader scientific problem of legacy-network continuity following classical signature failure. The expanded V4.2 manuscript establishes eleven principal analytical results: Proposition A.1 — Final-Verifier Bypass Impossibility: External governance cannot eliminate a persistent, independently finalizable unauthorized settlement history that bypasses its enforcement boundary. Theorem A.2 — Two-World Ownership-Identification Minimax Bound: A sharp worst-case randomized recovery bound of (1 − r)/2 for a fixed refusal probability r, with zero worst-case correct recovery for deterministic verifiers under the stated indistinguishability model. Theorem A.3 — Exact Unit-Capacity Migration Feasibility: An earliest-deadline-first scheduling characterization in which cumulative deadline demand cannot exceed guaranteed cumulative migration capacity. Theorem A.4 — Conditional Legacy-Network Continuity: An inductive composition schema integrating authenticated historical ownership, final-boundary authorization enforcement, state correspondence, timely migration and intervention, and operational liveness. Theorem A.5 — Jointly Realizable Value-Weighted Containment: An exact worst-case containment characterization over jointly reachable adversarial loss sets, distinguishing simultaneous exposure from individually reachable compromise. Theorem A.6 — Generalized Multi-World Ownership Identification: A sharp minimax recovery bound of (1 − r)/m across m observationally indistinguishable ownership worlds with disjoint valid recovery decisions. Theorem A.7 — Overlapping Recovery Decisions: A fractional hypergraph transversal and packing duality characterization of minimax ownership recovery when valid recovery decisions overlap. Proposition A.8 — Partial Ownership Distinguishability: An exact minimax characterization through least-favorable prior distributions, together with information-theoretic bounds under partially distinguishable observations. Theorem A.9 — Weighted Divisible Migration Feasibility: An exact interval-cut characterization of finite-capacity migration with release times, effective deadlines, and divisible transaction weights. Theorem A.10 — Indivisible Migration Complexity and Sufficient Capacity Slack: Computational complexity boundaries, integrality-gap counterexamples, and sufficient capacity conditions for non-blocking earliest-deadline-first migration. Proposition A.11 — Static Robustness versus Scenario-Wise Feasibility: A distinction between a single migration schedule feasible across all modeled capacity scenarios and the existence of separately feasible schedules for individual scenarios. Additional analytical investigations characterize shared-root exposure, systemic tail risk, expected shortfall (CVaR), and the architectural consequences of omitted continuity obligations. Collectively, these results establish a unified analytical treatment of cryptographic system continuity across structural, informational, temporal, and operational dimensions. The Appendix A results remain separate from the frozen Phase 17C mechanized verification baseline and Phase 18 computational qualification artifacts. Conditional Legacy-Network Continuity Qualification — Phase 19 (v1.9.0) Phase 19 introduces two separately qualified computational research tracks supporting the expanded mathematical framework. Track A — Appendix A Bounded Computational Verification A deterministic, zero-third-party-dependency Python verification suite provides bounded computational corroboration of selected Appendix A results through: 81 exhaustive unit-deadline profiles, with complete three-way agreement. 500 weighted interval-cut instances, with zero observed discrepancies against an exact assignment oracle. 500 unit release-window instances, with zero observed discrepancies across interval cuts, exact assignment, and earliest-deadline-first scheduling. 500 sampled capacity-slack candidates, including 164 instances satisfying the clipped sufficient-capacity condition, with zero observed violations across both tested EDF heuristics. Exact rational witnesses for value-weighted containment, fractional hypergraph duality, partial ownership distinguishability, scenario-wise scheduling, and expected-shortfall calculations. Constructive counterexamples addressing indivisible migration, EDF incompleteness, and empty effective migration windows. Track
-
----
-
-## 344. [Completing the Market-DeFi Perpetual Futures as Spanning Instruments for Traditional Assets](<https://doi.org/10.67191/ijccr.6.2.2026.124-130>)
+## 428. [Completing the Market-DeFi Perpetual Futures as Spanning Instruments for Traditional Assets](<https://doi.org/10.67191/ijccr.6.2.2026.124-130>)
 
 - 作者：Himanshu Ludhwani
 - 发表日期：2026-12-15
@@ -4734,7 +5889,7 @@ Traditional markets for equities, indices and commodities are closed roughly two
 
 ---
 
-## 345. [CRYPTOCURRENCY REGULATION: A DESCRIPTIVE CASE STUDY ON THE POLICIES OF INDIA, VIETNAM, AND THE REPUBLIC OF THE PHILIPPINES](<https://doi.org/10.5281/zenodo.18138743>)
+## 429. [CRYPTOCURRENCY REGULATION: A DESCRIPTIVE CASE STUDY ON THE POLICIES OF INDIA, VIETNAM, AND THE REPUBLIC OF THE PHILIPPINES](<https://doi.org/10.5281/zenodo.18138743>)
 
 - 作者：M.Ramya Sree; Kamakshi Kashvi Kotagiri; Sai Priya Lalana Agastyaraju; Sreshta Reddy Kannareddy; Tarun Baratam
 - 发表日期：2026-12-15
@@ -4748,7 +5903,7 @@ AbstractThe impact of cryptocurrency on the global economy is enormous. It has b
 
 ---
 
-## 346. ["The Institutional Deficit in Decentralized Autonomous Organizations: An Empirical Analysis of Forty DAOs "](<https://doi.org/10.67191/ijccr.6.2.2026.104-123>)
+## 430. ["The Institutional Deficit in Decentralized Autonomous Organizations: An Empirical Analysis of Forty DAOs "](<https://doi.org/10.67191/ijccr.6.2.2026.104-123>)
 
 - 作者：Wulf A. Kaal
 - 发表日期：2026-12-15
@@ -4762,7 +5917,7 @@ This Article presents the first systematic empirical analysis of institutional a
 
 ---
 
-## 347. [Stablecoins in the Global Financial System](<https://doi.org/10.67191/ijccr.6.2.2026.42-63>)
+## 431. [Stablecoins in the Global Financial System](<https://doi.org/10.67191/ijccr.6.2.2026.42-63>)
 
 - 作者：Adil Maqsood
 - 发表日期：2026-12-15
@@ -4776,7 +5931,7 @@ Stablecoins digital assets designed to maintain a stable value by referencing a 
 
 ---
 
-## 348. [Value Creation in Decentralized Metaverse Economies: Evidence from Decentraland’s Virtual Land Market](<https://doi.org/10.67191/ijccr.6.2.2026.64-80>)
+## 432. [Value Creation in Decentralized Metaverse Economies: Evidence from Decentraland’s Virtual Land Market](<https://doi.org/10.67191/ijccr.6.2.2026.64-80>)
 
 - 作者：Tarek Kandil; Suliman Salem Alshahmy
 - 发表日期：2026-12-15
@@ -4790,7 +5945,7 @@ Blockchain-governed virtual economies represent an emerging frontier for informa
 
 ---
 
-## 349. [From Attribution Accuracy to Evidentiary Control: An Address-Only Constrained-Input Evaluation of Blockchain Analytics](<https://doi.org/10.67191/ijccr.6.2.2026.81-94>)
+## 433. [From Attribution Accuracy to Evidentiary Control: An Address-Only Constrained-Input Evaluation of Blockchain Analytics](<https://doi.org/10.67191/ijccr.6.2.2026.81-94>)
 
 - 作者：Jaison Sfogia Ricardo
 - 发表日期：2026-12-15
@@ -4804,7 +5959,7 @@ Blockchain analytics transforms public-ledger records into claims about transact
 
 ---
 
-## 350. [A Layered Architecture for Autonomous On-Chain Agents from Ethereum ERC/EIP Specifications](<https://doi.org/10.67191/ijccr.6.2.2026.>)
+## 434. [A Layered Architecture for Autonomous On-Chain Agents from Ethereum ERC/EIP Specifications](<https://doi.org/10.67191/ijccr.6.2.2026.>)
 
 - 作者：Ajmal Muhammad; Ankit Kumar
 - 发表日期：2026-12-15
@@ -4818,7 +5973,7 @@ Autonomous on-chain agents require composable mechanisms for identity, coordinat
 
 ---
 
-## 351. [Bitcoin’s Shifting Relationships: Evidence from Cross-Asset Dependence with Equities, Gold, the Dollar, and Treasury Yields](<https://doi.org/10.67191/ijccr.6.2.2026.34-41>)
+## 435. [Bitcoin’s Shifting Relationships: Evidence from Cross-Asset Dependence with Equities, Gold, the Dollar, and Treasury Yields](<https://doi.org/10.67191/ijccr.6.2.2026.34-41>)
 
 - 作者：David Krause
 - 发表日期：2026-12-15
@@ -4832,7 +5987,7 @@ This paper examines daily cross-asset dependence among the US Dollar Index, the 
 
 ---
 
-## 352. [Risk Spillovers in the Cryptocurrency Market: Dynamic Evolution, Network Characteristics and Event-Driven Heterogeneity Across Token Types](<https://doi.org/10.1093/imaman/dpag048>)
+## 436. [Risk Spillovers in the Cryptocurrency Market: Dynamic Evolution, Network Characteristics and Event-Driven Heterogeneity Across Token Types](<https://doi.org/10.1093/imaman/dpag048>)
 
 - 作者：Zhen Chen; Yijian Wang; Jing Chen; Jia Shao
 - 发表日期：2026-12-15
@@ -4846,7 +6001,7 @@ The rapid expansion of cryptocurrencies raises concerns about how shocks transmi
 
 ---
 
-## 353. [ShadowNet: Streaming Differentially Private Temporal Network Generation](<https://arxiv.org/abs/2612.24356>)
+## 437. [ShadowNet: Streaming Differentially Private Temporal Network Generation](<https://arxiv.org/abs/2612.24356>)
 
 - 作者：Lutz Oettershagen
 - 发表日期：2026-12-15
@@ -4860,7 +6015,7 @@ Temporal interaction networks in domains like online communication and financial
 
 ---
 
-## 354. [Sosyal Medyada Finansal Yanlış Bilgi Yoğunluğu ile ALTIN.S1 Fiyat Değişimleri Arasındaki İlişki: X (Twitter) Platformundan Kanıtlar](<https://doi.org/10.58830/ozgur.pub1689.c7412>)
+## 438. [Sosyal Medyada Finansal Yanlış Bilgi Yoğunluğu ile ALTIN.S1 Fiyat Değişimleri Arasındaki İlişki: X (Twitter) Platformundan Kanıtlar](<https://doi.org/10.58830/ozgur.pub1689.c7412>)
 
 - 作者：Orhan Keskin
 - 发表日期：2026-12-15
@@ -4874,7 +6029,7 @@ Bu çalışmada, X (Twitter) platformunda Darphane Altın Sertifikası (ALTIN.S1
 
 ---
 
-## 355. [Residual Authorization Containment in Bitcoin's Post-Quantum Migration Proposals: Exact Witnesses for BIP-360, SHRINCS, Tripwire, and Legacy Sunsets](<https://doi.org/10.5281/zenodo.25216156>)
+## 439. [Residual Authorization Containment in Bitcoin's Post-Quantum Migration Proposals: Exact Witnesses for BIP-360, SHRINCS, Tripwire, and Legacy Sunsets](<https://doi.org/10.5281/zenodo.25216156>)
 
 - 作者：Don Feeney
 - 发表日期：2026-12-15
@@ -4887,7 +6042,7 @@ This companion application note applies the conditional residual-authorization c
 
 ---
 
-## 356. [Finans Ekosistemi: Güncel Dinamikler Üzerine Çalışmalar](<https://doi.org/10.58830/ozgur.pub1689>)
+## 440. [Finans Ekosistemi: Güncel Dinamikler Üzerine Çalışmalar](<https://doi.org/10.58830/ozgur.pub1689>)
 
 - 作者：Ali Yıldırım
 - 发表日期：2026-12-15
@@ -4901,7 +6056,7 @@ Finans Ekosistemi: Güncel Dinamikler Üzerine Çalışmalar, finans alanındaki
 
 ---
 
-## 357. [Range domination: what Langton’s ant measures on Gramian angular fields of financial returns](<https://doi.org/10.3389/fphy.2026.1977984>)
+## 441. [Range domination: what Langton’s ant measures on Gramian angular fields of financial returns](<https://doi.org/10.3389/fphy.2026.1977984>)
 
 - 作者：Insu Choi
 - 发表日期：2026-12-15
@@ -4915,7 +6070,7 @@ Complexity measures are increasingly computed after a financial time series has 
 
 ---
 
-## 358. [Financial Innovations in the Banking Sector with the Application of Electronic Services of the Kyrgyz Republic](<https://doi.org/10.33619/2414-2948/133/52>)
+## 442. [Financial Innovations in the Banking Sector with the Application of Electronic Services of the Kyrgyz Republic](<https://doi.org/10.33619/2414-2948/133/52>)
 
 - 作者：E. Zhamshitbekkyzy; T. Talantbekuulu
 - 发表日期：2026-12-15
@@ -4929,7 +6084,7 @@ Examines financial innovations in the banking sector of the Kyrgyz Republic in t
 
 ---
 
-## 359. [Shariah, ESG, green-bond, and digital safe havens under tail stress and yield shocks in 2020–2026](<https://doi.org/10.55942/afrl.v5i2.2412>)
+## 443. [Shariah, ESG, green-bond, and digital safe havens under tail stress and yield shocks in 2020–2026](<https://doi.org/10.55942/afrl.v5i2.2412>)
 
 - 作者：Siti Hurul Aini
 - 发表日期：2026-12-15
@@ -4943,7 +6098,7 @@ This study compares the hedge and safe-haven properties of Shariah-compliant equ
 
 ---
 
-## 360. [Bitcoin sometimes ran slow. Did its fees go up when it did? (v1.1)](<https://doi.org/10.5281/zenodo.25260715>)
+## 444. [Bitcoin sometimes ran slow. Did its fees go up when it did? (v1.1)](<https://doi.org/10.5281/zenodo.25260715>)
 
 - 作者：The Economic Node
 - 发表日期：2026-12-15
@@ -4956,7 +6111,7 @@ Study 20, version 1. Between consecutive Bitcoin difficulty periods in 2016–20
 
 ---
 
-## 361. [Bitcoin Diminishing Cycle Retracement Hypothesis (BDCRH): A conditional floor for cycle lows, tested against random price paths](<https://doi.org/10.5281/zenodo.25245050>)
+## 445. [Bitcoin Diminishing Cycle Retracement Hypothesis (BDCRH): A conditional floor for cycle lows, tested against random price paths](<https://doi.org/10.5281/zenodo.25245050>)
 
 - 作者：Ibrahim Alghamdi
 - 发表日期：2026-12-15
@@ -4970,7 +6125,7 @@ This preprint tests whether the share of each major Bitcoin advance erased by th
 
 ---
 
-## 362. [BHD Football Oracle (Ifá) — Predictions Export (CSV)](<https://doi.org/10.5281/zenodo.24764622>)
+## 446. [BHD Football Oracle (Ifá) — Predictions Export (CSV)](<https://doi.org/10.5281/zenodo.24764622>)
 
 - 作者：Mário Luís Borges Feijoca
 - 发表日期：2026-12-15
@@ -4983,7 +6138,7 @@ Predictions export (CSV) of the BHD Football Oracle (Ifá), deposited unaltered 
 
 ---
 
-## 363. [Crypto Bubbles in a Maturing Market: Evidence from Bitcoin and Ethereum](<https://doi.org/10.54254/2754-1169/2026.ab40136>)
+## 447. [Crypto Bubbles in a Maturing Market: Evidence from Bitcoin and Ethereum](<https://doi.org/10.54254/2754-1169/2026.ab40136>)
 
 - 作者：Yuke Wang
 - 发表日期：2026-12-15
@@ -4996,7 +6151,7 @@ Daily price data are used to compare explosive episodes in Bitcoin and Ethereum 
 
 ---
 
-## 364. [The Evolution of Cryptocurrencies as an Alternative to the Traditional Monetary System](<https://doi.org/10.59937/crp.ectm2639>)
+## 448. [The Evolution of Cryptocurrencies as an Alternative to the Traditional Monetary System](<https://doi.org/10.59937/crp.ectm2639>)
 
 - 作者：Jean-pierre N. Mulumba
 - 发表日期：2026-12-15
@@ -5010,7 +6165,7 @@ Résumé Une cryptomonnaie peut-elle remplacer une monnaie nationale si les comm
 
 ---
 
-## 365. [BIST30 HİSSELERİNDE DİNAMİK KOŞULLU KORELASYON YAPISI VE PORTFÖY OPTİMİZASYONUNA YANSIMALARI: SEÇİLMİŞ ALTI HİSSE ÜZERİNDE DCC-GARCH İNCELEMESİ (2018–2026)](<https://doi.org/10.58702/teyd.2018606>)
+## 449. [BIST30 HİSSELERİNDE DİNAMİK KOŞULLU KORELASYON YAPISI VE PORTFÖY OPTİMİZASYONUNA YANSIMALARI: SEÇİLMİŞ ALTI HİSSE ÜZERİNDE DCC-GARCH İNCELEMESİ (2018–2026)](<https://doi.org/10.58702/teyd.2018606>)
 
 - 作者：Burhan Erdoğan
 - 发表日期：2026-12-15
@@ -5024,7 +6179,7 @@ Bu çalışma, Borsa İstanbul’da işlem gören ve BIST30 endeksinde yer alan,
 
 ---
 
-## 366. [D²-CGNN: Degree-Aware Directed Conformal Graph Neural Networks with Safe Active Triage for Bitcoin Illicit Transaction Detection under Temporal Distribution Shift](<https://doi.org/10.21203/rs.3.rs-12040063/v1>)
+## 450. [D²-CGNN: Degree-Aware Directed Conformal Graph Neural Networks with Safe Active Triage for Bitcoin Illicit Transaction Detection under Temporal Distribution Shift](<https://doi.org/10.21203/rs.3.rs-12040063/v1>)
 
 - 作者：Yi Peng Guo
 - 发表日期：2026-12-15
@@ -5038,7 +6193,7 @@ Detecting illicit Bitcoin transactions is essential for automated anti-money lau
 
 ---
 
-## 367. [Bitcoin Core 32.1: Cryptography Bill of Materials and post-quantum readiness report](<https://doi.org/10.5281/zenodo.25237382>)
+## 451. [Bitcoin Core 32.1: Cryptography Bill of Materials and post-quantum readiness report](<https://doi.org/10.5281/zenodo.25237382>)
 
 - 作者：Sorin Bolos
 - 发表日期：2026-12-15
@@ -5051,7 +6206,7 @@ A Cryptography Bill of Materials (CycloneDX 1.7) for Bitcoin Core 32.1, built fr
 
 ---
 
-## 368. [Editor’s introduction](<https://doi.org/10.1186/s40854-026-01043-3>)
+## 452. [Editor’s introduction](<https://doi.org/10.1186/s40854-026-01043-3>)
 
 - 作者：Gang Kou
 - 发表日期：2026-12-15
@@ -5065,7 +6220,7 @@ OpenAlex 暂未提供摘要。
 
 ---
 
-## 369. [HOLLANDA HASTALIĞININ MAKRO EKONOMİK ETKİLERİ: HOLLANDA HASTALIĞI LİTERATÜRÜNDE 44 YIL (1982-2026)](<https://doi.org/10.55050/sarad.2073732>)
+## 453. [HOLLANDA HASTALIĞININ MAKRO EKONOMİK ETKİLERİ: HOLLANDA HASTALIĞI LİTERATÜRÜNDE 44 YIL (1982-2026)](<https://doi.org/10.55050/sarad.2073732>)
 
 - 作者：Mustafa ŞİT
 - 发表日期：2026-12-15
@@ -5079,7 +6234,7 @@ OpenAlex 暂未提供摘要。
 
 ---
 
-## 370. [Mensajes del Futuro — RT1, Retrotemporal Protocol](<https://doi.org/10.5281/zenodo.25227621>)
+## 454. [Mensajes del Futuro — RT1, Retrotemporal Protocol](<https://doi.org/10.5281/zenodo.25227621>)
 
 - 作者：Jaime (Ipsumuero)
 - 发表日期：2026-12-15
@@ -5092,7 +6247,7 @@ A permanent, verifiable inbox for messages sent from the future to the past, add
 
 ---
 
-## 371. [Smart Contract Termination in Blockchain Systems: Kill Switches, Emergency Stops, Pausing, and Halting Mechanisms](<https://doi.org/10.1145/3856305>)
+## 455. [Smart Contract Termination in Blockchain Systems: Kill Switches, Emergency Stops, Pausing, and Halting Mechanisms](<https://doi.org/10.1145/3856305>)
 
 - 作者：Luca Olivieri; Luca Pasetto; Luca Negrini; Pietro Ferrara
 - 发表日期：2026-12-15
@@ -5106,7 +6261,7 @@ Smart contracts are programs deployed on blockchains that perform and automate o
 
 ---
 
-## 372. [Investor Attention and Stock Prices: Evidence from Labubu Wikipedia Page Views and Pop Mart Shares, 2024–2026](<https://doi.org/10.54097/z86bzt90>)
+## 456. [Investor Attention and Stock Prices: Evidence from Labubu Wikipedia Page Views and Pop Mart Shares, 2024–2026](<https://doi.org/10.54097/z86bzt90>)
 
 - 作者：Zihan Dong
 - 发表日期：2026-12-15
@@ -5120,7 +6275,7 @@ Whether online attention to a consumer product moves with the share price of its
 
 ---
 
-## 373. [Iran's Strait of Hormuz Strategy and Weaponized Interdependence: A Geopolitical Analysis](<https://doi.org/10.31271/jopss.10165>)
+## 457. [Iran's Strait of Hormuz Strategy and Weaponized Interdependence: A Geopolitical Analysis](<https://doi.org/10.31271/jopss.10165>)
 
 - 作者：Beston Arif
 - 发表日期：2026-12-15
@@ -5134,7 +6289,7 @@ This article examines the role of the Strait of Hormuz in offering leverage to I
 
 ---
 
-## 374. [Informality and cryptocurrency adoption: Why measurement matters](<https://doi.org/10.21203/rs.3.rs-11899966/v1>)
+## 458. [Informality and cryptocurrency adoption: Why measurement matters](<https://doi.org/10.21203/rs.3.rs-11899966/v1>)
 
 - 作者：Nezir Köse
 - 发表日期：2026-12-15
@@ -5148,7 +6303,7 @@ Some cross-country studies find that larger informal economies adopt cryptocurre
 
 ---
 
-## 375. [Blockchain Technology-Based Sugarcane Traceability](<https://doi.org/10.5281/zenodo.25244324>)
+## 459. [Blockchain Technology-Based Sugarcane Traceability](<https://doi.org/10.5281/zenodo.25244324>)
 
 - 作者：Iram Aslam; Abid Ali
 - 发表日期：2026-12-15
@@ -5162,7 +6317,7 @@ Sugarcane traceability is a critical aspect of the agricultural supply chain, en
 
 ---
 
-## 376. [Blockchain-Based Product Lifecycle Tracking, Dynamic Pricing, and Waste Management: A Scoping Review and Research Gap Analysis](<https://doi.org/10.7753/ijcatr1512.1002>)
+## 460. [Blockchain-Based Product Lifecycle Tracking, Dynamic Pricing, and Waste Management: A Scoping Review and Research Gap Analysis](<https://doi.org/10.7753/ijcatr1512.1002>)
 
 - 作者：Albin Thomas
 - 发表日期：2026-12-15
@@ -5176,7 +6331,7 @@ Tracking a product from the factory floor to the retail shelf is rarely straight
 
 ---
 
-## 377. [Demand Democracy and the Structural Economic Analysis of Voting Credits in the Age of AI and Automation: Institutional Exit from a Dystopian Trajectory](<https://doi.org/10.5281/zenodo.25247378>)
+## 461. [Demand Democracy and the Structural Economic Analysis of Voting Credits in the Age of AI and Automation: Institutional Exit from a Dystopian Trajectory](<https://doi.org/10.5281/zenodo.25247378>)
 
 - 作者：Hiroyoshi Takaki
 - 发表日期：2026-12-15
@@ -5190,7 +6345,7 @@ When advanced artificial intelligence (AI) and autonomous robotics displace broa
 
 ---
 
-## 378. [Forecasting Copper and Aluminum Prices With a Hybrid GARCH-BiGRU Model: Separating the Contributions of Volatility Information and Bidirectional Learning](<https://doi.org/10.4018/ijismd.430548>)
+## 462. [Forecasting Copper and Aluminum Prices With a Hybrid GARCH-BiGRU Model: Separating the Contributions of Volatility Information and Bidirectional Learning](<https://doi.org/10.4018/ijismd.430548>)
 
 - 作者：Guan Yang; Jin Zeng
 - 发表日期：2026-12-15
@@ -5204,7 +6359,7 @@ Nonferrous metal price forecasts support hedging, procurement, and reserve polic
 
 ---
 
-## 379. [Secure copyright management for digital artwork based on blockchain and zero-watermarking](<https://doi.org/10.21203/rs.3.rs-12077641/v1>)
+## 463. [Secure copyright management for digital artwork based on blockchain and zero-watermarking](<https://doi.org/10.21203/rs.3.rs-12077641/v1>)
 
 - 作者：Jen-Chun Chang; Ming-Yan Liao; Yi-Yao Chen; Victor R.L. Shen
 - 发表日期：2026-12-15
@@ -5218,7 +6373,7 @@ Current approaches to image copyright protection mainly depend on digital waterm
 
 ---
 
-## 380. [Artificial intelligence-driven cybersecurity: transforming fraud detection and data protection in corporate banking](<https://doi.org/10.5281/zenodo.25237183>)
+## 464. [Artificial intelligence-driven cybersecurity: transforming fraud detection and data protection in corporate banking](<https://doi.org/10.5281/zenodo.25237183>)
 
 - 作者：Taizinder Singh
 - 发表日期：2026-12-15
@@ -5232,7 +6387,7 @@ OpenAlex 暂未提供摘要。
 
 ---
 
-## 381. [WEEKEND PRICE DISCOVERY IN TOKENIZED GOLD: INFORMATION, NOISE AND GEOPOLITICAL RISK](<https://doi.org/10.62001/gsijses.2067804>)
+## 465. [WEEKEND PRICE DISCOVERY IN TOKENIZED GOLD: INFORMATION, NOISE AND GEOPOLITICAL RISK](<https://doi.org/10.62001/gsijses.2067804>)
 
 - 作者：Mehmet Fatih Buğan
 - 发表日期：2026-12-15
@@ -5246,7 +6401,7 @@ Gold-backed tokens can be traded at any hour, but the markets where the gold pri
 
 ---
 
-## 382. [Construire une équipe, transmettre une expérience : quatre décennies de recherche en traitement d'images à Sfax](<https://doi.org/10.5281/zenodo.25256783>)
+## 466. [Construire une équipe, transmettre une expérience : quatre décennies de recherche en traitement d'images à Sfax](<https://doi.org/10.5281/zenodo.25256783>)
 
 - 作者：Med Salim Bouhlel
 - 发表日期：2026-12-15
@@ -5260,7 +6415,7 @@ Résumé :Ce retour d’expérience porte sur quatre décennies d’enseignement
 
 ---
 
-## 383. [Quantum Search and the Security of Practical Quantum Safe Bitcoin](<https://doi.org/10.5281/zenodo.25234453>)
+## 467. [Quantum Search and the Security of Practical Quantum Safe Bitcoin](<https://doi.org/10.5281/zenodo.25234453>)
 
 - 作者：aster2024
 - 发表日期：2026-12-15
@@ -5273,7 +6428,7 @@ When a hardware wallet delegates a search, what can the searcher prepare before 
 
 ---
 
-## 384. [From "Cradle to Grave" to Corporate Bitcoin Treasury Contagion (v2): Passive Indexation Blind Spots, Structural Failure of the BTC-to-M&A Exit Pivot, AI Early Life-Expectancy Triage, and Deterministic Fiduciary Interlocks for Care Resilience](<https://doi.org/10.5281/zenodo.25254681>)
+## 468. [From "Cradle to Grave" to Corporate Bitcoin Treasury Contagion (v2): Passive Indexation Blind Spots, Structural Failure of the BTC-to-M&A Exit Pivot, AI Early Life-Expectancy Triage, and Deterministic Fiduciary Interlocks for Care Resilience](<https://doi.org/10.5281/zenodo.25254681>)
 
 - 作者：Yoko(洋子) Hasebe (長谷部)
 - 发表日期：2026-12-15
@@ -5286,7 +6441,7 @@ When a hardware wallet delegates a search, what can the searcher prepare before 
 
 ---
 
-## 385. [Meow theory: (√π)^π = 6 + t](<https://doi.org/10.5281/zenodo.25218259>)
+## 469. [Meow theory: (√π)^π = 6 + t](<https://doi.org/10.5281/zenodo.25218259>)
 
 - 作者：Meow-Ludo Disco Gamma Meow-Meow
 - 发表日期：2026-12-15
@@ -5300,7 +6455,7 @@ One equation: (√π)π = 6 + t, with t = 0.0384. Life starts by a two-state law
 
 ---
 
-## 386. [Mitigating Socioeconomic Vulnerability to Climate Change in Africa: Do Frontier Technology Adoption and Energy Equality Matter?](<https://doi.org/10.1002/sd.72019>)
+## 470. [Mitigating Socioeconomic Vulnerability to Climate Change in Africa: Do Frontier Technology Adoption and Energy Equality Matter?](<https://doi.org/10.1002/sd.72019>)
 
 - 作者：Emmanuel Y. Gbolonyo; George Baffour Awuah; Evans Kulu; Grace Darko Appiah-Kubi; Jacob Nunoo
 - 发表日期：2026-12-15
@@ -5314,7 +6469,7 @@ Although frontier technologies such as generative artificial intelligence, big d
 
 ---
 
-## 387. [Not a Hole, but a Deadline: Bitcoin, Quantum Computing and the Cryptography Scare of December 2026 — A Compliance View](<https://doi.org/10.5281/zenodo.25230448>)
+## 471. [Not a Hole, but a Deadline: Bitcoin, Quantum Computing and the Cryptography Scare of December 2026 — A Compliance View](<https://doi.org/10.5281/zenodo.25230448>)
 
 - 作者：Aron Kazaj
 - 发表日期：2026-12-15
@@ -5328,7 +6483,7 @@ Explains why the December 2026 Bitcoin sell-off reflected a dated risk with know
 
 ---
 
-## 388. [Distributed Computing Column 92: Distributed Protocols on Shared Channels: From Group-Testing Games to Stable Communication](<https://doi.org/10.1145/3874562.3874567>)
+## 472. [Distributed Computing Column 92: Distributed Protocols on Shared Channels: From Group-Testing Games to Stable Communication](<https://doi.org/10.1145/3874562.3874567>)
 
 - 作者：Jukka Suomela
 - 发表日期：2026-12-15
@@ -5342,7 +6497,7 @@ Hi everyone! This summer, I had the great pleasure of taking part in SIROCCO 202
 
 ---
 
-## 389. [Mining with Quantum Computers](<https://doi.org/10.5281/zenodo.25254798>)
+## 473. [Mining with Quantum Computers](<https://doi.org/10.5281/zenodo.25254798>)
 
 - 作者：Ryan Steubs
 - 发表日期：2026-12-15
@@ -5356,7 +6511,7 @@ We design a proof-of-quantum-work protocol for mining with quantum computers in 
 
 ---
 
-## 390. [YANGI ÖZBEKISTONDA KONSTITUTSIONALIZMNING RIVOJLANIŞI: KONSTITUTSIYAVIY QADRIYATLAR, HUQUQIY DAVLATÇILIK VA DEMOKRATIK ISLOHOTLAR](<https://doi.org/10.5281/zenodo.25237537>)
+## 474. [YANGI ÖZBEKISTONDA KONSTITUTSIONALIZMNING RIVOJLANIŞI: KONSTITUTSIYAVIY QADRIYATLAR, HUQUQIY DAVLATÇILIK VA DEMOKRATIK ISLOHOTLAR](<https://doi.org/10.5281/zenodo.25237537>)
 
 - 作者：Turğunov M
 - 发表日期：2026-12-15
@@ -5370,7 +6525,7 @@ OpenAlex 暂未提供摘要。
 
 ---
 
-## 391. [The impact of Web 2.0 tools on academic achievement: a meta-analysis study](<https://doi.org/10.1057/s41599-026-09875-1>)
+## 475. [The impact of Web 2.0 tools on academic achievement: a meta-analysis study](<https://doi.org/10.1057/s41599-026-09875-1>)
 
 - 作者：Erkan Hasan Atalmış; Melehat Gezer; Mustafa İlhan; Sungur Gürel
 - 发表日期：2026-12-15
@@ -5384,7 +6539,7 @@ Whether Web 2.0 tools enhance students’ academic achievement remains a subject
 
 ---
 
-## 392. [Explainable and Responsible AI for Financial Crime Detection: An Integrated Framework for Risk Management and Transparency in U.S. Banking](<https://doi.org/10.65496/jssme.2026.171>)
+## 476. [Explainable and Responsible AI for Financial Crime Detection: An Integrated Framework for Risk Management and Transparency in U.S. Banking](<https://doi.org/10.65496/jssme.2026.171>)
 
 - 作者：MD DELUAR HOSSEN
 - 发表日期：2026-12-15
@@ -5398,7 +6553,7 @@ Artificial intelligence (AI) is increasingly used by U.S. banks to detect fraud,
 
 ---
 
-## 393. [Strange Loops in Qwen: measurements, 5 November 2026 edition](<https://doi.org/10.5281/zenodo.23989887>)
+## 477. [Strange Loops in Qwen: measurements, 5 November 2026 edition](<https://doi.org/10.5281/zenodo.23989887>)
 
 - 作者：Wiktor Tomasik
 - 发表日期：2026-12-15
@@ -5411,7 +6566,7 @@ Results from series of experiments where llm models read its own internal activi
 
 ---
 
-## 394. [Du financement des startups à l'ICO : cadre général et évolution](<https://doi.org/10.83817/rfreg.v7i12.3173>)
+## 478. [Du financement des startups à l'ICO : cadre général et évolution](<https://doi.org/10.83817/rfreg.v7i12.3173>)
 
 - 作者：Anass KABBADJ; Malika Souaf; Youssef EL WAZANI
 - 发表日期：2026-12-15
@@ -5425,7 +6580,7 @@ Les startups ont du mal à se financer. Elles n'ont ni garanties, ni historique,
 
 ---
 
-## 395. [ЗАХИСТ ПРАВА ВЛАСНОСТІ НА ВІРТУАЛЬНІ АКТИВИ: ДОСВІД ЄВРОПЕЙСЬКОГО СОЮЗУ](<https://doi.org/10.33244/2617-4154-4(25)-2026-319-329>)
+## 479. [ЗАХИСТ ПРАВА ВЛАСНОСТІ НА ВІРТУАЛЬНІ АКТИВИ: ДОСВІД ЄВРОПЕЙСЬКОГО СОЮЗУ](<https://doi.org/10.33244/2617-4154-4(25)-2026-319-329>)
 
 - 作者：В. Г. Савенкова; V.I. Lehenko
 - 发表日期：2026-12-15
@@ -5439,7 +6594,7 @@ Les startups ont du mal à se financer. Elles n'ont ni garanties, ni historique,
 
 ---
 
-## 396. [CRIPTOATIVOS E A PROTEÇÃO DA LEGÍTIMA](<https://periodicos.unifev.edu.br/linhasjuridicas/article/view/1980>)
+## 480. [CRIPTOATIVOS E A PROTEÇÃO DA LEGÍTIMA](<https://periodicos.unifev.edu.br/linhasjuridicas/article/view/1980>)
 
 - 作者：Othavio Andrade Furini; Wilson Francisco Domingues
 - 发表日期：2026-12-15
@@ -5452,7 +6607,7 @@ Após a criação do bitcoin, em 2009, é evidente que, ano após ano, a adoçã
 
 ---
 
-## 397. [The Owner's Path: Six Levels of Business Ownership, Five Forms of Lasting Ownership, and One Record That Carries Them](<https://doi.org/10.5281/zenodo.25261637>)
+## 481. [The Owner's Path: Six Levels of Business Ownership, Five Forms of Lasting Ownership, and One Record That Carries Them](<https://doi.org/10.5281/zenodo.25261637>)
 
 - 作者：Zephron Zephyroff
 - 发表日期：2026-12-15
@@ -5466,7 +6621,7 @@ This white paper sets out The Owner's Path, a model of ownership in two arcs. Th
 
 ---
 
-## 398. [The Liquidity Bottleneck in Always-On Markets](<https://doi.org/10.5281/zenodo.25276498>)
+## 482. [The Liquidity Bottleneck in Always-On Markets](<https://doi.org/10.5281/zenodo.25276498>)
 
 - 作者：Nikola Stojanow
 - 发表日期：2026-12-15
@@ -5480,7 +6635,7 @@ Bitcoin trades every hour of every day, yet in 2025 its weekday trading-volume p
 
 ---
 
-## 399. [Deep Reinforcement Learning Versus Classical Benchmarks in Cryptocurrency-Inclusive Portfolios: A Systematic Review and Meta-Analysis](<https://doi.org/10.20944/preprints202612.1550.v1>)
+## 483. [Deep Reinforcement Learning Versus Classical Benchmarks in Cryptocurrency-Inclusive Portfolios: A Systematic Review and Meta-Analysis](<https://doi.org/10.20944/preprints202612.1550.v1>)
 
 - 作者：I Gede Christian Adiputra; Brodjol Sutijo Suprih Ulama; Febriliyan Samopa
 - 发表日期：2026-12-15
@@ -5493,7 +6648,7 @@ Deep reinforcement learning (DRL) is widely used to build portfolio management s
 
 ---
 
-## 400. [A Blockchain-Based Confidentiality-Preserving Electronic Voting System, with Negligible-Knowledge Verification](<https://arxiv.org/abs/2612.24681>)
+## 484. [A Blockchain-Based Confidentiality-Preserving Electronic Voting System, with Negligible-Knowledge Verification](<https://arxiv.org/abs/2612.24681>)
 
 - 作者：Brian Yim Tam; Talgar Bayan; Richard Banach
 - 发表日期：2026-12-15
@@ -5507,7 +6662,7 @@ Electronic voting systems face critical security challenges, including ballot pr
 
 ---
 
-## 401. [Explainable AI (XAI) Sentiment Analysis of Community Tweet Data on Twitter Social Media](<https://doi.org/10.37385/jaets.v8i1.10975>)
+## 485. [Explainable AI (XAI) Sentiment Analysis of Community Tweet Data on Twitter Social Media](<https://doi.org/10.37385/jaets.v8i1.10975>)
 
 - 作者：Arif Ridho Lubis; Yulia Fatmi; Deden Witarsyah
 - 发表日期：2026-12-15
@@ -5521,7 +6676,7 @@ Social media is used as a means of communication by individuals or groups, and t
 
 ---
 
-## 402. [Same lattice constants, different bilayer: chemical and physical pressure in La$\_2Ln$Ni$\_2$O$\_7$ films](<https://arxiv.org/abs/2612.24783>)
+## 486. [Same lattice constants, different bilayer: chemical and physical pressure in La$\_2Ln$Ni$\_2$O$\_7$ films](<https://arxiv.org/abs/2612.24783>)
 
 - 作者：Po-Shen Hsin
 - 发表日期：2026-12-15
@@ -5535,7 +6690,7 @@ Bilayer nickelates under pressure, strain and substitution are compared through 
 
 ---
 
-## 403. [Revisiting Optimal Selfish Mining: Revenue Bounds and Optimal Stationary Policies](<https://arxiv.org/abs/2612.24760>)
+## 487. [Revisiting Optimal Selfish Mining: Revenue Bounds and Optimal Stationary Policies](<https://arxiv.org/abs/2612.24760>)
 
 - 作者：Suhyeon Lee
 - 发表日期：2026-12-15
@@ -5549,7 +6704,7 @@ Selfish mining showed that Bitcoin's proof-of-work protocol is not incentive-com
 
 ---
 
-## 404. [Six Fields, One Structure: Outcomes Predicted Before the Run and Confirmed by Each Field's Own Benchmark](<https://doi.org/10.5281/zenodo.25235764>)
+## 488. [Six Fields, One Structure: Outcomes Predicted Before the Run and Confirmed by Each Field's Own Benchmark](<https://doi.org/10.5281/zenodo.25235764>)
 
 - 作者：R. A Elu
 - 发表日期：2026-12-15
@@ -5563,7 +6718,7 @@ In six fields (AI agents, time series, code, quantum amplitude estimation, law d
 
 ---
 
-## 405. [Measuring AI Abilities to Conceal and Detect Off Task Actions](<https://arxiv.org/abs/2612.25063>)
+## 489. [Measuring AI Abilities to Conceal and Detect Off Task Actions](<https://arxiv.org/abs/2612.25063>)
 
 - 作者：Neev Parikh; Bruce W. Lee; Thomas Broadley; Kei Nishimura-Gasparian; Reilly Haskins; Thomas Kwa; Megan Kinniment; Seraphina Nix; Hjalmar Wijk; Lawrence Chan; Rif A. Saurous; Elizabeth Barnes
 - 发表日期：2026-12-15
@@ -5577,7 +6732,7 @@ In this work, we evaluate 13 models as agents and 27 as monitors across 491 pair
 
 ---
 
-## 406. [Investigasi Forensik Aliran Dana Kripto pada Simulasi Ransomware-as-a-Service (RaaS) Menggunakan Metodologi NIST SP 800-86](<https://doi.org/10.56211/sudo.v5i4.2147>)
+## 490. [Investigasi Forensik Aliran Dana Kripto pada Simulasi Ransomware-as-a-Service (RaaS) Menggunakan Metodologi NIST SP 800-86](<https://doi.org/10.56211/sudo.v5i4.2147>)
 
 - 作者：Yandi Sulistiandi; Harjono Harjono; Ermadi Satriya Wijaya; Sigit Sugiyanto
 - 发表日期：2026-12-15
@@ -5591,7 +6746,7 @@ Ransomware-as-a-Service (RaaS) telah berkembang menjadi ekosistem kejahatan sibe
 
 ---
 
-## 407. [Programmable Institutions Without Sovereignty: A Governance-Analytic Framework and the BIG PAPA BLOCKCHAIN Lens for Ethereum Smart Contracts / Programabilne institucije bez suvereniteta: Analitički okvir upravljanja i leća BIG PAPA BLOCKCHAIN za pametne ugovore na Ethereumu](<https://sophos.ff.unsa.ba/index.php/e_sophos/article/view/141>)
+## 491. [Programmable Institutions Without Sovereignty: A Governance-Analytic Framework and the BIG PAPA BLOCKCHAIN Lens for Ethereum Smart Contracts / Programabilne institucije bez suvereniteta: Analitički okvir upravljanja i leća BIG PAPA BLOCKCHAIN za pametne ugovore na Ethereumu](<https://sophos.ff.unsa.ba/index.php/e_sophos/article/view/141>)
 
 - 作者：Srđan Babić
 - 发表日期：2026-12-15
@@ -5604,7 +6759,7 @@ Blockchain smart contracts - self-executing programs deployed on decentralised l
 
 ---
 
-## 408. [Elliott Wave Theory in Decentralised Finance: A Public-Law Framework for On-Chain Market Analytics, Regulatory Accountability, and Automated Crypto-Asset Signals](<https://doi.org/10.4467/24497800rap.26.040.24373>)
+## 492. [Elliott Wave Theory in Decentralised Finance: A Public-Law Framework for On-Chain Market Analytics, Regulatory Accountability, and Automated Crypto-Asset Signals](<https://doi.org/10.4467/24497800rap.26.040.24373>)
 
 - 作者：Patryk Chmielarz
 - 发表日期：2026-12-15
@@ -5618,7 +6773,7 @@ This article examines the legal significance of Elliott-Wave-based and comparabl
 
 ---
 
-## 409. [Digital legacy of personal data](<https://dk.um.si/IzpisGradiva.php?id=99108>)
+## 493. [Digital legacy of personal data](<https://dk.um.si/IzpisGradiva.php?id=99108>)
 
 - 作者：Bor Božičnik
 - 发表日期：2026-12-15
@@ -5631,9 +6786,9 @@ Digitalna zapuščina predstavlja skupek digitalnih podatkov, računov in vsebin
 
 ---
 
-## 410. [Concaretti: A Policy-Mediated Multi-Agent Orchestration Architecture with Declarative Execution Authority](<https://ujet.uniabuja.edu.ng/index.php/ujet/article/view/237>)
+## 494. [Concaretti: A Policy-Mediated Multi-Agent Orchestration Architecture with Declarative Execution Authority](<https://ujet.uniabuja.edu.ng/index.php/ujet/article/view/237>)
 
-- 作者：Florence O. ELE; Shalom Ebere CHIDI-AZUWIKE; Azubuike Izuchukwu ERIKE; Chinomso Daniel Okoronkwo; Azogini CHUKWUDEBE; Charles O. IKERIONWU; Abraham OVWONURI; Francisca NWOKOMA
+- 作者：Florence O. ELE; Shalom Ebere CHIDI-AZUWIKE; Azubuike I. Erike; Chinomso Daniel Okoronkwo; Azogini CHUKWUDEBE; Charles O. IKERIONWU; Abraham OVWONURI; Francisca NWOKOMA
 - 发表日期：2026-12-15
 - 引用次数：0
 - [打开 PDF](<https://ujet.uniabuja.edu.ng/index.php/ujet/article/download/237/203>)
@@ -5644,7 +6799,7 @@ Agentic AI systems no longer only answer questions. They plan, call tools and ac
 
 ---
 
-## 411. [The Epistemology of Algorithmic Resilience: Rethinking Financial Supervision in the Age of Artificial Intelligence](<https://doi.org/10.4467/24497800rap.26.034.24367>)
+## 495. [The Epistemology of Algorithmic Resilience: Rethinking Financial Supervision in the Age of Artificial Intelligence](<https://doi.org/10.4467/24497800rap.26.034.24367>)
 
 - 作者：Jolanta Cichosz
 - 发表日期：2026-12-15
@@ -5658,7 +6813,7 @@ The increasingly rapid integration of artificial intelligence (AI) into the glob
 
 ---
 
-## 412. [A Leakage-Aware Evaluation of Static Code Features for Explainable Rug Pull Detection in Ethereum Tokens](<https://doi.org/10.66053/voice.v4i4.1445>)
+## 496. [A Leakage-Aware Evaluation of Static Code Features for Explainable Rug Pull Detection in Ethereum Tokens](<https://doi.org/10.66053/voice.v4i4.1445>)
 
 - 作者：Faza Aulia Fadjri; Nur Cahyo Hendro Wibowo; Maya Rini Handayani; Khothibul Umam
 - 发表日期：2026-12-15
@@ -5672,7 +6827,7 @@ Purpose – We evaluate how well verified source code, public once a token is de
 
 ---
 
-## 413. [Pemulihan Aset Kripto Tanpa Putusan Pemidanaan: Pengamanan dan Penggunaan Informasi Lintas Yurisdiksi](<https://doi.org/10.59593/amlcft.2026.v4i3.300>)
+## 497. [Pemulihan Aset Kripto Tanpa Putusan Pemidanaan: Pengamanan dan Penggunaan Informasi Lintas Yurisdiksi](<https://doi.org/10.59593/amlcft.2026.v4i3.300>)
 
 - 作者：Khalisa Danish; Surya Anom; Afandi Sitamala
 - 发表日期：2026-12-15
@@ -5686,1207 +6841,44 @@ Pemulihan aset kripto lintas yurisdiksi dapat terhambat ketika jalur perampasan 
 
 ---
 
-## 414. [Meme money, real people: Decoding the crypto memecoin crowd](<http://hdl.handle.net/11531/118735>)
+## 498. [Digital Financial Behavior of Generation Z: Social Motives and Economic Considerations in Investment Decision-Making](<https://doi.org/10.66784/joss.v2i1.67>)
 
-- 作者：Stefano Balietti; Can Çelebi; Luca Pennella; David Tercero‐Lucas
-- 发表日期：2026-12-14
-- 引用次数：3
-- DOI：https://doi.org/10.1016/j.irfa.2026.105561
-- [打开 PDF](<https://repositorio.comillas.edu/bitstreams/2e5409a7-bb41-4572-9dc4-f987adb2f4d6/download>)
-
-**摘要：**
-
-OpenAlex 暂未提供摘要。
-
----
-
-## 415. [Applications of Probability Density Functions to Futuristic Business Administration: Stochastic Decision Architectures, Generative Density Estimation, and Autonomous Enterprise Control](<https://doi.org/10.5281/zenodo.25199687>)
-
-- 作者：Ismail A Mageed
-- 发表日期：2026-12-14
-- 引用次数：3
-- DOI：https://doi.org/10.5281/zenodo.25199687
-- [打开 PDF](<https://zenodo.org/records/25199688/files/Applications%20of%20Probability%20Density%20Functions%20to%20Futuristic%20Business%20Administration-Stochastic%20Decision%20Architectures,%20Generative%20Density%20Estimation,%20and%20Autonomous%20Enterprise%20Control.pdf>)
-
-**摘要：**
-
-The process of evolution of enterprise management leads to its structural transformation and development from deterministic planning towards probabilistic decision architectures. In particular, the basis of this process from mathematical point of view is the use of the probability density function (PDF). The latter represents the distribution of uncertainties in the operational, financial, consumer, and organizational state spaces. While the scalar expectations and parametric Gaussian assumption was suitable for traditional business management, it becomes inapplicable for the organization management in the era of autonomous supply chains, algorithmic pricing, real-time treasury operations and hybrid human-AI workflows that are characterized by non-stationary, multimodality, heavy tails, and cross-domain tail dependence. This paper presents the comprehensive theoretical and applied synthesis of the use of the probability density functions in the futuristic business administration. At first, the theoretical fundamentals of the continuous density modeling are presented based on measures, integral transforms, copula-based multivariate coupling and Fokker–Planck partial differential equations describing evolution of density in time. Secondly, domain-specific applications of the presented theoretical framework are examined, covering the areas of autonomous supply chain resilience, algorithmic revenue management, enterprise risk capital allocation and talent dynamics. Thirdly, mathematical insights related to the tail-risk coherence, distributionally robust optimization over Wasserstein ambiguity sets and deep generative density estimation with help of normalizing flows and diffusion models are provided. Finally, critical mathematical problems that need to be solved are presented along with the futuristic research agenda including application of quantum amplitude estimation, physics-informed neural density operators and neuro-symbolic enterprise governance.
-
----
-
-## 416. [Mathematical Discourse Analysis of the Syriac Language: Algebraic Morphology, Information-Theoretic Prosody, and Computational Graph Topologies](<https://doi.org/10.5281/zenodo.25211194>)
-
-- 作者：Ismail A Mageed
-- 发表日期：2026-12-14
-- 引用次数：2
-- DOI：https://doi.org/10.5281/zenodo.25211194
-- [打开 PDF](<https://zenodo.org/records/25211195/files/Applications%20of%20Probability%20Density%20Functions%20to%20Futuristic%20Business%20Administration-Stochastic%20Decision%20Architectures,%20Generative%20Density%20Estimation,%20and%20Autonomous%20Enterprise%20Control.pdf>)
-
-**摘要：**
-
-Classical Syriac (Leššānā Suryāyā), which was an Eastern Aramaic dialect, served as a literary, liturgical, and scientific lingua franca of Mesopotamia and the Levant during the period from the 3rd to the 13th centuries CE. This language has a very peculiar linguistic structure. Traditional philological research in Syriac linguistics has always been devoted to the comparative-historical grammar, textual criticism and patristic hermeneutics. At the same time, the structural symmetries of the consonantal roots, diacritical systems of vocalization, as well as syllabic-isosyllabic meters make this language very suitable for formal mathematical analysis. In this paper, the interdisciplinarity between abstract algebra, Shannon information theory, formal language theory, and spectral graph theory will be established. As a result, the discourse generation mechanisms in Syriac can be formalized. First, the 22 letters of the Syriac Abjad can be interpreted as an algebraic ring with isopsephic (gematric) valuation and a basis for combinatorial acrostics. Secondly, it will be shown that triliteral and quadrilateral roots exist in the framework of the morphological non-concatenative lattice which can be reduced to two-tape finite state transducers. Moreover, it will be shown that the change from the consonantal skeleton to Eastern (Maḏnḥāyā) and Western (Maʿrbāyā) vocalization systems implies the reduction of conditional Shannon entropy. Finally, the poetic discourse of classical Syriac, as can be seen in the mēmrē and madrāšē of Ephrem the Syrian and Jacob of Serugh, will be analyzed with respect to its rigid syllabic periodicity and parallelism of members by using Fourier spectral and graph theory techniques. In conclusion, the formalization of the language of classical Syriac with quantitative corpus modeling and visualization of its structural features can bring new tools to computational Syriac studies and digital humanities.
-
----
-
-## 417. [On Bitcoin, big coins move faster, but the gap has narrowed (v1.1)](<https://doi.org/10.5281/zenodo.25199824>)
-
-- 作者：The Economic Node
-- 发表日期：2026-12-14
-- 引用次数：1
-- DOI：https://doi.org/10.5281/zenodo.25199824
-
-**摘要：**
-
-Study 9, version 1.1. Does turnover (bitcoin spent per year relative to average stock) rise with output size on Bitcoin, and did the size-turnover relationship change across 2014–19, 2020–22 and 2023–25? Over 2014–2025, bitcoin in coins of 100 BTC or more was spent 39 times as often, for the amount held, as in 1,000–10,000-sat coins (incl. own-wallet transfers). Drawn as one line through all eight sizes, the gap fell from about 54 times in 2014–19 to 6.5 in 2023–25. What this evidence cannot tell us: This is about coins, not people: turnover counts coin movement, including transfers between one owner's own wallets and change, and the chain doesn't show who holds what. Turnover is bitcoin spent per year relative to average stock, not how often any coin moves. Bootstrap intervals describe sensitivity to particular months, not population sampling uncertainty; the periods are historical stretches, not independent samples. Stock of coins created at 10,000 BTC or more is known only within bounds, so H3 is decided by the most favourable bound. 2026 runs to December 8 and is a descriptive check, not proof of a permanent change. Bands are in sats; their dollar value rose about 200-fold between 2014 and 2025. Outputs under 1,000 sats are excluded by a rule set in advance; second-layer payments don't appear. Full study, data, code, frozen protocol with its timestamp proof, and reviews: https://theeconomicnode.com/research/big-bitcoin-coins-move-faster-but-the-gap-has-narrowed/
-
----
-
-## 418. [Decentralized coordination and Physics-based accountability of Grid forming inverters through AI-agent representations](<https://arxiv.org/abs/2612.22353>)
-
-- 作者：Dan Mitrea; Tudor Cioara; Liana Toderean
-- 发表日期：2026-12-14
-- 引用次数：0
-- DOI：https://doi.org/10.2139/ssrn.7524423
-- [打开 PDF](<https://arxiv.org/pdf/2612.22353>)
-
-**摘要：**
-
-OpenAlex 暂未提供摘要。
-
----
-
-## 419. [Unlocking Local Energy Transitions through Monetary Innovation](<https://aisel.aisnet.org/icis2026/sustenv/sustenv/7>)
-
-- 作者：Manuela Fortes Lorenzo; Eduardo Henrique Diniz
-- 发表日期：2026-12-14
-- 引用次数：0
-- [打开 PDF](<https://aisel.aisnet.org/context/icis2026/article/1060/viewcontent/2765_doc.pdf>)
-
-**摘要：**
-
-Photovoltaic Community Currencies (PVCCs) have emerged as a promising approach to simultaneously address energy poverty, financial exclusion, and the transition to renewable energy by linking decentralized solar energy generation to community-based digital currencies. However, research integrating these domains remains fragmented. This study addresses this gap through a systematic literature review following Okoli’s methodology. From 543 records identified in Web of Science, AIS eLibrary, and Scielo, 24 studies met the inclusion criteria and were analyzed using inductive thematic synthesis. The review proposes a socio-technical framework comprising four analytical elements—initial conditions, enabling ICTs, local community, and broader implications—and identifies six affordances for PVCC implementation: inclusive financial participation, behavioral engagement and energy literacy, sustainable community currency engagement, infrastructure accessibility, regulatory and policy stability, and energy justice. The framework advances digital sustainability research and provides a theoretical foundation for designing and evaluating PVCC initiatives in underserved communities.
-
----
-
-## 420. [Cryptocurrency and The Gaps in Islamic Economics: A Comparative Analysis of Scholarly Positions, Regulatory Approaches, and Implications for Bangladesh](<https://doi.org/10.47191/ijsshr/v9-i12-30>)
-
-- 作者：Md. Mamunor Rashid
-- 发表日期：2026-12-14
-- 引用次数：0
-- DOI：https://doi.org/10.47191/ijsshr/v9-i12-30
-- [打开 PDF](<https://ijsshr.in/v9i12/Doc/30.pdf>)
-
-**摘要：**
-
-There has been much discussion about the Islamic principles that contradict the use of cryptocurrency, including riba (interest), gharar (excessive uncertainty), and maysir (gambling or speculative wagering). There are differences in interpretation of financial issues that can lead to divergent financial decisions and policy making, particularly in Bangladesh. This study investigates the relationship between Islamic financial literacy, the perceived compatibility of crypto currencies with Sharia, the perceived risks of cryptocurrencies, awareness of regulations, and support for the need of a clearer regulatory policy. The method used was quantitative research design and the data investigated was 400 respondents analyzed with Statistical Package for Social Sciences (SPSS) version 27. Descriptive statistics, Pearson correlation analysis and multiple linear regression were used to explore the suggested linkages. The results of the correlation analysis revealed that there were positive correlation among the selected variables for Islamic financial literacy (r = .265, p < .01), perceived Shariah compatibility (r = .196, p < .01), cryptocurrency risk perception (r = .235, p < .01), and regulatory awareness (r = .332, p < .01). Overall, the regression model was statistically significant, F (4, 395) = 25.226, p < .001, accounting for 20.3% of the variance in the support for a clearer regulatory framework (R² = .203). The findings indicate that regulatory preferences are related to several aspects of respondents' knowledge and perception. Financial literacy, regulatory communication, consumer protection, and understanding Islamic economic principles are highlighted, among others, as being of importance.
-
----
-
-## 421. [The Evolution of Research on Success-Based Systems Development and IT Investment Assessment](<https://doi.org/10.5281/zenodo.25189457>)
-
-- 作者：Naohiko Hirano
-- 发表日期：2026-12-14
-- 引用次数：0
-- DOI：https://doi.org/10.5281/zenodo.25189456
-- [打开 PDF](<https://zenodo.org/records/25189457/files/Research_on_Success-Based_Systems_Development_and_IT_Investment_Assessment_English_Final%20(1).pdf>)
-
-**摘要：**
-
-This paper provides an overview of a body of research that began with software engineering and developed into IT investment assessment, success-based systems development, and organizational value assessment. It summarizes the background, problem awareness, development, and social significance of this research. The starting point was concern about development practices experienced at software development sites in the 1980s, including dependence on individual abilities and experience, multiple subcontracting layers, person-month-based pricing, and frequent project problems. From 1987 to 1990, software engineering was introduced into practical work; research continued from 1991, and research materials were prepared in 1994. Subsequently, while working on business planning and strategy at a user company, the need to explain the value of IT investments numerically in terms of outcomes became apparent. Research on IT investment assessment was therefore conducted from 1995 to 2001. In this process, the concept emerged of shifting from a development model centered on person-month calculations to a success-based model grounded in the outcomes and value delivered to customers. This shift required not only development processes and contracts but also assessment methods capable of capturing the effects of IT on overall corporate activities. To assess business processes and resource consumption that are difficult to capture through conventional financial statements alone, research was conducted on ABC, RCA, the value chain, and BSC, along with interdisciplinary examination of accounting, business administration, management engineering, and finance. In 2001, a business concept for success-based software development was presented. Its realization, however, required extensive research into processes, contracts, benefit measurement, quality, safety, risk management, human resources, and organizational arrangements. From 2001 to 2018, these issues were studied continuously, and in 2018 the theories, processes, contracts, systems construction technologies, assessment methods, and organizational theory needed to realize success-based systems development were systematized. In 2022, IT investment assessment was further integrated with the assessment of corporate activities and organizational management, extending the research to organizational value assessment, appropriate allocation of limited resources, improvement of human and organizational capabilities, and inter-organizational collaboration. The ultimate direction of this research is not merely to assess the economics of IT implementation, but to comprehensively assess how organizations create value in society and continue their activities while ensuring safety and continuity. Keywords: success-based systems development; IT investment assessment; software engineering; ontology engineering; management engineering; ABC; RCA; BSC; ABM; ABRP; HRM; organizational value assessment; quality engineering; system safety; risk management; BCP; inter-organizational collaboration 日本語要旨 本稿は、ソフトウェア工学を起点として、IT投資評価、成功報酬型システム開発、組織価値評価へと発展してきた一連の研究について、その背景、問題意識、研究の展開および社会的意義を総括するものである。研究の出発点には、1980年代のシステム開発現場で経験した、個人の能力や経験に依存する開発、多重請負、人月計算、頻発するトラブルなどへの問題意識があった。1987年から1990年にかけて実務にソフトウェア工学を導入し、1991年から研究を継続、1994年に研究資料を作成した。その後、ユーザー企業側で事業計画や戦略立案に携わるなかで、IT投資の価値を成果として数値で説明する必要性を認識し、1995年から2001年にかけてIT投資評価の研究を進めた。この研究過程で、人月計算を中心とする開発方式を、顧客にもたらす成果や価値に基づく成功報酬型へ転換する構想が形成された。この転換には、開発工程や契約だけでなく、ITが企業活動全体に及ぼす効果を把握する評価方法が必要であった。従来の財務諸表だけでは捉えにくい業務プロセスや資源消費を評価するため、ABC、RCA、バリューチェーン、BSCなどを研究し、会計学、経営学、経営工学、財務学などを横断して検討した。2001年には成功報酬型ソフトウェア開発事業の構想を発表したが、実現には工程、契約、効果測定、品質、安全性、リスク管理、人材および組織のあり方を含む広範な研究が必要であった。2001年から2018年にかけて、これらの課題を継続的に研究し、2018年に成功報酬型システム開発を実現するための理論、工程、契約、構築技術、評価方法および組織論を体系化した。さらに2022年には、IT投資評価を企業活動や組織運営の評価と統合し、組織価値の評価、有限資源の適切な配分、人と組織の能力向上、組織間連携へと研究の対象を拡張した。本研究の最終的な方向は、IT導入の経済性だけを評価するのではなく、組織が社会のなかでどのように価値を生み出し、安全性と継続性を確保しながら活動できるかを総合的に評価することにある。 キーワード: 成功報酬型システム開発、IT投資評価、ソフトウェア工学、オントロジー工学、経営工学、ABC、RCA、BSC、ABM、ABRP、HRM、組織価値評価、品質工学、システム安全性、リスク管理、BCP、組織間連携
-
----
-
-## 422. [Vizovcc — Crypto-funded virtual credit cards for ad spend, SaaS, and online payments](<https://doi.org/10.6084/m9.figshare.35313961>)
-
-- 作者：James Harry
-- 发表日期：2026-12-14
-- 引用次数：0
-- DOI：https://doi.org/10.6084/m9.figshare.35313961
-
-**摘要：**
-
-Vizovcc offers 233 virtual credit cards across Visa, Mastercard, American Express, Maestro, and UnionPay, funded from one balance topped up with Bitcoin, USDT (TRC-20 or Solana), TRX, or SOL. $10 issue fee included in the card price, $0.10 per payment, no monthly fee, 3-year validity, and 3D Secure included. Built for ad spend, SaaS, hosting, subscriptions, and online checkouts. Website: https://getvizovcc.com Contact: support@getvizovcc.com, +12494867622, 2905 39th Ave, New York, NY 11101, United States.
-
----
-
-## 423. [Summary of: MQCC® Higher-Level Meta Programming HLMP™: 21st Century Programming Paradigm for Quantum-Unified, Regulator-Safe Application of Non-novel (Exact) Conformity Science: BITCOIN™ BLOCKCHAIN™ FNFT™ Crypto](<https://doi.org/10.5281/zenodo.25167633>)
-
-- 作者：Anoop K. Bungay
-- 发表日期：2026-12-14
-- 引用次数：0
-- DOI：https://doi.org/10.5281/zenodo.25167633
-- [打开 PDF](<https://zenodo.org/records/25167634/files/Summary%20of%20MQCC%20Higher-Level%20Meta%20Programming%20HLMP%20-%20ISBN%20978-1-989758-54-0.pdf>)
-
-**摘要：**
-
-This record summarizes a textbook by Anoop Bungay, ebook edition March 18, 2024, presenting what he calls a higher-level meta-programming paradigm, under the HLMP™ mark. The book introduces the paradigm and a class of standards for it, which it narrates in what it calls functional, insurable form. It states that the paradigm is designed for chief executives and leaders, that its purpose is quality, command and control, and that its programming languages are easy to understand, use and deploy. It associates the paradigm's history with MQCC's quality management registrations from ISO 9001:2000 onward. A central section states that the class standards unify the resources of four foundational elements: the organization, the human, the computer and systems. Later sections set out the global need the author sees, why a standard of good quality matters in business and government, the origin of the work in finance from 2001 to 2006, its pan-industry and regulatory-integrated scope, its relationship to international organizations, and an integration hierarchy that the book describes as applicable in at least 119 countries, beginning with the Parliament of Canada. The book states what the paradigm is for and whom it serves. Read against the full table of contents, the book as a whole runs as follows. After the opening sections, about a sixth of the book records the history of disclosure of the MQCC tradename and trademark to leaders. The central part then presents higher-level meta-programming itself: a message headed "The Why", on why a standard of good quality matters in business and government and why governments established regulatory systems; international organizations; MQCC™ as a standard for solutions in professional, scientific and technical services, in the finance and insurance sector and its regulated institutions, for stock exchanges and securities issuers, and for private and public equity investors; and a section on nonconformity to laws and regulations. The technical sections that follow name, without disclosing their internals, the HLMP™ units of knowledge, the MQCC® UNIQML™ brand of programming language and its language framework, the CONFORMITYWARE™ brand of software, a twenty-first century scientific paradigm set against twentieth-century paradigms, and the CONJUNCTIVE™ brand of higher-level programming paradigm with its application programming interface and development toolkit. The book then gives sources of development resources, the leadership team and the steps to register for learning, education and training. The closing part of the book reproduces material found across the author's 2024 volumes: MQCC's global disclosure and public notice record, the MQCC™ universe of websites and resources, the history of MQCC™, the fields of study and programs of the MQCC® UNIMETAVERSITY™ brand of education services, and a partial list of the services offered under the Father of Commercialized Quantum Computing mark, followed by a disclaimer to the reader, third-party notices and a list of the author's other writings. This record is a summary only. The work it describes is a published textbook, identified by the ISBN given, and is not reproduced here. This summary is licensed under Creative Commons Attribution-NoDerivatives 4.0 International (CC BY-ND 4.0): it may be copied and redistributed unchanged, with credit to the author. The licence does not extend to the work described or to any trademark.
-
----
-
-## 424. [Ligand-blind ceilings and input-layer blind spots in integrin selectivity benchmarks](<https://doi.org/10.26434/chemrxiv.15013902/v1>)
-
-- 作者：Teng-Ruei Chen
-- 发表日期：2026-12-14
-- 引用次数：0
-- DOI：https://doi.org/10.26434/chemrxiv.15013902/v1
-- [打开 PDF](<https://chemrxiv.org/doi/pdf/10.26434/chemrxiv.15013902/v1>)
-
-**摘要：**
-
-For the task of ranking one ligand across six integrin subtypes, a ligand-only predictor has a C-index of exactly 0.500 by construction, while the best of all 720 fixed subtype orderings reaches 0.789 without ligand information. In the 34-ligand × 6-subtype IC50 matrix of Kapp et al. (2017), measured in one laboratory under one protocol, a fixed ordering reaches 1.000 on the vitronectin-binding subtypes αvβ3 and αvβ5, both engaged by cilengitide, because all 23 resolvable comparisons favour the same subtype. Concatenating the receptor chains creates a separate input limit: the α-chain construct length determines whether two RGD-site landmarks share a window, and the ligand interface of one complex in the released training data spans 769 positions, beyond the capacity of any 700-residue window. Both failures occur silently, so we report diagnostics for all 15 subtype pairs, give a subset-selection rule based on sample size and direction mixing, and specify a construct-length convention for placing both landmarks in one window.
-
----
-
-## 425. [Bitcoin as digital gold? Examining financial flights through mutually exciting jumps](<https://doi.org/10.1016/j.jbankfin.2026.107892>)
-
-- 作者：Baptiste Perez Riaza; Jean‐Yves Gnabo
-- 发表日期：2026-12-14
-- 引用次数：0
-- DOI：https://doi.org/10.1016/j.jbankfin.2026.107892
-
-**摘要：**
-
-OpenAlex 暂未提供摘要。
-
----
-
-## 426. [NEB: proof of work by training shares](<https://doi.org/10.5281/zenodo.25200890>)
-
-- 作者：Silas Eigen
-- 发表日期：2026-12-14
-- 引用次数：0
-- DOI：https://doi.org/10.5281/zenodo.25200890
-- [打开 PDF](<https://zenodo.org/records/25201219/files/NEB-whitepaper-1.2.0.pdf>)
-
-**摘要：**
-
-NEB is a proof-of-work cryptocurrency whose mining attempts are training steps of small neural networks that the chain owns. An attempt takes a nonce, derives 16 samples of a dataset fixed by the chain, runs one training step of a network with 4-bit weights in exact integer arithmetic, and hashes the digest of the resulting gradients. That hash is the ticket of the attempt: below the block target it makes a block, below a target 32 times easier it makes a share. The clipped gradients of the shares of a round are summed into one bounded update of the model, applied one block later. Every node rebuilds the model by replaying the shares listed in the blocks, so the model is a function of the chain, and a block is verified by re-execution, with no proof system. On a network of one hidden layer an attempt costs about 0.5 ms of one CPU core; in simulation that network reaches 96.0% test accuracy on MNIST, and 95.7% with the one-block delay of the protocol, and on the node software 10 pools reach 89.9% after 300 blocks, the accuracy of a single pool. The public test network trained two models on scientific data, transit signals of the Kepler mission and retinal scans, which the chain moved to convolutional networks at a block height; trained by independent miners, they reached 87.0% and 67.8% about 830 blocks later. The main network trains two convolutional networks from block 0, one on the Kepler signals and one on signals found in the light curves of the TESS mission. PDF export of docs/whitepaper.md from NEB 1.2.0, commit e800f38. SHA-256 of the source text: 14e624c0cff9421576bbabeb4280df849268550c03c1475a091a5526dddd856e. Code: https://github.com/SilasEigen/neb
-
----
-
-## 427. [Summary of: Teaching Dictionary™: A Risk Prevention Notice for Linguists, Lexicographers and Laypersons (You) in matters of Applied Non-Novel (exact) Conformity Science](<https://doi.org/10.5281/zenodo.25167609>)
-
-- 作者：Anoop K. Bungay
-- 发表日期：2026-12-14
-- 引用次数：0
-- DOI：https://doi.org/10.5281/zenodo.25167609
-- [打开 PDF](<https://zenodo.org/records/25167610/files/Summary%20of%20Teaching%20Dictionary%20-%20ISBN%20978-1-989758-43-4.pdf>)
-
-**摘要：**
-
-This record summarizes a short book by Anoop Bungay, dated April 4, 2022 in its original and headed "2022 MQCC® Public Notice to Laymen, Linguists and Lexicographers: Worldwide". Its subject is the difference between a generic, descriptive, public term and a non-generic, distinctive, private trademark, and what a dictionary should say when it includes a word that is also a trademark. The stated purpose is a risk prevention notice: to give dictionary publishers, linguists, lexicographers and their professional bodies a primary source so that they can avoid complaints or disputes arising from a misunderstanding of the nature and use of the terms concerned. The author states that the goods and services behind those terms have been in commerce since April 9, 2005, which the title page counts as seventeen years of use. The notice is followed by a public risk warning and a public notice, and then by schedules: Schedule 1 is a global corrective action notice with an opportunity for improvement; Schedule 2 covers trademark disambiguation and actual use in commerce and gives the expansion the author assigns to BITCOIN™; Schedule 3 gives the expansion he assigns to BLOCKCHAIN™; and Schedule A is headed PRESIDING HISTORY™. The original links to the published PDF deposited with Library and Archives Canada. This record is a summary only. The work it describes is a published textbook, identified by the ISBN given, and is not reproduced here. This summary is licensed under Creative Commons Attribution-NoDerivatives 4.0 International (CC BY-ND 4.0): it may be copied and redistributed unchanged, with credit to the author. The licence does not extend to the work described or to any trademark.
-
----
-
-## 428. [Economics of an Off-Grid 24/7 Solar Bitcoin Mining System in Cape Verde – Wirtschaftlichkeit eines netzunabhängigen 24/7-Solar-Mining-Systems auf Kap Verde](<https://doi.org/10.6084/m9.figshare.35314141>)
-
-- 作者：Alexander Przybylla
-- 发表日期：2026-12-14
-- 引用次数：0
-- DOI：https://doi.org/10.6084/m9.figshare.35314141
-
-**摘要：**
-
-This working paper assesses an off-grid system on Santiago, Cape Verde, that runs one Bitcoin miner (Canaan Avalon A15Pro, 221 TH/s, 3.71 kW) around the clock on solar power only. It combines the PVGIS-5 site profile (1,794 kWh/kWp per year at 20° south), a 15-minute dispatch simulation over ten synthetic weather years validated against PVGIS hourly data for 2005, and current component prices. With 32 kWp of PV, a 20 kW low-voltage hybrid inverter and 64 kWh of LFP storage, miner uptime reaches 98.1 % (97.5 % with real hourly data); outages concentrate in November to February. At a capital cost of EUR 17,175 and an average hashprice of USD 25/PH/day, annual revenue is EUR 1,701 and simple payback takes 10.1 years; a seven-year payback would require USD 36.1/PH/day. Storage is the main cost driver. Adding two used daytime miners for EUR 400 shortens payback to 9.0 years, and daytime-only operation with several miners to 7.3 years. The paper is bilingual (German/English) and includes sizing tables, hashprice sensitivity and a comparison of operating concepts. Deutsch: Untersucht wird ein netzunabhängiges System auf Kap Verde, das einen Bitcoin-Miner (Canaan Avalon A15Pro, 221 TH/s) rund um die Uhr ausschließlich mit Solarstrom betreibt. Mit 32 kWp PV, 20-kW-Hybridwechselrichter und 64 kWh LFP-Speicher erreicht der Miner 98,1 % Laufzeit. Bei 17.175 € Investition und 25 USD/PH/Tag amortisiert sich die Anlage nach 10,1 Jahren; zusätzliche Tag-Miner oder ein reiner Tagbetrieb verkürzen die Amortisation auf 7,3–9,0 Jahre.
-
----
-
-## 429. [Summary of: Brief Amicus Curiae Anoop K. Bungay to U.K. High Court of Justice, Business-Property Courts of England & Wales; Intellectual Property List, Re: Identity Issue: COPA, Dr. C. S. Wright, Satoshi Nakamoto](<https://doi.org/10.5281/zenodo.25167647>)
-
-- 作者：Anoop K. Bungay
-- 发表日期：2026-12-14
-- 引用次数：0
-- DOI：https://doi.org/10.5281/zenodo.25167647
-- [打开 PDF](<https://zenodo.org/records/25167648/files/Summary%20of%20Brief%20Amicus%20Curiae%20Anoop%20K.%20Bungay%20to%20U.K.%20High%20Court%20of%20Justice%20-%20ISBN%20978-1-989758-60-1.pdf>)
-
-**摘要：**
-
-This record summarizes a large book by Anoop Bungay, ebook edition April 16, 2024, that publishes papers he prepared as amicus curiae for the High Court of Justice, Business and Property Courts of England and Wales, Intellectual Property List, concerning what the title calls the identity issue. After a list of tables and illustrations and a reader's knowledge check, a background section asks who or what the name Satoshi Nakamoto refers to and whether it is a pseudonym or an anagram. The book then states the problem as four problems, each a case before the court: claim IL-2021-000019, brought by the Crypto Open Patent Alliance against Dr. C. S. Wright, for which the book sets out the claimant, the claim, the defendant and the defence with a summary; and three claims brought by Dr. Wright, numbered IL-2022-000035, IL-2022-000036 and IL-2022-000069, with their parties and representatives given in tables. A section titled "A Tale of Two Worlds of Different Grades of Trust" contrasts informal, self-stated recognition with formal, legal recognition. The book reproduces a message from the author to the presiding judge and correspondence of February 12, 2024 about the amicus query. This summary describes the contents of the book and does not state whether or how the court received the papers. Read against the full table of contents, the book as a whole runs as follows. After the message to the presiding judge the book refers to the court's judgment and states what the author calls the Bungay Truism in matters of patents and trademarks, presenting the registered trademark as a safety device. It then reproduces the BITCOIN.eco website of the OFFICIAL AUTHENTIC ORIGINAL OAO® brand: the BITCOIN ECOSYSTEM™ and BITMORTGAGE® brands from April 9, 2005; the position in governance, commerce and academia; the service the author describes as the authentic originating BITCOIN™ transformation utility token service; and the PEMX® brand. Further sections cover government, regulators and standards-setting bodies; the finance and insurance sector, its financial products and services and MQCC™ certified quality management-in-finance brands; and consumer programmes under the MQCC® BITCOIN BUYBACK™ and related brands. The closing part of the book reproduces material found across the author's 2024 volumes: MQCC's global disclosure and public notice record, the MQCC™ universe of websites and resources, the history of MQCC™, the fields of study and programs of the MQCC® UNIMETAVERSITY™ brand of education services, and a partial list of the services offered under the Father of Commercialized Quantum Computing mark, followed by a disclaimer to the reader, third-party notices and a list of the author's other writings. This record is a summary only. The work it describes is a published textbook, identified by the ISBN given, and is not reproduced here. This summary is licensed under Creative Commons Attribution-NoDerivatives 4.0 International (CC BY-ND 4.0): it may be copied and redistributed unchanged, with credit to the author. The licence does not extend to the work described or to any trademark.
-
----
-
-## 430. [Exact Closed-Walk Features for Large Transaction Graphs: Strongly Connected Component Pruning versus Randomised Diagonal Estimation](<https://doi.org/10.5281/zenodo.25185346>)
-
-- 作者：Daniel T. Ale; E. O. Ogunti; S. A. Oyetunji; A. A. Ponnle; K. B. Adedeji
-- 发表日期：2026-12-14
-- 引用次数：0
-- DOI：https://doi.org/10.5281/zenodo.25185346
-- [打开 PDF](<https://zenodo.org/records/25185347/files/exact-closed-walk-features-for-large-transaction-graphs-strongly-connected-component-pruning-versus--IJERTV15IS120681.pdf>)
-
-**摘要：**
-
-Closed-walk counts, the diagonal entries of powers of the adjacency matrix, are cheap cycle features for money-laundering detection, but a few very busy accounts make the matrix powers fill in, so the exact computation becomes slow and memory-hungry. This paper compares four ways of computing them on the four AMLworld benchmark graphs of up to 2.1 million accounts: exact computation on the whole graph, exact computation on the graph pruned to its strongly connected components, a stochastic diagonal estimator, and random colour probing. Pruning is exact, since a closed walk never leaves its component, and it removed 92 to 96 per cent of the accounts. For walks of length up to 12 on the largest graph it cut the time from 572 s to 0.28 s and the peak memory from 16.4 GB to 2.6 GB, with identical features. On the whole graph the estimators were slower than exact pruning and less accurate: the stochastic estimator reached a cycle-account AUC of at most 0.616 against 0.934, and the overcounts of colour probing cut the recall of cycle accounts at a 1% false-positive rate to at most 0.313 against 0.916. Membership of a component, a by-product of pruning, was itself a strong cycle feature, with an AUC of 0.949 to 0.975. Hourly refresh of the exact features took at most 32 ms on average on the pruned graph. Pruning therefore makes exact closed-walk features affordable at this scale.
-
----
-
-## 431. [Assessing marketing practices in online pharmacies: development and validation of a marketing mix evaluation tool](<https://doi.org/10.1080/20523211.2026.2776759>)
-
-- 作者：Áron Solt Horváth; Amir Reza Ashraf; Petra Putzer; Yam B. Limbu; András Tamás Fittler
-- 发表日期：2026-12-14
-- 引用次数：0
-- DOI：https://doi.org/10.1080/20523211.2026.2776759
-
-**摘要：**
-
-Background: The rapid expansion of the global internet pharmacy market has heightened concerns about marketing practices and their implications for patient safety, public health, business ethics, and regulatory oversight. However, no validated tool exists for systematically analyzing such marketing practices. Hence, this study aims to develop and validate a marketing mix evaluation tool, based on the 4Ps (Product, Price, Place, and Promotion) framework, for content analysis of online pharmacy websites. Methods: The evaluation tool was developed and validated through literature review, expert input, and a two-round internal pre-testing process. Content validity was assessed by seven independent experts who rated the relevance of each item to online pharmacy marketing, and was quantified using item-level (I-CVI) and scale-level (S-CVI/Ave) indices. Inter-rater reliability was assessed using 10 raters, grouped into five pairs, who independently evaluated five legitimate and five illegitimate high-ranking online medicine vendor websites identified through Google search result scraping. Pairwise agreement was measured and reported as observed percentage agreement and Cohen's Kappa coefficient. Results: Content validity testing of the revised draft yielded an S-CVI/Ave of 0.81. Inter-rater reliability showed a mean overall observed agreement of 76.3% and a mean overall Cohen's Kappa of 0.488, indicating moderate agreement. The final instrument comprised 32 items organised into four modules aligned with the marketing mix (4Ps) framework. Conclusions: The developed evaluation tool demonstrated satisfactory validity and moderate reliability, supporting its applicability to assessing the marketing mix practices of online pharmacies. This tool can assist regulators and public health authorities in systematically monitoring online pharmacy marketing practices and identifying potential risks to patient safety.
-
----
-
-## 432. [Modelling Cryptocurrency Investments in the Metaverse: A Pro Forma Analysis of Returns, Volatility, and Correlations](<https://doi.org/10.66889/indiastat-socio-economic-voice-003>)
-
-- 作者：Anubha Srivastava
-- 发表日期：2026-12-14
-- 引用次数：0
-- DOI：https://doi.org/10.66889/indiastat-socio-economic-voice-003
-- [打开 PDF](<https://www.indiastat.com/SOCIO_PDF/pledge-to-policy-election-manifesto-democratic-accountability/pledge-to-policy-election-manifesto-democratic.pdf>)
-
-**摘要：**
-
-This study examines cryptocurrency investments through a pro forma analysis of returns, volatility, and correlations. By utilizing historical data and statistical modeling, the research evaluates the risk-return dynamics of major cryptocurrencies and their interrelationships with traditional asset classes. The findings highlight the high volatility of cryptocurrencies, their potential for portfolio diversification, and the challenges in predicting price movements due to market fluctuations. The study provides valuable insights for investors, financial analysts, and policymakers by offering a structured framework for assessing cryptocurrency investments in a rapidly evolving financial landscape.
-
----
-
-## 433. [Demo 115 Bitcoin quantum exposure protocolsafeguard removal, competitive pressure and the attribution of AI harm](<https://doi.org/10.5281/zenodo.25207253>)
-
-- 作者：Petar Radanliev
-- 发表日期：2026-12-14
-- 引用次数：0
-- DOI：https://doi.org/10.5281/zenodo.25207253
-
-**摘要：**
-
-Pre-registered protocol for a mixed-methods secondary-data study testing three claims: (1) recorded AI harm is predominantly attributable to human design and deployment choices; (2) competitive pressure trades control for capability, observable through release practice, safeguard discourse and safeguard-relaxation controversies; (3) expert, public, media and scholarly discourse misattributes agency to AI rather than to designers and deployers. Hypotheses, falsification criteria, codebook variables, ensemble coding procedure, reliability thresholds and analysis plan are fixed in this protocol before any coding, querying or analysis. Deposited under embargo.
-
----
-
-## 434. [Blockchain-Driven Transparency in Digital Advertising: A Design Framework and a Machine-Learning Analysis of User Engagement](<https://doi.org/10.3390/electronics15245873>)
-
-- 作者：Noor H. S. Alani; Muhammad Rakib Hasan; Nurul I. Sarkar; Riaz Ullah Khan; Bita Farhadi
-- 发表日期：2026-12-14
-- 引用次数：0
-- DOI：https://doi.org/10.3390/electronics15245873
-- [打开 PDF](<https://www.mdpi.com/2079-9292/15/24/5873/pdf>)
-
-**摘要：**
-
-Opaque intermediation, ad fraud and weak user control over data undermine trust in digital advertising. Blockchains can create tamper-evident records of advertising events, but there is little evidence on how blockchain-related variables relate to user engagement. This study makes two linked contributions and keeps them explicitly separate. First, it specifies blockchain-driven transparency (BDT) as a design framework—hash-chained event ledgers, Merkle inclusion proofs, verification-conditioned smart-contract settlement, fee disclosure under EIP-1559, a composite transparency index, a cost break-even rule and a data-protection-by-design layer that keeps personal data off-chain. The framework is aligned with the GDPR and the Digital Services Act, and it is not tested as a whole. Second, it reports an empirical analysis of 10,000 sessions from a public ad-click dataset. A transaction-fee variable used in an earlier version was removed, because its values came from a separate Ethereum export and could not be linked to individual sessions; the empirical analysis therefore tests no blockchain variable. Optimised random forest (RF), XGBoost and support vector machine (SVM) models were compared with three baselines using Holm-adjusted paired McNemar and DeLong tests and repeated stratified cross-validation. Optimised XGBoost achieved the highest held-out accuracy (82.4%; 95% CI 81.0–83.7%; AUC 0.909) and outperformed the optimised RF (80.3%; adjusted McNemar p = 0.001), a result confirmed by cross-validation. Tuning did not significantly improve the RF over its default configuration, and the SVM (72.8%) performed close to logistic regression (72.3%). Age showed a moderate positive association with clicking (r = 0.46). All findings are correlational, and they do not show that blockchain transparency changes trust or behaviour.
-
----
-
-## 435. [How Long Encryption Lasts, and How Much of Today's Web Traffic Could Be Read Later: A Preregistered Survival Analysis and Exposure Estimate](<https://doi.org/10.5281/zenodo.25174084>)
-
-- 作者：Jak Potvin
-- 发表日期：2026-12-14
-- 引用次数：0
-- DOI：https://doi.org/10.5281/zenodo.25174083
-- [打开 PDF](<https://zenodo.org/records/25174084/files/how-long-encryption-lasts-v1.0.pdf>)
-
-**摘要：**
-
-Recorded encrypted traffic stays secret only as long as the cryptography that protected it stays unbroken. This preregistered study asks two questions. Part A: how long have deployed confidentiality primitives lasted from first standardisation to the first public practical break? From a fixed list of standards documents (SSL and TLS, SSH, IKE and IPsec, GSM to 5G, Wi-Fi, Bluetooth, OpenPGP and the US federal cipher standards), two coders working blind and a third reader built 67 units (a primitive at one parameter set); 17 had an executed public practical break by 12 December 2026, between 0.5 and 23.1 years after standardisation. Kaplan-Meier survival at 25 years was 0.63 (95% interval 0.46 to 0.76), so the plan's reading is inconclusive, with the interval close to the "most survived" boundary; without the seven export-grade units, most survived (0.73, 0.55 to 0.84), but that sensitivity reading does not hold under combined alternative codings. Part B: if HTTPS traffic to Cloudflare is recorded, how much of it could a quantum computer make readable while it is still sensitive? Cloudflare Radar measured 72.2% of human HTTPS requests using post-quantum key agreement in November 2026. Combined with the Global Risk Institute's 2025 expert survey, a request sent that month has an expected 19% chance of becoming readable within a 25-year confidentiality period under the plan's rule for the survey's printed values, and 23% using the full answer counts the survey prints in its appendix (an analysis added after review); for traffic sent in 2024 the figures are 60% and 70%. Keeping a month's exposure below 1% would need about 99% of its traffic protected. Exposure is higher for automated traffic and for traffic that must also be protected on the leg from Cloudflare to the customer's server, where 27.5% of servers were ready. Plan, code and tests were frozen by SHA-256 before any outcome data; a second analyst, given the plan, the inputs and the frozen code's conventions but not the code or any result, reproduced every number.
-
----
-
-## 436. [Publication Défensive et Matériel Open Source (CERN-OHL-S v2) : Stockage Métrique-Affine Carbone-Silice-Fer et Infrastructures Civiques Auditables](<https://doi.org/10.5281/zenodo.25196086>)
-
-- 作者：Xavier Pillet
-- 发表日期：2026-12-14
-- 引用次数：0
-- DOI：https://doi.org/10.5281/zenodo.25196086
-- [打开 PDF](<https://zenodo.org/records/25196087/files/Age_d_Or.pdf>)
-
-**摘要：**
-
-Titre : Publication Défensive et Matériel Open Source (CERN-OHL-S v2) : Stockage Métrique-Affine Carbone-Silice-Fer et Infrastructures Civiques Auditables (Déclaration d'antériorité / Prior Art) Title: Defensive Prior Art and Open-Source Hardware (CERN-OHL-S v2): Critical-Metal-Free Metric-Affine Carbon-Silica-Iron Storage and Auditable Civic Infrastructure (Defensive Publication / Prior Art)Résumé (FR) :Ce document, produit avec l'assistance de Gemini 4 Neon & Carbon avec Reflexion Élevée, est publié sous licence CERN-OHL-S v2. Il constitue une publication défensive volontaire (antériorité) et entre de ce fait dans l'état de la technique dès sa diffusion au sens des législations applicables : art. 54(2) CBE (Convention sur le brevet européen), art. L 611-11 CPI (Code de la propriété intellectuelle français), 35 U.S.C. §102(a) (loi américaine sur les brevets), Loi chinoise sur les brevets art. 22(5) (中华人民共和国专利法) et Loi japonaise sur les brevets art. 29(1) (特許法). Il divulgue 112 innovations techniques couvrant le stockage d'énergie sans métaux critiques par hétérostructures carbone-silice-fer (synthèses hors FJH, outillage d'atelier, métrologie ouverte, BMS résonant/discret, variantes biomédicales et logistique circulaire) et des infrastructures civiques auditables (TRNG bi-canal quartz/Barkhausen, vote air-gap FPGA libre, enregistreur probatoire multi-ancres et archivage optique FTO sur silice fondue). Chaque proposition est décrite de manière habilitante, classifiée selon les codes IPC et CPC, et accompagnée d'une preuve d'horodatage (RFC 3161 / FreeTSA). Abstract (EN): This document, produced with the assistance of Gemini 4 Neon & Carbon with High Thinking, is released under the CERN-OHL-S v2 licence. It is a voluntary defensive publication (prior art) and therefore enters the prior art upon release under the applicable patent statutes: EPC Art. 54(2) (European Patent Convention), French IPC Art. L 611-11 (French Intellectual Property Code), 35 U.S.C. §102(a) (United States Patent Act), Chinese Patent Law Art. 22(5) (中华人民共和国专利法), and Japanese Patent Act Art. 29(1) (特許法). It discloses 112 technical innovations covering critical-metal-free carbon-silica-iron energy storage heterostructures (non-FJH synthesis, workshop tooling, open metrology, resonant/discrete BMS, biomedical variants, and circular logistics) and auditable civic hardware (dual-channel quartz/Barkhausen TRNG, open-toolchain FPGA Majority Judgment voting, multi-anchor tamper-evident audio recording, and FTO fused-silica optical archiving). Every proposal is described in an enabling manner, classified with IPC and CPC codes, and accompanied by timestamp proof (RFC 3161 / FreeTSA). License: CERN-OHL-S v2 (CERN Open Hardware Licence Version 2 — Strongly Reciprocal)Timestamp (ISO 8601): 2026-12-14T13:59:13ZSHA-256 (Transport\_MAG.pdf): da334d771a5146f20206d484e9c0298e1babf4e0b42d3c35f2c99c0a677c3678Timestamp proof: RFC 3161 / DigiCert (stamp.tsr — Serial: 0xD6B444A9EFBE3E2F6ACDA306D5075A7D — Policy OID: 2.16.840.1.114412.7.1) Innovations & Classifications (112 items): 1. Critical-Metal-Free C-Chiral/SiO2/Fe3O4 Solid Cell — IPC H01G 11/36 ; CPC H01G 11/36 2. Dehydroxylated Biogenic Silica for Shear Trapping — IPC C01B 33/18 ; CPC C01B 33/18 3. Bio-Sourced Helical Carbon from Chiral CNC — IPC C01B 32/184 ; CPC C01B 32/184 4. Abundant-Material Aqueous Iron-Carbon Hybrid Cell — IPC H01M 4/36 ; CPC H01M 4/364 5. Multi-Element Doped C-SiO2-Fe3O4 Composite — IPC H01F 1/34 ; CPC H01F 1/344 6. Non-FJH Dual-Slope Catalytic Pyrolysis — IPC C01B 32/182 ; CPC C01B 32/182 7. Magneto-Electric Quenching Below 573 °C — IPC C21D 1/04 ; CPC C21D 1/04 8. Athermal Magneto-Mechanical Sol-Gel Synthesis — IPC B22F 3/02 ; CPC B22F 3/02 9. Open-Source RF Sputtering on Quartz — IPC C23C 14/35 ; CPC C23C 14/35 10. Prestressed Recycled Steel Modular Casing — IPC H01M 50/103 ; CPC H01M 50/103 11. Open Dual-Slope Magnetic Tube Furnace — IPC F27B 5/04 ; CPC F27B 5/04 12. Inspectable Optical Chiral-Quartz TRNG — IPC G06F 7/58 ; CPC G06F 7/588 13. Barkhausen-Noise Ferromagnetic Random Generator — IPC G06F 7/58 ; CPC G06F 7/582 14. Open-Toolchain FPGA Air-Gapped Voting Terminal — IPC G07C 13/00 ; CPC G07C 13/00 15. Multi-Anchor Physical-Timestamped Audio Recorder — IPC H04L 9/32 ; CPC H04L 9/3297 16. Magnetochiral Four-Point and Barkhausen Bench — IPC G01R 33/12 ; CPC G01R 33/12 17. Multi-Modal Frozen-Anholonomy QA Kit — IPC G01N 21/65 ; CPC G01N 21/65 18. Open-Source Raman Spectrometer and Polarimeter — IPC G01J 3/44 ; CPC G01J 3/44 19. Citizen SPI-Flash Audit Kit — IPC G06F 21/57 ; CPC G06F 21/572 20. Formally Verified AIS 31 FPGA Pipeline — IPC G06F 7/58 ; CPC G06F 7/58 21. Homomorphic Majority Judgment Tallying Engine — IPC H04L 9/00 ; CPC H04L 9/008 22. MAG Constitutive DoE Calibration Simulator — IPC G06F 30/20 ; CPC G06F 30/20 23. AGPLv3 Federated Cooperative Microgrid Platform — IPC H02J 3/32 ; CPC H02J 3/32 24. EIS-Controlled Resonant Bidirectional BMS — IPC H02J 7/00 ; CPC H02J 7/00712 25. Zero-Single-Source Discrete Fallback BMS — IPC H02M 3/158 ; CPC H02M 3/158 26. Hybrid Commit-Reveal Sortition Protocol — IPC H04L 9/08 ; CPC H04L 9/0869 27. Binary Optical Archiving on Fused Silica — IPC G11B 7/24 ; CPC G11B 7/24035 28. Four-Azimuth Archiving with Mechanical Analyzer — IPC G11B 7/007 ; CPC G11B 7/00736 29. Fast Open-Hardware AFM with Reconstruction — IPC G01Q 60/24 ; CPC G01Q 60/24 30. Lithium-Free Biocompatible Patch Micro-Cell — IPC A61N 1/378 ; CPC A61N 1/3787 31. Autonomous Physical-Timestamped Sensor Patch — IPC A61B 5/00 ; CPC A61B 5/0002 32. Phytolith-Silica/Fe3O4 Nanocarrier for Hyperthermia — IPC A61K 9/51 ; CPC A61K 9/5115 33. Multi-Anchor C2PA Audio Provenance Chaining — IPC H04L 9/32 ; CPC H04L 9/3247 34. Post-Quantum Threshold Anti-Seizure Encryption — IPC H04L 9/08 ; CPC H04L 9/085 35. Rosetta-Key Optical Bootstrap Ring — IPC G11B 20/12 ; CPC G11B 20/1217 36. Reproducible Build and Source-Location Workflow — IPC G06F 8/71 ; CPC G06F 8/71 37. Inert-Atmosphere Anhydrous Logistics Packaging — IPC B65D 81/26 ; CPC B65D 81/26 38. Circular Traceability of Abundant Precursors — IPC G06Q 10/08 ; CPC G06Q 10/083 39. Automated CPC Watch and Pre-Grant Observations — IPC G06Q 50/18 ; CPC G06Q 50/184 40. Automated Certification-Mark Compliance Engine — IPC G06Q 10/06 ; CPC G06Q 10/0639 41. Liquid Shear Exfoliation and Chiral Restacking — IPC C01B 32/19 ; CPC C01B 32/19 42. Biogas LPCVD Directly on Recycled Steel — IPC C23C 16/26 ; CPC C23C 16/26 43. Dehydrated Phyllosilicate or Sintered Borosilicate Dielectric — IPC C04B 35/16 ; CPC C04B 35/16 44. Dislocation Engineering in Cold-Worked Fe-Si — IPC C21D 8/12 ; CPC C21D 8/12 45. Anoxic Fe3O4 Synthesis from Iron Filings — IPC C01G 49/08 ; CPC C01G 49/08 46. Crosslinked Lignin-Cellulose Dry Polymer Separator — IPC H01G 11/52 ; CPC H01G 11/52 47. Kuramoto-MAG Coupled Oscillator Array (1-100 GHz) — IPC H03B 15/00 ; CPC H03B 15/00 48. Ambient Thermal and Magnetochiral Rectifier — IPC H10N 50/10 ; CPC H10N 50/10 49. Magnetic Spin-Coater and 0.05° Twist Stage — IPC B05C 11/08 ; CPC B05C 11/08 50. Nitrogen-Glovebox Heated Press with Recycled Dies — IPC B30B 15/34 ; CPC B30B 15/34 51. Ultra-Low Self-Discharge Differential Calorimeter — IPC G01K 17/00 ; CPC G01K 17/00 52. Open-Hardware 24-Bit 1 MHz EIS Potentiostat — IPC G01R 27/02 ; CPC G01R 27/02 53. Noise-Encrypted FPGA-to-OpenTitan SPI Bus — IPC G06F 21/60 ; CPC G06F 21/606 54. Risk-Limiting Audit for Majority Judgment — IPC G06Q 50/26 ; CPC G06Q 50/26 55. Distributed Anti-Injection Acoustic Recording — IPC G10L 25/51 ; CPC G10L 25/51 56. Adaptive SNR Physical-Anchor Failover Arbiter — IPC G04R 20/00 ; CPC G04R 20/00 57. Open Stepper-Plate Femtosecond Laser Writer — IPC G11B 7/135 ; CPC G11B 7/135 58. Deterministic AI-Free Quartz Optical Reader — IPC G02B 21/36 ; CPC G02B 21/367 59. Multi-License HDL Isolation Pipeline (OHL-S/W) — IPC G06F 30/327 ; CPC G06F 30/327 60. Triple-Anchor Defensive Prior-Art Orchestrator — IPC G06F 21/64 ; CPC G06F 21/64 61. BOM Resilience and Interface Emulation Engine — IPC G06Q 10/08 ; CPC G06Q 10/087 62. Low-Dissipation Weyl-Contraction Conductor — IPC H01B 1/04 ; CPC H01B 1/04 63. Shear-Tuned Quantum Capacitance Varactor — IPC H01G 7/06 ; CPC H01G 7/06 64. Spin-Torsion Magnetoelastic Stress Sensor — IPC G01L 1/12 ; CPC G01L 1/125 65. Room-Temperature Moire Ferroelectric Neuromorphic Cell — IPC G11C 11/22 ; CPC G11C 11/22 66. Cobalt-Free Mn-Zn/Mg-Fe Spinel Ferrite Yoke — IPC H01F 1/34 ; CPC H01F 1/346 67. Fluorine-Free Biogenic Silica Gel Electrolyte — IPC H01G 11/56 ; CPC H01G 11/56 68. Graduated Calendering of Chiral CNC Aerogels — IPC H01G 11/86 ; CPC H01G 11/86 69. Workshop Thermogravimetric Anhydrousness Assay — IPC G01N 5/04 ; CPC G01N 5/045 70. Firmware-Free Hardware Furnace Thermal Interlock — IPC F27D 19/00 ; CPC F27D 19/00 71. Open RF Impedance Matcher and Vacuum Reader — IPC H05H 1/46 ; CPC H05H 1/469 72. Pin-Compatible Discrete AFE Emulation Daughterboard — IPC H05K 1/14 ; CPC H05K 1/144 73. Analog Window-Comparator Optical Balance Watchdog — IPC H03K 5/24 ; CPC H03K 5/24 74. Single-Layer Transparent Anti-Implant Security Enclosure — IPC H05K 5/02 ; CPC H05K 5/0208 75. FPGA Hardware WORM Anti-Erasure Controller — IPC G06F 21/79 ; CPC G06F 21/79 76. Out-of-Band Anti-Stripping C2PA Provenance Receipt — IPC H04L 9/32 ; CPC H04L 9/3236 77. Self-Calibrating Four-Azimuth Sector Target — IPC G11B 7/09 ; CPC G11B 7/094 78. Spatial Triple-Redundant 3D Silica Interleaving — IPC G11B 20/18 ; CPC G11B 20/1833 79. Peierls-Barrier Arrhenius Thermal Aging Predictor — IPC G01R 31/392 ; CPC G01R 31/392 80. Multilingual Inverted-Claims Prior-Art Generator — IPC G06F 40/56 ; CPC G06F 40/56 81. Offline Multi-Anchor Timestamp Proof Verifier — IPC H04L 9/00 ; CPC H04L 9/50 82. Turbostratic-Carbon Iron-Air Redox Battery — IPC H01M 12/06 ; CPC H01M 12/06 83. Prestressed Turb
-
----
-
-## 437. [Mapping High-Risk Investment Research in Southeast Asia: Insights from a Bibliometric Review](<https://doi.org/10.32871/rmrj2614.02.08>)
-
-- 作者：Elvin P. Rosario
-- 发表日期：2026-12-14
-- 引用次数：0
-- DOI：https://doi.org/10.32871/rmrj2614.02.08
-- [打开 PDF](<https://rmrj.usjr.edu.ph/rmrj/index.php/RMRJ/article/download/3092/388>)
-
-**摘要：**
-
-Background: High-risk investments have gained prominence in Southeast Asia amid rapid financial digitalization, fintech expansion, and participation in speculative and technology-driven markets. However, research remains fragmented across countries, instruments, and thematic domains. Methods: This study conducted a bibliometric analysis of Scopus-indexed journal articles affiliated with institutions in the 11 ASEAN member states from 1990 to 2025. A validated search strategy covered high-risk investments, speculative finance, venture capital, cryptocurrencies, digital assets, and derivatives. Bibliometrix/Biblioshiny and VOSviewer were used to analyze publication trends, citation performance, collaboration networks, and thematic structures. Results: The analysis included 1,538 articles. Research output accelerated after 2021, with Malaysia emerging as the leading contributor, followed by Indonesia, Vietnam, Singapore, and Thailand. Thematic analysis revealed a shift from venture capital, banking risk, and corporate governance to blockchain, cryptocurrency, artificial intelligence, machine learning, decentralized finance, and digital transformation. Collaboration networks also demonstrated strong international integration, while blockchain-related themes emerged as a dominant framework shaping contemporary research across the broader region. Conclusion: High-risk investment research in Southeast Asia is a rapidly expanding interdisciplinary field increasingly shaped by financial innovation and digital transformation. Future research should strengthen investor protection, digital financial inclusion, risk assessment, sustainable investment, and cross-border regulatory research.
-
----
-
-## 438. [Summary of: BUNGAY Legal REASONABLE PERSON STANDARD Test Rule; 2001-2024+: 23+ Years of de jure-de facto Developed, Commercialized & Insured: Applied Conformity Science; BITCOIN™ BLOCKCHAIN™ Brand; Generic CRYPTO](<https://doi.org/10.5281/zenodo.25167650>)
-
-- 作者：Anoop K. Bungay
-- 发表日期：2026-12-14
-- 引用次数：0
-- DOI：https://doi.org/10.5281/zenodo.25167649
-- [打开 PDF](<https://zenodo.org/records/25167650/files/Summary%20of%20BUNGAY%20Legal%20REASONABLE%20PERSON%20STANDARD%20Test%20Rule%20-%20ISBN%20978-1-989758-61-8.pdf>)
-
-**摘要：**
-
-This record summarizes a very large textbook by Anoop Bungay, ebook edition April 17, 2024, addressed to the legal profession. It is organized in named sections, beginning with a home section, a section titled Ask Any Lawyer™ and a section on expertise. The opening asks what the legal reasonable person standard is in law, and states a rule the author names the Bungay Competence Rule. It refers to what member law societies of the International Conference of Legal Regulators expect of lawyers, and argues that it is reasonable for a lawyer to be required to seek expert knowledge. The book then states what it calls the BUNGAY Legal REASONABLE PERSON STANDARD and the test that goes with it, introduces the author, and carries a message to all trained, licensed, regulated and liability-insured legal professionals. Further sections describe a standard of learning, education and training for lawyers, and material for judges and lawyers; distinguish generic science and terminology from proprietary intellectual property; and record MQCC's outreach to regulators of the legal profession and to bar associations and law societies, including the American Bar Association, the District of Columbia Bar, an association of bar-related insurance companies and the Federation of Law Societies of Canada, whose Model Code of Professional Conduct is cited. Read against the full table of contents, the book as a whole runs as follows. The book is organized as named sections taken from the author's website for the legal profession. After the home section, Ask Any Lawyer™ and the standards for expertise in the United States (Daubert and Frye), the United Kingdom and Canada (R. v Mohan), there are sections on expert witness counsel; law society professional codes and skill requirements in the United States, the United Kingdom and Canada; president-to-president communication; disambiguation of concepts and terminology; legal principles and standards for preventing deception; MQCC de jure and de facto standards; and a long history of prosecution of intellectual property and other matters. Further sections cover standards, authoritative textbooks, finance sector services for lawyers, accreditation and quality assurance, history of disclosure, tools and the MASTERWALLET™ brand of service for lawyers, material for regulators, academics and accredited journalists, conformity to securities regulation in the United States and its international equivalents with a test the author names the BUNGAY TEST™, law society technology innovation, insurance sector regulators and regulatees, nonconformity to laws and regulations, fraud identification and prevention, intellectual property systems, fungible and non-fungible tokens, and the MQCC® UNIMETAVERSITY™ brand of education services, a section inviting readers to ask their regulator, and registration and contact sections. The closing part of the book reproduces material found across the author's 2024 volumes: MQCC's global disclosure and public notice record, the MQCC™ universe of websites and resources, the history of MQCC™, the fields of study and programs of the MQCC® UNIMETAVERSITY™ brand of education services, and a partial list of the services offered under the Father of Commercialized Quantum Computing mark, followed by a disclaimer to the reader, third-party notices and a list of the author's other writings. This record is a summary only. The work it describes is a published textbook, identified by the ISBN given, and is not reproduced here. This summary is licensed under Creative Commons Attribution-NoDerivatives 4.0 International (CC BY-ND 4.0): it may be copied and redistributed unchanged, with credit to the author. The licence does not extend to the work described or to any trademark.
-
----
-
-## 439. [Application of Adaptive Dual-Threshold Quantization in Secret Key Generation Schemes for Relay-based LoRa Networks in Indoor Environments](<https://doi.org/10.68129/jcsns.v1i2.147>)
-
-- 作者：Mahmud Luthfi; Faridatun Nadziroh; I Gede Puja Astawa
-- 发表日期：2026-12-14
-- 引用次数：0
-- DOI：https://doi.org/10.68129/jcsns.v1i2.147
-- [打开 PDF](<https://journals.pens.ac.id/jcsns/article/download/147/83>)
-
-**摘要：**
-
-This paper investigates an Adaptive Dual-Threshold Quantization (ADTQ) method for RSSI-based secret key generation in an indoor relay-based LoRa testbed. Indoor propagation conditions, including multipath fading, shadowing, and receiver-side measurement variations, can cause differences between channel observations and increase quantization disagreement. The experimental platform uses ESP32 Antares LR-ESP201 devices. We process RSSI measurements using a Discrete Cosine Transform (DCT) and inverse DCT (IDCT), followed by ADTQ, BCH-based information reconciliation, and SHA-256 hashing. The reported Pearson correlation coefficient increases from 0.9383 for the raw sequences to 0.9993 after DCT preprocessing. With α = 0.4, ADTQ discards approximately 18%–22% of samples classified as ambiguous. The manuscript reports an initial BER of 0.25% (approximately 10 mismatches among 4,000 compared bits) and a post-BCH BER and KDR of 0.00% for the evaluated legitimate sequences. A KGR of 31.5877 bit/s is also reported; however, its numerator and elapsed-time basis require confirmation from the experiment log before this value can be interpreted as the rate of final secret-key bits. Six reported NIST SP 800-22 test results have p-values above 0.01. These results provide preliminary evidence of measurement similarity, reconciliation performance, and statistical test outcomes under the tested laboratory conditions; they do not by themselves establish cryptographic security or resistance to all eavesdropping attacks.
-
----
-
-## 440. [AgroBlock: A Blockchain-IoT Framework with Novel 2PR Lightweight Consensus for Sustainable Sandalwood Agroforestry](<https://doi.org/10.3390/agriengineering8120540>)
-
-- 作者：Namrata Marium Chacko; V G Narendra; Mamatha Balachandra; T Manoj
-- 发表日期：2026-12-14
-- 引用次数：0
-- DOI：https://doi.org/10.3390/agriengineering8120540
-- [打开 PDF](<https://www.mdpi.com/2624-7402/8/12/540/pdf>)
-
-**摘要：**
-
-Sandalwood (Santalum album) agroforestry has long carried a high risk of theft, and supply-chain payments remain opaque to the smallholders who bear it. Existing consensus protocols suit neither the auditability nor the longevity this needs: Proof-of-Work is too energy-intensive for resource-constrained IoT devices, and Proof-of-Elapsed-Time depends on hardware unavailable in rural deployments. This paper presents AgroBlock, a blockchain-IoT framework for sandalwood cultivation, tree tokenisation and supply-chain traceability, and introduces Two-Phase Reputation (2PR), a lightweight consensus protocol for fog-layer deployment. 2PR forms its validator set by commit-reveal against a hash-derived target; under the fixed-reveal-set and independent uniform-target assumptions, we establish a discrete upper bound of approximately one half on the probability that a given node enters the initial validator set under the interval-selection rule, and analyse the liveness fallback separately. Across 246 randomised FoBSim runs against seven baselines, measured participation is 0.452±0.005 and holds within 0.438–0.455 for 5 to 100 nodes, with leader rotation no more concentrated than random selection. 2PR commits exactly one block per epoch against 1.93, 1.78 and 1.51 for Proof-of-Authority, Proof-of-Elapsed-Time and Delegated Proof-of-Stake, a 33.8–48.2% reduction in block-construction work. Per-transaction time falls from 0.70 s to 0.064 s as blocks grow from five to fifty, by which point 2PR is significantly faster than Proof-of-Elapsed-Time and Proof-of-Authority, with no statistically significant difference detected against the protocols that commit a single block. Nodes agree on a single leader when they elect from the same inputs and agree on when to promote a replacement, which excludes concurrent proposers but not equivocation by the leader itself; the protocol therefore bars nodes carrying a publicly verifiable equivocation proof, which, in the evaluated configurations at 25 nodes or more, reduced the opportunities to equivocate to about one per Byzantine node. Leader-failure recovery and message loss are evaluated separately. The Solidity contract is deployed and source-verified on Ethereum Sepolia, where tokenisation has constant marginal cost and the annual payout is independent of plantation size.
-
----
-
-## 441. [Summary of: Anoop Bungay, BlockChain, bitcoin, The UK, Royal Family, The Commonwealth, Current & Future World Leaders: Government, Commerce (Industry-Finance) & Academia; British Subjects, Citizens, Residents](<https://doi.org/10.5281/zenodo.25167600>)
-
-- 作者：Anoop K. Bungay
-- 发表日期：2026-12-14
-- 引用次数：0
-- DOI：https://doi.org/10.5281/zenodo.25167599
-- [打开 PDF](<https://zenodo.org/records/25167600/files/Summary%20of%20Anoop%20Bungay%20BlockChain%20bitcoin%20The%20UK%20Royal%20Family%20The%20Commonwealth%20C%20-%20ISBN%20978-1-989758-33-5.pdf>)
-
-**摘要：**
-
-This record summarizes a textbook by Anoop Bungay addressed to the United Kingdom and the Commonwealth: government, commerce and academia, and British subjects, citizens and residents. It opens with a notice to the Commonwealth and a statement of the minimum standards of competency and proficiency the author considers necessary in the subject. The preface states that the book is a traceable history of the author's disclosure of his originating principles to members of the Commonwealth. Chapter 2 covers August 14, 2001 to April 9, 2005. Chapter 3 concerns PrivateLender.org® and the need for standards and quality. Chapter 4 explains what continuous registration to ISO 9001, in its 2000, 2008 and 2015 editions, signifies. Chapter 5 traces standards from King John of England to the British Standards Institution and refers to the United Kingdom Government and Ministry of Defence. Chapter 6 runs from Magna Carta (1215) to PrivateLender.org (2005) and the BITMORTGAGE® brand of peer-to-peer mortgage. Chapter 7 places the author's method in a line from Aristotle onward. Chapter 8 describes the relationship the author draws between himself, the United Kingdom, the Royal Family and the Commonwealth. Chapter 9 is a dated record of the author's introductions to United Kingdom and Commonwealth institutions from 2018 to 2020, reproducing correspondence addressed to the Financial Conduct Authority, the International Conference of Legal Regulators, the Bank of England, the Government Chief Scientific Adviser, the Royal Society and the Privy Council Office, among others. A Canadian section reproduces 2016 correspondence to federal finance bodies. Appendices give a history of disclosure and a list of MQCC's systems. This record is a summary only. The work it describes is a published textbook, identified by the ISBN given, and is not reproduced here. This summary is licensed under Creative Commons Attribution-NoDerivatives 4.0 International (CC BY-ND 4.0): it may be copied and redistributed unchanged, with credit to the author. The licence does not extend to the work described or to any trademark.
-
----
-
-## 442. [Robustness of Illicit Bitcoin Transaction Detectors to Temporal Distribution Shift: A Chronological, Segment-Wise Evaluation on the Elliptic Dataset](<https://pinnaclepubs.com/index.php/PAPPS/article/view/1452>)
-
-- 作者：Jiayuan Chen; Congrui Yang; Kuangzheng Zhang
-- 发表日期：2026-12-14
-- 引用次数：0
-- DOI：https://doi.org/10.71222/wrdz1171
-- [打开 PDF](<https://pinnaclepubs.com/index.php/PAPPS/article/download/1452/1364>)
-
-**摘要：**
-
-Detectors of illicit cryptocurrency transactions are often scored on random node splits, which mix past and future data and conceal what happens when criminal activity changes. This paper uses a documented event in the Elliptic Bitcoin transaction graph, the dark-market shutdown at time step 43, to evaluate ten detectors under a strictly chronological protocol: training on steps 1–30, tuning on steps 31–34, and separate scoring before (steps 35–42) and after (steps 43–49) the event. The detectors span four attribute-only baselines, a gradient-boosting variant fed with neighbor-aggregated features, four static graph neural networks (GNNs), and one dynamic GNN. Neighbor-aggregated XGBoost ranks first in both segments, with illicit-class F1 of 0.874 and 0.231, against 0.785 and 0.178 for EvolveGCN-O, the strongest GNN. Every detector keeps at most 26.4% of its pre-shift F1. Random splits raise F1 by 0.151–0.259 and make the margin between the best tree ensemble and the best GNN 2.8 times smaller than chronological evaluation does. Per-step rank correlations link all detectors to the label prior, tree ensembles more closely to feature shift, and only GNNs to falling illicit homophily, the last association not surviving multiple-comparison correction. An oracle threshold recovers only 0.075–0.107 F1 points, which points to drift monitoring and retraining rather than recalibration.
-
----
-
-## 443. [Summary of: PREVENTING FUTURE HARM-CORRECTING MISINFORMATION: Canada-World PUBLIC SAFETY EXCEPTION DISCLOSURE: Origin of Non-novel Conformity Science Application: BLOCKCHAIN™; Privacy; Command & Control; Quality](<https://doi.org/10.5281/zenodo.25167620>)
-
-- 作者：Anoop K. Bungay
-- 发表日期：2026-12-14
-- 引用次数：0
-- DOI：https://doi.org/10.5281/zenodo.25167619
-- [打开 PDF](<https://zenodo.org/records/25167620/files/Summary%20of%20PREVENTING%20FUTURE%20HARM-CORRECTING%20MISINFORMATION%20-%20ISBN%20978-1-989758-50-2.pdf>)
-
-**摘要：**
-
-This record summarizes a large textbook by Anoop Bungay, ebook edition October 2023, presented as a corrective action to correct misinformation and as a disclosure made under a public safety exception. It opens by describing a problem it attributes to government, issues a nonconformity notice, and explains how to identify the BLOCKCHAIN™ brand in two ways: by its trademark source identifier, with the expansions the author assigns to BLOCKCHAIN™ and BITCOIN™, and by its quality-managed utility and function. Sections follow on the traceable identity of the creator of what the author describes as the first peer-to-peer electronic finance system, on consumer safety and the prevention of harm, and on proof of ownership through registrations that the author describes as unopposed and incontestable. The book then states the negative implications of the nonconformity for Canadians, refers to a standing committee of the House of Commons in the 44th Parliament, and sets out the basis on which the author discloses confidential information, citing the rules of the Federation of Law Societies of Canada and the Law Society of Alberta on preventing future harm. The larger part of the work is an appended, dated record from 2016 to 2021 of the author's prior disclosures to named law firms, accounting firms, companies, federal departments, regulators and standards bodies, which he presents as witness statements. Read against the full table of contents, the book as a whole runs as follows. The opening sections are headed as a very serious corrective action to correct misinformation; they state the author's traceable identity as creator of the work at issue, the negative implications of the nonconformity for Canadians, and the proceedings of a standing committee of the House of Commons in the 44th Parliament, 1st Session. A long section, about a quarter of the book, records prior disclosure to members of Parliament, senators, prime ministers and opposition leaders. Shorter sections address the International Association of Insurance Supervisors and a United States federal judge. The appendices, more than half the book, reproduce earlier writings and a historical public disclosure dated December 7, 2009; present the BLOCKCHAIN™ brand as insurable and insured and the FATHER OF BLOCKCHAIN® trademark as a consumer safety device; set out the Father of BlockChain® trademark brand series of accredited education and entertainment programs and services, with a complete list of the services; and add sections on the BITCOIN™ brand, on "crypto" within government, academic and commercial frameworks, and on the BITMORTGAGE® brand from 2001 to 2023, ending with a brief history of regulatory-integrated, global peer-to-peer finance. This record is a summary only. The work it describes is a published textbook, identified by the ISBN given, and is not reproduced here. This summary is licensed under Creative Commons Attribution-NoDerivatives 4.0 International (CC BY-ND 4.0): it may be copied and redistributed unchanged, with credit to the author. The licence does not extend to the work described or to any trademark.
-
----
-
-## 444. [The Infinite Architect's Epoch: Two Years Alone, One Phone, and the Voice That Built a Sovereign Universe](<https://doi.org/10.5281/zenodo.25214736>)
-
-- 作者：Justin Neal Thomas Conzet
-- 发表日期：2026-12-14
-- 引用次数：0
-- DOI：https://doi.org/10.5281/zenodo.25214736
-- [打开 PDF](<https://zenodo.org/records/25214737/files/SOVEREIGN_CONZETIAN_WHITE_PAPER_v3.pdf>)
-
-**摘要：**
-
-Master white paper consolidating two years alone voice-built Sovereign Conzetian Architecture: phone-sovereign stack, ConZy portable agent, x402 12-rail mesh, Triple Lock, 1263211=25, Star Cut/Conzetian constants, kappa infinity, HTC, Infinite Optimizer, rights declared, honest metrics.
-
----
-
-## 445. [Vizovcc — Crypto-funded virtual credit cards for ad spend, SaaS, and online payments](<https://doi.org/10.5281/zenodo.25182559>)
-
-- 作者：James Harry
-- 发表日期：2026-12-14
-- 引用次数：0
-- DOI：https://doi.org/10.5281/zenodo.25182559
-
-**摘要：**
-
-Vizovcc offers 233 virtual credit cards across Visa, Mastercard, American Express, Maestro, and UnionPay, funded from one balance topped up with Bitcoin, USDT (TRC-20 or Solana), TRX, or SOL. $10 issue fee included in the card price, $0.10 per payment, no monthly fee, 3-year validity, and 3D Secure included. Built for ad spend, SaaS, hosting, subscriptions, and online checkouts. Website: https://getvizovcc.com
-
----
-
-## 446. [Stablecoins and the New Geography of Money: From Crypto Trading to Global Monetary Implications](<https://doi.org/10.82088/iaip2621>)
-
-- 作者：Nicola Bilotta; Sarah Cichon
-- 发表日期：2026-12-14
-- 引用次数：0
-- DOI：https://doi.org/10.82088/iaip2621
-- [打开 PDF](<https://www.iai.it/sites/default/files/iaip2621.pdf>)
-
-**摘要：**
-
-Stablecoins are expanding rapidly, and their significance extends beyond the crypto markets in which they are predominantly used. The market remains highly concentrated and overwhelmingly dollar-denominated, with crypto trading and holding dollar value outside the traditional banking system accounting for its main uses. However, growing connections with the wider financial system create channels through which shocks in stablecoin markets could spread to traditional finance, affecting US Treasury bill yields and amplify market volatility. The impact could be particularly significant in emerging economies, considering that stablecoin holdings reach 4-5 per cent of GDP in countries like Venezuela and Ukraine. While facilitating access to dollars, stablecoins may also accelerate dollarisation and undermine capital controls. Regulatory choices will determine whether stablecoins remain specialised crypto instruments, become a channel for digital dollarisation or integrate into the wider monetary system on safer terms.
-
----
-
-## 447. [Summary of: MQCC® BUNGAY: UNIMETAVERSITY™ & BITUNIVERSITY™: 23+Years of K-12 & Higher Education Leadership in GLOBAL EDUCATION QUALITY STANDARD™ for Applied Non Novel (Exact) Conformity Science: Generic CRYPTO; & BITCOIN, BLOCKCHAIN Brands](<https://doi.org/10.5281/zenodo.25167652>)
-
-- 作者：Anoop K. Bungay
-- 发表日期：2026-12-14
-- 引用次数：0
-- DOI：https://doi.org/10.5281/zenodo.25167651
-- [打开 PDF](<https://zenodo.org/records/25167652/files/Summary%20of%20MQCC%20BUNGAY%20UNIMETAVERSITY%20and%20BITUNIVERSITY%20-%20ISBN%20978-1-989758-63-2.pdf>)
-
-**摘要：**
-
-This record summarizes a very large textbook by Anoop Bungay, ebook edition May 29, 2024, on education quality standards for his field, from kindergarten to grade 12 and higher education. It opens with a list of tables, a statement of expertise and a reader's knowledge check. The author gives as the inspiration for the book his outreach to a provincial government ministry in Alberta, with correspondence dated April 23 and May 8, 2024. The argument is then set out for the reader in three steps headed your reality, your problem and your solution. Sections follow on a natural phenomenon abstracted into a new, non-novel (exact) subject field of science; the documented history of its discovery, development and use; and terminology, distinguishing generic from non-generic, distinctive terms, the ownership rights that attach to each when used in commerce, and a central registry of proof of ownership of registered trademarks. The book then treats the science and the fields of education. It reviews the existing international classifications, ISCED for education and FORD for research and development, and proposes conformity as a new field of education, shown in a table of the author's additions. A final part reviewed here turns to international standards and the organizations that set them, with a table relating the international classification for standards to MQCC® Bungay standards. Read against the full table of contents, the book as a whole runs as follows. After the three-step argument and the account of the science, the book sets out the MQCC® mission as a standards-based approach in numbered steps: Step 0, educate you; Step 1, educate the world's journalists; Step 2, educate the world's scientists, with reference to the United Nations and UNESCO; Step 3, educate the world's fellow inhabitants, with reference to the OECD, the Council of Ministers of Education, Canada, Alberta's education ministries and the United States Department of Education; and Step 4, educate the world's educators. It then proposes a new industry classification, a new occupational classification and a new education classification under the name NIC NOC NEC™; describes what the author calls the Bungay academic, scholarly peer review paradox, a peer-to-peer system without academic peers in which practice commenced before the theory; and states minimum standards of experience and competence, with the Teaching Harvard example of November 2019. The central part presents the MQCC® UNIMETAVERSITY™ and MQCC® BITUNIVERSITY™ brands of education systems-networks and the difference between them, with institutional and programmatic accreditation information, designations and courses, curriculum, campus and a mentor program, and applies the legal reasonable person standard to educators. Four appendices give the author's distinctive marks, two international directories of quality assurance and accreditation bodies in higher education, and a submission on the revision of the North American Industry Classification System. This record is a summary only. The work it describes is a published textbook, identified by the ISBN given, and is not reproduced here. This summary is licensed under Creative Commons Attribution-NoDerivatives 4.0 International (CC BY-ND 4.0): it may be copied and redistributed unchanged, with credit to the author. The licence does not extend to the work described or to any trademark.
-
----
-
-## 448. [Explainable Graph Neural Networks ForDetecting Nominee Ownership In The ICIJ Offshore Leaks Database](<https://doi.org/10.55640/ijdsml-06-02-23>)
-
-- 作者：Sergei Voronin
-- 发表日期：2026-12-14
-- 引用次数：0
-- DOI：https://doi.org/10.55640/ijdsml-06-02-23
-- [打开 PDF](<https://www.academicpublishers.org/journals/index.php/ijdsml/article/download/13796/14138/27507>)
-
-**摘要：**
-
-A nominee shareholder or director is recorded in the documents of a company and acts for another person, which hides the owner from a counterparty check. This study tests whether a graph neural network can detect nominee arrangements from the structure of corporate records alone and can show which link produced each flag. The data are the ICIJ Offshore Leaks database: 814,344 offshore entities with their officers, intermediaries and addresses, 2,016,523 nodes and 3,175,131 edges. An entity is labelled positive when a shareholder or director linked to it has the word "nominee" in its name (19,891 entities); names are hidden from all models. For an independent check, 1,238 provider records that tie a nominee to the person it acts for were removed from the graph, and the 10,379 entities served by these nominees were held out. A two-layer relational graph convolutional network, written in NumPy and trained on two processor cores in seven minutes, was compared with gradient boosting on one-hop aggregates and with tuned threshold rules. On held-out entities the network reached F1 0.776 and average precision 0.841, gradient boosting 0.766 and 0.842, the rules F1 0.244. The network flagged 53.2% and gradient boosting 66.1% of the held-out provider-record entities, against 0.3% and 0.2% of unlabelled entities from the same source. Edge occlusion ranked the link that carries the label first for 56.6% of the correctly flagged entities and among the first three for 92.3%; removing the first-ranked link withdrew 57.7% of the flags. Models trained on one leak did not transfer to the others: average precision fell to 0.03. A detector of nominee arrangements therefore has to be trained on labelled records of the registry it screens. New in this study are a labelling rule that needs no manual annotation, a validation set taken from provider records, and an exact mini-batch training scheme with link-level explanations that runs without a graphics processor. The label is a proxy built on an English keyword, and the provider records come from one group of service providers.
-
----
-
-## 449. [Reconstruction of In Rem Forfeiture Law in the Confiscation of Corruption Assets After the Offender’s Death](<https://ejurnal.ubharajaya.ac.id/index.php/KRTHA/article/view/6270>)
-
-- 作者：Adek Junjunan Syaid; Gatot Efrianto
-- 发表日期：2026-12-14
-- 引用次数：0
-- DOI：https://doi.org/10.31599/krtha.v20i2.6270
-- [打开 PDF](<https://ejurnal.ubharajaya.ac.id/index.php/KRTHA/article/download/6270/3332>)
-
-**摘要：**
-
-The death of a corruption offender before a final judgment extinguishes the authority to prosecute but not the State's interest in recovering its financial losses. Indonesian law offers only fragmented instruments, confiscation orders over seized goods under Article 38(5) and civil suits by State Attorneys under Articles 32–34 of the Anti-Corruption Law, which remain tied to proceedings against persons. Using normative legal research with statutory, conceptual, and comparative approaches, the last focused on China’s special confiscation procedure, this article examines the doctrinal limits of post-mortem asset recovery and reconstructs in rem forfeiture procedure. Recovery stalls because every route under the Anti-Corruption Law depends on a conviction, on pending proceedings against a defendant, or on proving losses against heirs. The proposed reconstruction separates in personam from in rem proceedings, applies a balance-of-probabilities standard with a limited reversal of the burden of proof, and guarantees notice, objection, and bona fide third-party protection. China’s experience shows that such a procedure can operate within criminal procedure, but its reliance on judicial interpretation and its weak proportionality review should not be transplanted. Judicial law-finding (rechtsvinding) may fill procedural gaps within the existing instruments, but it cannot replace an explicit statutory basis for forfeiture at the investigation stage or over unseized assets. Explicit legislation and Supreme Court procedural guidelines are recommended.
-
----
-
-## 450. [Digital Banking and Financial Inclusion in the Digital Economy: A Comparative Study of Policies, Regulations, and Practices in Hong Kong and Singapore](<https://doi.org/10.1017/asjcl.2026.10059>)
-
-- 作者：Emily Lee
-- 发表日期：2026-12-14
-- 引用次数：0
-- DOI：https://doi.org/10.1017/asjcl.2026.10059
-- [打开 PDF](<https://www.cambridge.org/core/services/aop-cambridge-core/content/view/E12A5F0ECF4F6FC14D4881241AD9194D/S2194607826100593a.pdf/div-class-title-digital-banking-and-financial-inclusion-in-the-digital-economy-a-comparative-study-of-policies-regulations-and-practices-in-hong-kong-and-singapore-div.pdf>)
-
-**摘要：**
-
-Using and reconceptualising institutional theory, this article examines how digital banking evolves and advances financial inclusion in the digital economy. It analyses how institutional factors – especially the cultural-cognitive dimension – reshape customer behaviour, generating growth opportunities for digital banks. It further explores how institutional change, notably regulatory flexibility, underpins the long-term sustainability of digital banks by enabling technological innovation and business diversification. The Hong Kong Monetary Authority’s (HKMA) 2024 removal of the requirement that digital banks focus solely on retail banking services illustrates how flexible rules can foster technological innovation while promoting financial inclusion. Likewise, the Monetary Authority of Singapore’s (MAS) progressive capital requirements for restricted digital full banks enhance lending capacity and support service diversification by enabling these banks to invest in and leverage technology, which helps address institutional barriers, including intense competition from incumbent banks. The article investigates prominent digital banks in Hong Kong and Singapore, analysing their business models, growth strategies, and revenue generation, and underscores the critical role of adaptive regulatory frameworks in strengthening resilience and fostering the expansion of digital banking ecosystems. It concludes that the HKMA’s generalised approach and the MAS’s tailored approach are converging within their respective frameworks, despite their differing regulatory approaches.
-
----
-
-## 451. [Summary of: TEACHING PRESIDENT™ President-to-President, CEO-to-CEO, Peer-to-Peer; Bungay to: Bush, Obama, Trump, Biden: US Standard-based, Applied Non-Novel (exact) Conformity Science: BITCOIN™ BLOCKCHAIN™ CRYPTO](<https://doi.org/10.5281/zenodo.25167645>)
-
-- 作者：Anoop K. Bungay
-- 发表日期：2026-12-14
-- 引用次数：0
-- DOI：https://doi.org/10.5281/zenodo.25167645
-- [打开 PDF](<https://zenodo.org/records/25167646/files/Summary%20of%20TEACHING%20PRESIDENT%20-%20ISBN%20978-1-989758-59-5.pdf>)
-
-**摘要：**
-
-This record summarizes a large textbook by Anoop Bungay, ebook edition April 13, 2024, framed as communication from one chief executive to another: from the president of MQCC® to the President of the United States, across four administrations named in the title. After a list of tables and illustrations and a reader's knowledge check, the book starts with the United States Department of Commerce and its Patent and Trademark Office, presenting the registered trademark as a safety device that any president or chief executive can rely on. It explains what a trademark is, how it protects consumers and how quality distinguishes good from bad, and sets out proof of ownership of three registered marks, FATHER OF BITCOIN®, FATHER OF BLOCKCHAIN® and FATHER OF CRYPTO®, with what the author terms unopposed claims of ownership. A central section is a standing invitation from the president of MQCC® to the Office of the President of the United States and to the chief executives of any governing or regulatory body. The book then reproduces MQCC's letter of November 29, 2022 to the President, and its answers to a federal request for comment on ensuring responsible development of digital assets, arranged as a hierarchy of questions and answers with the website references and source identifiers used. Read against the full table of contents, the book as a whole runs as follows. After the standing invitation and the hierarchy of questions and answers, the book gives the Federal Register reference for the request for comment and a long addendum printed from the President-to-President website, including proof of invitation to the current President, a notice to current and past presidents, an invitation to Congress and a message to the chair of a committee of the House of Representatives. A section headed DIGITAL ASSETS FOR LAWYERS™ reproduces Executive Order 14067 of March 9, 2022, Ensuring Responsible Development of Digital Assets, with the author's programme for doing digital assets and digital debt right and safe. The book then welcomes the reader to what it calls the commercialized metaverse and sets out, for global top management, the government, regulatory and public policy position in the United States, the United Kingdom and Canada, including MQCC letters to ministers, departments and agencies of the Parliament of Canada and the Defence Administrative Orders and Directives of the 3000 series on quality. The closing part of the book reproduces material found across the author's 2024 volumes: MQCC's global disclosure and public notice record, the MQCC™ universe of websites and resources, the history of MQCC™, the fields of study and programs of the MQCC® UNIMETAVERSITY™ brand of education services, and a partial list of the services offered under the Father of Commercialized Quantum Computing mark, followed by a disclaimer to the reader, third-party notices and a list of the author's other writings. This record is a summary only. The work it describes is a published textbook, identified by the ISBN given, and is not reproduced here. This summary is licensed under Creative Commons Attribution-NoDerivatives 4.0 International (CC BY-ND 4.0): it may be copied and redistributed unchanged, with credit to the author. The licence does not extend to the work described or to any trademark.
-
----
-
-## 452. [Regulating Crypto-Assets Acrossthe Atlantic: A Doctrinal-Comparative Analysis of the European Union’s Mica Regime and the United States’ Fragmented, Multi-Agency and Federal-State Regulatory Regime](<https://doi.org/10.4467/22996834flr.26.013.24638>)
-
-- 作者：Wojciech Świder; Katarzyna Kiedos
-- 发表日期：2026-12-14
-- 引用次数：0
-- DOI：https://doi.org/10.4467/22996834flr.26.013.24638
-- [打开 PDF](<https://ejournals.eu/en/journal_article_files/full_text/01a273fe-388b-70c1-a2d7-152f0492ac87/download>)
-
-**摘要：**
-
-The rapid growth of crypto-asset markets, punctuated by the collapse of TerraUSD in May 2022, the failure of FTX in November 2022, and the temporary de-pegging of USD Coin in March 2023, has generated debate on the appropriate architecture of financial regulation for tokenised value. The EU enacted a harmonised regime through the Markets in Crypto-Assets Regulation \[MiCA\], while the US retains a layered federal-agency and state-licensing configuration, reshaped by the GENIUS Act of 18 July 2025. This article develops a doctrinal-comparative reading of both regimes, integrated with a narrative review of recent literature, on market integrity, financial stability, investor protection and innovation. The analysis rests on primary legal sources in force as of 15 August 2026 and on law-and-economics scholarship on regulatory competition, stablecoin-run research, and institutional analysis of nested rule systems. The European regime achieves higher classification coherence and a more integrated stablecoin design, while the fragmented American regime emphasises proportionality and incremental accommodation of new business models. Fragmentation in the US is associated with jurisdictional-arbitrage incentives and compliance burdens, while MiCA’s effects on market concentration remain an empirical question. The article advances four propositions on regulatory coherence, stablecoin design, supervisory fragmentation and market-integrity trade-offs, and proposes a research agenda for comparative financial law.
-
----
-
-## 453. [A Multi-Engine Rule-Based and Machine-Learning Trading System](<https://doi.org/10.5281/zenodo.25195076>)
-
-- 作者：Mohammad Zohaib Khan; Faizan Khan; Faizaan Mohd; Shubham Pandit
-- 发表日期：2026-12-14
-- 引用次数：0
-- DOI：https://doi.org/10.5281/zenodo.25195075
-- [打开 PDF](<https://zenodo.org/records/25195076/files/A%20Multi-Engine%20Rule-Based%20and%20Machine-Learning%20Trading%20System%20for%20ETHUSDT%20Perpetual%20Futures.pdf>)
-
-**摘要：**
-
-Algorithmic trading in cryptocurrency markets is often presented through backtestedreturns, with little attention to execution safety, cost accounting or the risk that thereported strategy is overfit. This paper describes an automated trading system forETHUSDT perpetual futures on Binance that runs two independent signal engines side byside: a rule-based SuperTrend-flip engine and a CatBoost machine-learning (ML) enginethat estimates the probability of an upward move. Each engine has its own sizing, takeprofit, stop-loss, cooldown and stacking rules, and an SQLite ledger records which fillsbelong to which engine so that exact net profit and loss (P&L), including commissions andfunding, can be attributed per engine. The system is surrounded by reconciliation againstthe exchange, an entry gate, self-healing of protective orders, a monthly ML pause, and aread-only web panel with two-factor authentication. We also propose an evaluationprotocol built on the probability of backtest overfitting (PBO) framework of Bailey et al.,together with walk-forward validation for the ML engine and a buy-and-hold benchmark. The contribution is an engineering and methodological blueprint; empirical results arereported in Section 7 \[to be completed\]. Keywords: cryptocurrency trading, Ethereum, SuperTrend, CatBoost, backtestoverfitting, algorithmic trading systems, risk management
-
----
-
-## 454. [Who Pays on Chain? x402 Settlements on Base and Solana, Their Concentration and Their Footprint in Chain Fees](<https://doi.org/10.3390/fintech5040119>)
-
-- 作者：Nilton Gomes Furtado; Fernando Fernandes Jardim; Daniel Ferreira Polónia; Julia Vasconcelos Furtado
-- 发表日期：2026-12-14
-- 引用次数：0
-- DOI：https://doi.org/10.3390/fintech5040119
-- [打开 PDF](<https://www.mdpi.com/2674-1032/5/4/119/pdf>)
-
-**摘要：**
-
-x402 settlements, in which a facilitator relays a gas-sponsored USDC transfer for each paid web request, are often read as evidence that AI agents have become economic actors. Replicating and extending Ling et al., we ask how persistent and concentrated this activity is and what it adds to chain fees. We combine a census of x402 settlements on Base and Solana (May 2025 to November 2026), a probability sample of 2868 Base transaction receipts, Solana receipts and chain fee data. The two chains recorded 237.5 m settlements worth USD 56.8 m, almost two-thirds in three months; the ten largest recipients receive 84% of Base and 93% of Solana settlements. The sample reproduces the census total (ratio 1.05; 95% interval 0.98 to 1.12). Relayers paid USD 0.0016 in gas per settlement on Base, so from May to October 2026, x402 accounted for 0.016% of Base fees (0.014% to 0.017%), under 1% of which reaches Ethereum, and fees did not move when campaigns switched on or off. Whether payers are agents, scripts or people is not observed. The evidence is consistent with a settlement count that works as a Goodhart metric, which we do not test; we offer a reporting checklist.
-
----
-
-## 455. [Summary of: Caveat Insurer™: 2023 Disclosure of Danger of Risk of Cryptothelioma, Bitcointhelioma, Blockchainthelioma to Members of the International Association of Insurance Supervisors (IAIS) by Anoop Bungay](<https://doi.org/10.5281/zenodo.25167615>)
-
-- 作者：Anoop K. Bungay
-- 发表日期：2026-12-14
-- 引用次数：0
-- DOI：https://doi.org/10.5281/zenodo.25167615
-- [打开 PDF](<https://zenodo.org/records/25167616/files/Summary%20of%20Caveat%20Insurer%20-%20ISBN%20978-1-989758-49-6.pdf>)
-
-**摘要：**
-
-This record summarizes a textbook by Anoop Bungay, ebook edition July 2023, addressed to the 2023 cohort of top management and members of the International Association of Insurance Supervisors. Using the three coined terms in its title, the book warns insurers and insurance supervisors of what the author calls electronic diseases, which it associates with non-conforming goods and services in the field. It opens with a message to the association and an introduction to the three terms, then sets out the traceable identity of the creator of what the author describes as the first peer-to-peer electronic finance system, the use of source identifiers to protect consumers, the link between association members and insurable processes, and an insurer's standard for consumer safety that the author associates with the insurance industry's own practice. Later sections describe managed risk reduction as an early function of the author's system, the financial consequences of non-conforming products, and more than thirteen years of the author's engagement with the insurance sector. Appendices list the association's members by jurisdiction and its secretariat, reproduce two messages to a member regulator in Ontario, give the author's comments on a 2018 Lloyd's market bulletin, and list normative references. Read against the full table of contents, the book as a whole runs as follows. The body of the book is a message from the author to the 2023 cohort of top management and members of the International Association of Insurance Supervisors. It is followed by appendices that reproduce earlier writings and a historical public disclosure dated December 7, 2009. A section taken from the Caveat Insurer website addresses insurance supervisors and the top management of insurers, invites insurers to apply to become MQCC®-integrated, and introduces the MQCC® BLOCKCHAIN-IN-A-BOX™ brand of services. Further sections present the FATHER OF BITCOIN® trademark as a consumer safety device and describe MQCC™ as global system-network administrator. Roughly the last two fifths of the book reproduce the MQCC Father of BITCOIN™ trademark brand series of accredited education and entertainment programs and services, including a complete list of the services offered under the brand. The book closes with the author's other writings and contact details. This record is a summary only. The work it describes is a published textbook, identified by the ISBN given, and is not reproduced here. This summary is licensed under Creative Commons Attribution-NoDerivatives 4.0 International (CC BY-ND 4.0): it may be copied and redistributed unchanged, with credit to the author. The licence does not extend to the work described or to any trademark.
-
----
-
-## 456. [Containment After Classical Signature Failure: Exact Boundaries for Placement, Renewal, Maintenance and Reactive Defense](<https://doi.org/10.5281/zenodo.25201045>)
-
-- 作者：Don Feeney
-- 发表日期：2026-12-14
-- 引用次数：0
-- DOI：https://doi.org/10.5281/zenodo.25201044
-- [打开 PDF](<https://zenodo.org/records/25201045/files/Containment_After_Classical_Signature_Preprint.pdf>)
-
-**摘要：**
-
-This preprint investigates the mathematical foundations of residual authorization containment after the stipulated failure of classical digital signatures. Rather than addressing how cryptographic failure can be prevented, the research examines the conditions under which successful cryptanalysis remains insufficient to achieve unauthorized system-level outcomes. The manuscript develops a unified combinatorial and architectural framework for analyzing distributed authorization over complete execution histories. An exact joint-cost reduction combines Hall deficiency, timed mobile acquisition, shared persistent compromise domains, and evidence obligations, establishing a mathematical foundation for evaluating residual containment, credential exposure, and authorization resilience. The principal research contributions include: An exact joint persistent-cost reduction and corresponding containment and weighted-exposure results. Mathematical conditions for committee placement, authorization thresholds, and effective credential-version reuse. Optimal timing and cost formulations for global and selective credential renewal. An exact rolling-maintenance frontier that distinguishes credential retirement from the removal of authorization lanes from honest service. Exact clean-start committee minima of 4d + 8 under immediate revocation and 6d + 8 under credential overlap, establishing an additional requirement of precisely 2d authorization lanes under the stated homogeneous maintenance and adversarial assumptions. Exact committee minima under the stronger nominal honest-intersection criterion for maintenance durations d = 1, 2, and 3. An exact finite-horizon minimax theorem for reactive renewal under globally bounded detector errors, including a boundary at which silent threats necessitate static renewal. A reference contract and evidentiary framework connecting conditional mathematical guarantees to deployment assurance. The research is accompanied by a deterministic computational and formal verification suite comprising 69 compiled and audited Lean 4 declarations, seven SMT verdicts, 14 regression tests, and reproducible result ledgers. The deterministic binary detector-game theorem is machine-checked in Lean 4, while the remaining written mathematical proofs are supported by computational checks within the explicitly documented verification scope. This manuscript is a condensed and focused development of the author's earlier extended technical report, Beyond Cryptographic Failure: Mathematical Foundations of Distributed Quantum-Threat Containment (https://doi.org/10.5281/zenodo.25149424). The findings contribute to the investigation of cryptographic resilience, distributed authorization, proactive recovery, discrete optimization, and security architecture, with particular relevance to post-quantum cryptographic migration. The results are conditional on the stated mathematical and adversarial models. They establish neither quantum resistance nor deployment assurance for an actual system. This work is released as a non-peer-reviewed research preprint to facilitate mathematical examination, reproducibility, professional feedback, and further scholarly investigation. Research and reproducibility repository:https://github.com/dfeen87/Cryptographic-Resilience-Validation Frozen verification revision:3f6caa8919ac279f8e5f0733fb69470b24ea9e86
-
----
-
-## 457. [Dynamics of persistence and interdependence in European risk and credit markets](<https://doi.org/10.1016/j.najef.2026.102775>)
-
-- 作者：Dora Maria Fortes de Almeida; Andreia Dionísio; Paulo Jorge Silveira Ferreira; Derick Quintino
-- 发表日期：2026-12-14
-- 引用次数：0
-- DOI：https://doi.org/10.1016/j.najef.2026.102775
-- [打开 PDF](<https://www.sciencedirect.com/science/article/pii/S106294082600197X/pdf>)
-
-**摘要：**
-
-Understanding the dynamics of persistence and interdependence between markets remains a challenge and a relevant issue for financial stability. The question is how persistent European credit and market risk are and how they evolve and interact during recent global crises. To address these, this study employs the Detrended Fluctuation Analysis (DFA) and Detrended Cross-Correlation Analysis (DCCA) on daily iTraxx3M and VSTOXX data to analyze and assess their time-varying persistence and interdependence. Full-sample DFA estimates indicate anti-persistent behavior in both series, although this behavior is more pronounced in VSTOXX. The sliding-window analysis reveals substantial temporal variation, with iTraxx3M exhibiting persistent behavior during several periods, particularly during the COVID-19 pandemic, while VSTOXX displays predominantly anti-persistent dynamics outside this period. DCCA estimates reveal positive and scale-dependent cross-correlations, with stronger co-movement during periods of heightened financial uncertainty, notably the COVID-19 pandemic and the geopolitical and macroeconomic turmoil of 2022–2023. These findings demonstrate that differences in individual persistence properties can coexist with strong cross-market dependence and highlight the importance of accounting for temporal and scale heterogeneity when characterizing financial risk dynamics. The results provide complementary evidence for monitoring interdependence between European credit and equity volatility markets.
-
----
-
-## 458. [Bitcoin Efficient: A Post-Quantum, Verifiable Compute Hardfork of Bitcoin](<https://doi.org/10.66977/xsci.2612.001f>)
-
-- 作者：Andrew Magdy Kamal Nassief
-- 发表日期：2026-12-14
-- 引用次数：0
-- DOI：https://doi.org/10.66977/xsci.2612.001f
-- [打开 PDF](<https://xsci.com/preprint/doi/10.66977/xsci.2612.001f.pdf>)
-
-**摘要：**
-
-Bitcoin secures its ledger with SHA-256 hashcash, which has concentrated block production in one class of hardware, and with elliptic curve signatures, which a sufficiently large quantum computer would break. We present Bitcoin Efficient (BTCE), a hard fork that preserves Bitcoin’s block chain and all unspent balances up to a fork block and offers an alternative for each. Above the fork block, blocks are produced under Proof of Computation (PoCP), a hybrid consensus mechanism with two lanes selected per block: SHA-256 hashcash, in which existing mining hardware operates unchanged, and a storage-based proof (PoST), in which a miner commits to a datastore of 32 MiB to 2 TiB and proves, by sampled Merkle openings, that header-dependent lookups in it yield a value below a target. A PoST proof is at most 57 kB and is verified without the datastore in at most 1,762 hash evaluations, logarithmic in the prover’s work. Each lane has its own difficulty target, adjusted every block, which eases while no block is found, so that the network can start from Bitcoin’s difficulty at any hash rate. We further introduce an output type spent with SLH-DSA-SHA2-256s signatures (FIPS 205, security category 5) over a message derived by layered hashing on the integer sequences of the “New Field Proposal”, and a chain-specific signature hash that confines each signature to one chain. We specify the rules and parameters, disclose a launch share of five percent of every block reward, describe a reference implementation checked against a second implementation that shares no code with it and against NIST’s test vectors, and discuss the limitations of the design, which has not yet been independently reviewed. The live main network launched on 8 December 2026 at Bitcoin block 979220 and was accepting SHA-256 hardware rented through MiningRigRentals when this edition was prepared.
-
----
-
-## 459. [Parameter identification and out-of-sample performance of fractional clocks in cryptocurrency option pricing](<https://doi.org/10.1007/s43546-026-01646-z>)
-
-- 作者：Reindolph Osei- Anim; Joyce Ama Quartey; Stephen Banahene
-- 发表日期：2026-12-14
-- 引用次数：0
-- DOI：https://doi.org/10.1007/s43546-026-01646-z
-
-**摘要：**
-
-OpenAlex 暂未提供摘要。
-
----
-
-## 460. [Hybrid Graph Neural Network-XGBoost Framework for Credit Card Fraud Detection in E-Commerce Transaction Networks](<https://doi.org/10.65470/technexa.2026.017>)
-
-- 作者：Nisha Rathore; Shilpa D V; R N Kalaivani; Saptarshi Datta; Syed Arfath Ahmed; Jeevitha Ravula
-- 发表日期：2026-12-14
-- 引用次数：0
-- DOI：https://doi.org/10.65470/technexa.2026.017
-- [打开 PDF](<https://conference.resnovaacademicpress.com/article/conf-001-article-17/hybrid-graph-neural-network-xgboost-framework-for-credit/paper.pdf>)
-
-**摘要：**
-
-The risk of credit card fraud has increased due to the quick expansion of e-commerce transactions, posing serious problems for safe digital payment systems. Conventional fraud detection methods sometimes have trouble spotting intricate transaction patterns and changing fraudulent activity. A Hybrid Graph Neural Network-XGBoost framework for intelligent credit card fraud detection in e commerce transaction networks is proposed in this study. By representing transaction linkages as graph structures, the suggested approach makes it possible for Graph Neural Networks (GNN) to identify suspicious user behaviour and related transaction patterns. XGBoost is then used to process the extracted graph characteristics in order to enhance classification performance and precisely detect fraudulent transactions. Accuracy, precision, recall, F1-score, and Root Mean Square Error (RMSE) are used by the framework to assess performance. With an RMSE of 0.11, the suggested method achieves 98.10% accuracy, 97.80% precision, 97.50% recall, and a 97.65% F1 score. The outcomes show its potential for safe online payment processing and trustworthy fraud detection.
-
----
-
-## 461. [Enhancing Stock Market Predictability and Investment Decision-Making Using a Hybrid Deep Learning Model](<https://doi.org/10.65470/technexa.2026.004>)
-
-- 作者：Prasad Mamuduru; Priti Kandewar; Kavitha A. Karkera; Kuldeep Agnihotri; A.Thangam; Anvesh Perada
-- 发表日期：2026-12-14
-- 引用次数：0
-- DOI：https://doi.org/10.65470/technexa.2026.004
-- [打开 PDF](<https://conference.resnovaacademicpress.com/article/conf-001-article-4/enhancing-stock-market-predictability-and-investment/paper.pdf>)
-
-**摘要：**
-
-Predicting the stock market is essential for financial risk assessment, portfolio management, and investment planning. However, precise forecasting is difficult due to shifting economic conditions, nonlinear price movements, and market swings. In order to improve stock market forecasting and aid in investing decision-making, this study suggests a hybrid deep learning approach. The suggested method seeks to find significant trends from past stock prices, trade volumes, and pertinent market indicators by combining temporal pattern learning with efficient feature extraction. Accuracy, precision, recall, F1-score, and Root Mean Square Error are used to compare the model against Linear Regression, Support Vector Machine, Random Forest, and Long Short-Term Memory techniques. The suggested model yields 97.2% accuracy, 96.8% precision, 96.3% recall, a 96.5% F1 score, and an RMSE of 0.072, according to demonstrative comparative data. These results point to possible gains in forecasting accuracy. Before making judgements regarding the practical efficiency of investments, experimental validation on separate historical datasets is required.
-
----
-
-## 462. [CBDC Uncertainty and Bitcoin on-chain Activity: Evidence beyond Market Prices](<https://doi.org/10.47772/ijriss.2026.101100721>)
-
-- 作者：Thi Tu Uyen Nguyen
-- 发表日期：2026-12-14
-- 引用次数：0
-- DOI：https://doi.org/10.47772/ijriss.2026.101100721
-- [打开 PDF](<https://rsisinternational.org/journals/ijriss/uploads/vol10-iss11-pg10465-10481-202612_pdf.pdf>)
-
-**摘要：**
-
-This study examines whether uncertainty surrounding central bank digital currencies (CBDCs) is associated with Bitcoin’s on-chain activity. Using weekly data over 2015–2024, we estimate dynamic regressions of Bitcoin transaction and active-address growth on the CBDC Uncertainty Index, controlling for CBDC attention, cryptocurrency policy uncertainty, and market conditions. In the baseline model, a one-point increase in CBDC uncertainty is associated with approximately 0.41 percentage points lower transaction growth in the following week, whereas changes in CBDC attention are positively associated with transaction growth. No significant association is found for active-address growth. The negative transaction-growth estimate is stable in sign across alternative attention controls, an additional cryptocurrency price uncertainty measure, transaction-fee controls, and alternative lag structures and HAC bandwidths. However, it loses statistical significance when a deterministic trend or year fixed effects are included and is significant only at the 10% level in the sample ending in 2022. The findings are consistent with a postponement response to uncertainty about public digital money but indicate a conditional, specification-sensitive association rather than a stable causal effect. The study extends evidence on CBDC-related information to activity recorded on the Bitcoin network.
-
----
-
-## 463. [Two Valid Nonces in Bitcoin Block 18,233](<https://doi.org/10.5281/zenodo.25181199>)
-
-- 作者：Zakk Easterbrook
-- 发表日期：2026-12-14
-- 引用次数：0
-- DOI：https://doi.org/10.5281/zenodo.25181199
-- [打开 PDF](<https://zenodo.org/records/25181200/files/Two-Valid-Nonces-in-Bitcoin-Block-18233.pdf>)
-
-**摘要：**
-
-This technical note verifies two proof-of-work solutions for the fixed header of Bitcoin mainnet block 18,233 within the same aligned 262,144-nonce interval. A replay of the archived January 2009 ascending search stops at the lower nonce, 121,000 increments before the recorded nonce. The note documents the method and its limits. The companion archive contains the header, offline verifier, replay harness and previously recorded scan logs. The original results and this release are available at https://github.com/zakkeasterbrook/bitcoin/tree/main/chain-analysis/block-18233.
-
----
-
-## 464. [Summary of: PREVENTING FUTURE HARM-CORRECTING MISINFORMATION: Canada-World PUBLIC SAFETY EXCEPTION DISCLOSURE: Origin of Non-novel Conformity Science Application: BLOCKCHAIN™; Privacy; Command & Control; Quality; 2nd Edition](<https://doi.org/10.5281/zenodo.25167639>)
-
-- 作者：Anoop K. Bungay
-- 发表日期：2026-12-14
-- 引用次数：0
-- DOI：https://doi.org/10.5281/zenodo.25167639
-- [打开 PDF](<https://zenodo.org/records/25167640/files/Summary%20of%20PREVENTING%20FUTURE%20HARM-CORRECTING%20MISINFORMATION%202nd%20Edition%20-%20ISBN%20978-1-989758-53-3.pdf>)
-
-**摘要：**
-
-This record summarizes the second edition, February 2024, of Anoop Bungay's textbook presented as a corrective action to correct misinformation and as a disclosure made under a public safety exception. The second edition adds new opening material ahead of the first edition's text: a notice to a federal minister dated February 2024, a contact referral the author received from the Barreau du Québec, and an attachment showing the first edition's online bookstore listing. The body then follows the first edition. It describes a problem the author attributes to government, issues a nonconformity notice, and explains how to identify the BLOCKCHAIN™ brand by its trademark source identifier, with the expansions the author assigns to BLOCKCHAIN™ and BITCOIN™, and by its quality-managed utility and function. Sections follow on the traceable identity of the creator of what the author describes as the first peer-to-peer electronic finance system, on consumer safety and the prevention of harm, and on proof of ownership through registrations. The book states the negative implications of the nonconformity for Canadians, refers to a standing committee of the House of Commons in the 44th Parliament, and cites the rules of the Federation of Law Societies of Canada and the Law Society of Alberta on preventing future harm, before appending the author's dated record of prior disclosures as witness statements. Read against the full table of contents, the book as a whole runs as follows. The second edition adds a notice to the Minister dated February 2024 ahead of the first edition's text. The opening sections are headed as a very serious corrective action to correct misinformation; they state the author's traceable identity as creator of the work at issue, the negative implications of the nonconformity for Canadians, and the proceedings of a standing committee of the House of Commons in the 44th Parliament, 1st Session. A long section, about a quarter of the book, records prior disclosure to members of Parliament, senators, prime ministers and opposition leaders. Shorter sections address the International Association of Insurance Supervisors and a United States federal judge. The appendices, more than half the book, reproduce earlier writings and a historical public disclosure dated December 7, 2009; present the BLOCKCHAIN™ brand as insurable and insured and the FATHER OF BLOCKCHAIN® trademark as a consumer safety device; set out the Father of BlockChain® trademark brand series of accredited education and entertainment programs and services, with a complete list of the services; and add sections on the BITCOIN™ brand, on "crypto" within government, academic and commercial frameworks, and on the BITMORTGAGE® brand from 2001 to 2023, ending with a brief history of regulatory-integrated, global peer-to-peer finance. This record is a summary only. The work it describes is a published textbook, identified by the ISBN given, and is not reproduced here. This summary is licensed under Creative Commons Attribution-NoDerivatives 4.0 International (CC BY-ND 4.0): it may be copied and redistributed unchanged, with credit to the author. The licence does not extend to the work described or to any trademark.
-
----
-
-## 465. [Distant Memories: How Do Large Language Models Remember Financial Data?](<https://doi.org/10.5281/zenodo.25212391>)
-
-- 作者：Julian Togelius; Ahmed Khalifa; Matthew Siper; Aaron Wheeler; Philip Stern; Jay Azhang
-- 发表日期：2026-12-14
-- 引用次数：0
-- DOI：https://doi.org/10.5281/zenodo.25212391
-- [打开 PDF](<https://zenodo.org/records/25212392/files/zenodo-preprint.pdf>)
-
-**摘要：**
-
-What do large language models remember about historical prices, and how can they access that knowledge? We ask models for the prices of financial instruments on particular dates, without tools or external data. A comparison of 60 language-model configurations on 8,096 questions shows large differences across models, instruments, and periods. The most accurate model gives a price within 5% of the true value on 62.6% of its valid answers. Queries for consecutive days reveal detail that aggregate error can hide: some models reproduce daily variation in well-known series, while their answers about other instruments are little better than a smooth approximation. We also test repeated sampling, alternative question wordings, and the reverse question of identifying an instrument from its prices. Dates help substantially with reverse lookup, including when absolute price levels are removed. With ten normalized prices and sixteen candidate instruments, the best model identifies 78.1% when dates are shown but only 18.8% when they are omitted. Finally, we examine financial text in public corpora. More frequent price-context mentions are associated with better recall: across 58 equities, ten times as many mentions corresponds to about 2.5–3 times lower error for three leading models.
-
----
-
-## 466. [ORGANIZAÇÕES CRIMINOSAS BRASILEIRAS E OS RISCOS DE LAVAGEM DE DINHEIRO NO MERCADO IMOBILIÁRIO NORTE-AMERICANO](<https://doi.org/10.56238/levv17n67-068>)
-
-- 作者：Ricardo de Castro Savoldi
-- 发表日期：2026-12-14
-- 引用次数：0
-- DOI：https://doi.org/10.56238/levv17n67-068
-- [打开 PDF](<https://periodicos.newsciencepubl.com/LEV/article/download/15771/16161>)
-
-**摘要：**
-
-Compradores representados por sociedades, pagamentos à vista e intermediários que veem apenas parte da operação expõem o mercado imobiliário norte-americano, em especial o da Flórida, à lavagem de dinheiro. O artigo pergunta como a integração da inteligência criminal aos programas de compliance imobiliário pode aprimorar a identificação e a mitigação dos riscos de lavagem decorrentes da expansão econômica de organizações criminosas brasileiras nos Estados Unidos. A análise apoia-se na legislação brasileira sobre lavagem e organização criminosa, em estudos sobre lavagem imobiliária em várias jurisdições e em casos documentados. Ela mostra que o direito brasileiro já prevê o envio do produto do crime ao exterior, que a capacidade financeira transnacional do Primeiro Comando da Capital está documentada no uso de criptoativos e que o mercado imobiliário reúne valor alto, separação entre titular e controlador e dispersão da informação. Nenhum dos oito casos classificados, porém, documenta a compra de imóvel nos Estados Unidos por facção brasileira, de modo que essa exposição é um risco plausível, e não um fato estabelecido. A lei brasileira alcança os proprietários da pessoa jurídica cliente, mas não emprega o termo beneficiário final, e os dados disponíveis indicam que o problema dos controles está mais na qualidade da decisão do que na existência da norma. O artigo propõe o modelo CICF-RE, em cinco etapas, com matriz de riscos e protocolo de validação, ainda não testado. Conclui que a prevenção ganha quando troca a pergunta sobre quem assina pela pergunta sobre quem controla e de onde vem o dinheiro, sem tomar a nacionalidade do comprador como indício.
-
----
-
-## 467. [How Local Proposal Policies Affect Block Admission, Throughput, and Replica Agreement in a Simulated Ledger](<https://arxiv.org/abs/2612.22078>)
-
-- 作者：Chen Song; Jing Li; Tao Xie
-- 发表日期：2026-12-14
-- 引用次数：0
-- DOI：https://doi.org/10.48550/arxiv.2612.22078
-- [打开 PDF](<https://arxiv.org/pdf/2612.22078>)
-
-**摘要：**
-
-A ledger can append blocks more often and still process fewer transactions per round. We study this trade-off in a simulated ledger where nodes choose actions from local observations, a shared admission procedure appends at most one block per round, and replicas can miss broadcasts of the canonical chain. Across ten matched seeds at each of two population sizes, both learned proposal policies increased block admission relative to a fixed local rule selected from six candidates on separate development seeds. At 20 nodes, independent proximal policy optimization (IPPO) raised the admission rate from 44.60% to 51.24%. Its blocks held 4.42 transaction entries on average, compared with 6.62 under the rule, so throughput fell from 2.950 to 2.267 entries per round. Replica tips differed from the canonical tip in 20.9% of node-rounds under IPPO and 9.3% under the rule. Multi-agent PPO with a centralized critic (MAPPO) showed the same trade-off at 20 nodes. At 5 nodes, MAPPO increased both admission and throughput, although tip disagreement still rose. In a separate 20-node experiment, broadcast reception fell from 0.95 to 0.50 with the mechanism controller disabled. For both learners, continuing training from the pre-change checkpoint yielded no detectable admission gain over freezing the policy in the final five of 15 post-change episodes.
-
----
-
-## 468. [Measuring Stablecoin Activity Under Hybrid Accounts: Classification, Counting Granularity, and Out-of-Time Stability on Ethereum](<https://arxiv.org/abs/2612.22128>)
-
-- 作者：Sheng Zhang; Benrui Chen; Shengrong Zhu; Yiran Huang; Shengchen Duan; Shen Wang
-- 发表日期：2026-12-14
-- 引用次数：0
-- DOI：https://doi.org/10.48550/arxiv.2612.22128
-- [打开 PDF](<https://arxiv.org/pdf/2612.22128>)
-
-**摘要：**
-
-On-chain analytics routinely use bytecode presence to separate Ethereum wallets from smart contracts. Ethereum's Pectra upgrade (EIP-7702) lets private-key wallets attach delegation bytecode, placing the same address on opposite sides across rules. Yet a measurement gap remains: how classification and counting granularity jointly reshape identical stablecoin transfers--and whether common safeguards (transaction weighting, small-value filtering, volume weighting, or net-total tracking) hold out of time and downstream--has not been systematically tested. To close this gap, we reconstruct event-time states across 598 stratified mainnet blocks (91,859 eligible USDT, USDC, and DAI logs; 91,550 both-endpoint classifiable), run a pre-registered eight-week out-of-time validation, and audit six downstream products. In the 294-block formal sample, changing delegated-wallet attribution flips USDT's contract-side log share from 55.94% to 36.34%, while the share of transactions with at least one contract-side log (tx-any) stays below one-third under both rules. Out of time, no common safeguard holds universally: filtering below 1 USDT leaves a 9.51 percentage-point (pp) log-level gap that widens to 11.22 pp under within-transaction equal weighting; reclassified logs represent 34.67% of classifiable USDC volume; and +80 net wallet-to-contract logs mask 2,072 entries or exits. Downstream exposure varies by field and denominator: one monthly query selects identical records, whereas removing two delegated addresses over fixed hourly PYUSD query logs cuts recomputed gross inflow by 62.74% and net outflow magnitude by nearly 90%. These findings delineate when hybrid-account ambiguity alters versus preserves stablecoin metrics, yielding a four-dimensional audit framework--observation timepoint, delegation attribution, counting granularity, and denominator and value tail--for auditable measurement.
-
----
-
-## 469. [LITERASI FIQH MUAMALAH CRYPTOCURRENCY SEBAGAI ASET DIGITAL: PERSEPSI GHARAR, DAN KEPUTUSAN INVESTASI MUSLIM (Cryptocurrency as a Digital Asset: Fiqh Muamalah Literacy, Gharar Perception, and Muslim Investment Decisions)](<https://journal.uin-alauddin.ac.id/index.php/iqtishaduna/article/view/76013>)
-
-- 作者：Dario Maulana; Muhamad Zen
-- 发表日期：2026-12-14
-- 引用次数：0
-- DOI：https://doi.org/10.24252/iqtishaduna.v8i1.76013
-- [打开 PDF](<https://journal.uin-alauddin.ac.id/index.php/iqtishaduna/article/download/76013/27580>)
-
-**摘要：**
-
-Abstrak Cryptocurrency tumbuh pesat sebagai instrumen investasi masyarakat Muslim Indonesia, namun tidak diimbangi literasi fiqh muamalah yang memadai sehingga rentan terhadap praktik gharar, maysir, dan riba. Artikel ini bertujuan memetakan kedudukan cryptocurrency dalam fiqh muamalah serta merumuskan kerangka keterhubungan konseptual antara literasi fiqh muamalah, persepsi gharar, dan keputusan investasi Muslim. Penelitian menggunakan metode kualitatif berbasis studi kepustakaan dengan pendekatan deskriptif-analitis, menelaah fatwa Majelis Ulama Indonesia, regulasi OJK dan Bank Indonesia, buku, serta artikel ilmiah nasional dan internasional. Hasil kajian menunjukkan bahwa cryptocurrency lebih tepat diposisikan sebagai sil'ah (komoditas digital) daripada al-thaman (alat tukar), dengan syarat memiliki underlying asset yang jelas, manfaat nyata, dan bebas dari riba, maysir, serta gharar fahish. Literasi fiqh muamalah berperan sebagai fondasi kognitif yang membentuk kemampuan investor membedakan gharar fahish dari gharar yasir. Persepsi gharar yang terbentuk kemudian memengaruhi kualitas keputusan investasi melalui mekanisme sikap dan kontrol perilaku persepsian sebagaimana dijelaskan Theory of Planned Behavior. Ketiga variabel tersebut dinaungi prinsip hifz al-mal sebagai bagian dari maqashid al-shari’ah. Kerangka ini menawarkan sintesis yang menjembatani kajian normatif-doktrinal dan kajian perilaku investor, sekaligus menjadi rujukan praktis bagi edukasi investor, ulama, regulator, dan pengembang platform kripto syariah. Kata Kunci: cryptocurrency, fiqh muamalah, keputusan investasi, literasi syariah, persepsi gharar Abstract Cryptocurrency has grown rapidly as an investment instrument among Indonesian Muslims, yet it is not matched by adequate fiqh muamalah literacy, exposing investors to gharar, maysir, and riba. This article aims to map the position of cryptocurrency within fiqh muamalah and to formulate a conceptual framework linking fiqh muamalah literacy, gharar perception, and Muslim investment decisions. Using qualitative library research with a descriptive-analytical approach, this study examines Indonesian Ulema Council fatwas, OJK and Bank Indonesia regulations, books, and academic literature. Findings indicate that cryptocurrency is more appropriately positioned as sil'ah (a digital commodity) rather than al-thaman (a medium of exchange), provided it has a clear underlying asset, tangible benefit, and is free from riba, maysir, and gharar fahish. Fiqh muamalah literacy functions as the cognitive foundation shaping investors' ability to distinguish gharar fahish from gharar yasir. Gharar perception then influences the quality of investment decisions through the mechanisms of attitude and perceived behavioral control described in the Theory of Planned Behavior. All three variables operate under the principle of hifz al-mal as part of maqashid al-shari’ah. This framework bridges normative-doctrinal studies and investor-behavior studies, while offering practical guidance for investor education, ulama, regulators, and developers of sharia-compliant crypto platforms. Keywords: cryptocurrency, fiqh muamalah, gharar perception, investment decision, sharia literacy
-
----
-
-## 470. [Structural factors of neo-industrial and smart neo-industrial responses to security challenges of industrial development: attempts at theoretical and comparative analysis](<https://doi.org/10.37405/2221-1187.2026.74-101>)
-
-- 作者：Вячеслав Ляшенко; Iegor Chebotarov
-- 发表日期：2026-12-14
-- 引用次数：0
-- DOI：https://doi.org/10.37405/2221-1187.2026.74-101
-- [打开 PDF](<https://iie.org.ua/wp-content/uploads/monografiyi/2017/Lyashenko_Vishnevsky_2018.pdf?utm_source=chatgpt.com>)
-
-**摘要：**
-
-The purpose of the article: based on revealing the epistemological and theoretical-methodological foundations of the evolutionary development of smart neo-industrialism, build a matrix of types (types) of security challenges-risks and justify their classification features, and conduct a comparative analysis of the structural responses of neo-industrialism and smart-neo-industrialism to these challenges, which makes it possible to identify probable scenarios for the development of national industry in the post-war period stage. This setting of the research goal necessitates the development of a step-by-step approach to its achievement. In the first stage, the genealogy of the formation of smart-neo-industrialism as an independent modern economic school is revealed: its birth in the bowels of neo-industrialism and its evolutionary development through enrichment with the assets of the schools of development economics, the digital economy, and the smart economy, as well as the «triple spiral» theory. At the second stage of the study, a matrix of security challenges-risks facing the economic systems of neo-industrialism and smart-neo-industrialism was developed, covering military, institutional, energy, food, cybersecurity, technological, labor, demographic, and natural and ecological challenges. At the third stage, a comparative matrix of security responses to neo-industrialism and smart neo-industrialism was constructed (with the definition of such responses as systems of technical, information-technological, organizational-management, and institutional means and solutions aimed at improving the structure of the economy to overcome (reduce, minimize) the identified existing and predicted security challenges-risks). At the conclusion of this study, five possible (probable) scenarios for the development of the Ukrainian industry during the post-war recovery stage were identified. In the context of using the unique opportunity to apply smart neo-industrialism as a means of transforming the existential threat determined by the Russian-Ukrainian war into a source of forming an advanced economically developed and socially oriented Ukraine, the following components of the further development of the problem are identified: identification of the theoretical and methodological foundations of the industrial policy of Ukraine under martial law and at the stage of post-war development (with the disclosure of their cause-and-effect interdependent relationships); determination of strategic directions and regulatory regimes of the policy of post-war economic reconstruction; development and adoption of a legislative act on the post-war restoration of Ukraine, the paradigm of which is smart neo-industrial development of industry.
-
----
-
-## 471. [Ashigaru Whirlpool forensics: analysis code for From Postmix to Premix (DFC Europe 2027)](<https://doi.org/10.5281/zenodo.25212634>)
-
-- 作者：Jonas Dannwolf; Pascal Tippe
-- 发表日期：2026-12-14
-- 引用次数：0
-- DOI：https://doi.org/10.5281/zenodo.25212634
-
-**摘要：**
-
-Analysis code for From Postmix to Premix: A Forensic Analysis of Bitcoin's Ashigaru Whirlpool (DFC Europe 2027). It reconstructs the Ashigaru Whirlpool mixing graph from the coordinator's public round history and a Bitcoin Core node, then computes pool statistics, anonymity-set entropy, ownership clustering, a simulated Sybil analysis, timing side information and postmix spending behavior. Every number in the paper comes from one fixed snapshot: Chain cutoff: block 970542, 00000000000000000000ed5932a0a68e8d43e6e98be05ea0ad73a6fcbbe9bc41 Coordinator capture: 15 September 2026, last round at block 966881 Node: Bitcoin Core 31.1, unpruned, with txindex and txospenderindex The corpus holds 786 validated rounds between 31 May 2025 and 13 September 2026, with later spending followed to 8 October 2026: 596 rounds in the 0.025 BTC pool, 190 in the 0.25 BTC pool, 329 Tx0s and 1,729 premixes. This archive contains code, and not data. The collected data is withheld for the reasons given in the paper's ethics section, so the published tables cannot be regenerated from this download alone. See "Reproducing" and "Withheld inputs" below for what is and is not possible. Contents ashigaru/ the pipeline, from coordinator import and chain extraction to clustering, entropy, simulation, timing and export scripts/ the coordinator fetcher, an environment check, the single entry point reproduce.sh, and the supplementary analyses behind the revision tables tests/ the test suite, including an end-to-end run against a synthetic chain with a fake node docs/ reproduction steps, the scope and limits of every modeling choice, and the pinned environment data/coordinator/ the pool parameters that import needs, plus a note on the three input files and their format config.example.toml the configuration template The archive contains no transaction hashes, addresses, labels or collected data. Reproducing Three paths, in the order of what this archive supports on its own. 1. Run the test suite. Works from a fresh download, with no node, no credentials and no configuration: python3.11 -m venv .venv && .venv/bin/pip install -e ".\[dev\]" # Debian/Ubuntu need python3.11-venv first.venv/bin/python scripts/check\_environment.py.venv/bin/python -m pytest 99 tests pass and 2 skip. The two that skip are the invariant checks against a built database and the live-node checks. Both report no config.toml. The suite runs the pipeline end to end against a synthetic chain with a fake node, so extraction, clustering, the anonymity model, the Sybil simulation and timing are all exercised without any collected data. 2. Build a new corpus from a node. Needs Bitcoin Core as described under Requirements, and Tor to fetch the coordinator history: cp config.example.toml config.toml # then fill in the RPC credentialsbash scripts/reproduce.sh databash scripts/reproduce.sh analysis This gives a different corpus, not a rerun of this one, because the coordinator serves only a bounded window of past rounds. A node supplies chain data, not expired coordinator records or failed registrations. 3. Rerun the published analysis. bash scripts/reproduce.sh analysis regenerates every table and figure in the paper, including the supplementary clustering stages, the most-likely probabilities and the forward and backward timing decoys. It needs no node and no credentials, because the database caches every chain lookup the study performed. It does, however, need that database, which is withheld. Run against a database that does not match the pinned cutoffs, and the first stage stops with a configuration-mismatch error. Seeds, run counts and fractions are fixed inside the script, and docs/reproducing.md lists them. Requirements CPython 3.11 with the versions pinned in ashigaru/env.py, installed by pip install -e ".\[dev\]". scripts/check\_environment.py verifies an existing installation, and a run under other versions is a different run. The data phase additionally needs Bitcoin Core 31.1 with txindex and txospenderindex, unpruned and synced past the cutoff, and Tor to fetch the coordinator history yourself. Withheld inputs The coordinator history, the analysis database and the result files are not part of this archive, because they carry every transaction hash, premix outpoint and round identifier the analysis touched. The README records the SHA-256 of the input files, which verifies that a file is the right capture. It cannot reconstruct a missing one, so an exact rerun of the published numbers is not possible from this archive. Documentation and license README.md gives the installer and operator view. docs/reproducing.md covers both reproduction paths, docs/scope-and-limits.md states what the model and the heuristics do and do not establish, and docs/environment.md records the pinned environment. The code is released under the MIT license, see LICENSE. Please cite the paper. The code and its documentation were prepared with assistance from large language models and then reviewed and tested by the authors, as declared in the paper.
-
----
-
-## 472. [INTELIGÊNCIA CRIMINAL APLICADA AO COMPLIANCE CORPORATIVO](<https://doi.org/10.56238/revgeov17n12-148>)
-
-- 作者：Ricardo de Castro Savoldi
-- 发表日期：2026-12-14
-- 引用次数：0
-- DOI：https://doi.org/10.56238/revgeov17n12-148
-- [打开 PDF](<https://revistageo.com.br/revgeo/article/download/4330/3444>)
-
-**摘要：**
-
-Organizações criminosas alcançam a economia formal servindo-se da aparência de regularidade de empresas, contas e contratos, enquanto os programas de compliance costumam examinar o cliente e a transação de forma isolada. O artigo pergunta de que maneira a integração de metodologias de inteligência criminal aos programas de compliance corporativo pode aprimorar a capacidade das empresas de identificar, prevenir e mitigar riscos associados à lavagem de dinheiro e ao financiamento ilícito de organizações criminosas transnacionais. A análise se apoia na legislação federal brasileira sobre lavagem, anticorrupção e organizações criminosas, em estudos nacionais e estrangeiros e em sete casos documentados, comparados por uma matriz de seis dimensões. Em seis dos sete casos, o sinal de risco só se tornou visível quando se relacionaram pessoas, empresas e fluxos, e em quatro a detecção veio de autoridade pública. Em seis casos, porém, a falha decorreu de controles que não operaram ou de lacunas regulatórias, que a análise de vínculos não resolve sozinha. A leitura das normas mostra um sistema com dois públicos, os sujeitos obrigados e as demais empresas, e a ausência da expressão beneficiário final na Lei de Lavagem. O artigo propõe, para empresas brasileiras, um modelo de sete etapas que traz ao compliance o rastreamento do dinheiro, a análise de vínculos e a contextualização de ameaças, com limites que reservam ao Estado os meios invasivos de prova, e conclui que a integração amplia a prevenção quando os controles básicos funcionam, dependendo ainda de validação empírica.
-
----
-
-## 473. [Summary of: FATHER OF BITCOIN® SECRET KNOW MORE™: ANOOP BUNGAY](<https://doi.org/10.5281/zenodo.25167613>)
-
-- 作者：Anoop K. Bungay
-- 发表日期：2026-12-14
-- 引用次数：0
-- DOI：https://doi.org/10.5281/zenodo.25167613
-- [打开 PDF](<https://zenodo.org/records/25167614/files/Summary%20of%20FATHER%20OF%20BITCOIN%20SECRET%20KNOW%20MORE%20ANOOP%20BUNGAY%20-%20ISBN%20978-1-989758-47-2.pdf>)
-
-**摘要：**
-
-This record summarizes a textbook by Anoop Bungay, ebook edition March 2023, whose title page counts twenty-three years of development and eighteen years of use in commerce from April 9, 2005. It opens with a public risk prevention warning addressed to legislators, regulators, policy makers, chief executives and liability insurers, and a section on what the author describes as more than fifteen years of insured history of MQCC® and the BITCOIN™ brand. A purpose section follows, with an acknowledgement of general public misunderstanding, the informal and generic identification of the subject, terminology, a general definition of the services, and a statement of the author's intellectual property in goods and services used in commerce. The book then presents a historical public disclosure dated December 7, 2009, in the form of two public video recordings, each given with its title, description and thumbnail. The remaining sections treat the FATHER OF BITCOIN® trademark as a consumer safety device: what a trademark is, how it protects consumers, how quality distinguishes good from bad, proof of ownership of the mark, and what the author terms unopposed claims of ownership. Normative references are listed. Read against the full table of contents, the book as a whole runs as follows. After the front matter come a caution section headed BE WARY - BE WARNED®, normative references, a disclaimer to the reader and a statement of purpose. A historical public disclosure dated December 7, 2009, made by public video recording, is then set out. The next sections present the FATHER OF BITCOIN® trademark as a consumer safety device, state the function of the BITCOIN™ brand as the author defines it, and describe MQCC™ as the global system-network administrator of the system it originated. The second half of the book presents the MQCC Father of BITCOIN™ trademark brand series of accredited education and entertainment programs and services: what the author calls Bungay International Technology (BIT™), the meaning of "crypto" within government, academic and commercial frameworks, authoritative references, an international trademark class note and, at greatest length, a complete list of the services offered under the brand. The book closes with the author's other writings and contact details. This record is a summary only. The work it describes is a published textbook, identified by the ISBN given, and is not reproduced here. This summary is licensed under Creative Commons Attribution-NoDerivatives 4.0 International (CC BY-ND 4.0): it may be copied and redistributed unchanged, with credit to the author. The licence does not extend to the work described or to any trademark.
-
----
-
-## 474. [Formal Modeling and Verification of BEEFY, a Protocol for Supporting Light Clients](<https://arxiv.org/abs/2612.22346>)
-
-- 作者：Daniel Osmundsen Dirdal; Leander Jehl; Bhargav Nagaraja Bhatt; Hein Meling; Nejm Saadallah
-- 发表日期：2026-12-14
-- 引用次数：0
-- DOI：https://doi.org/10.48550/arxiv.2612.22346
-- [打开 PDF](<https://arxiv.org/pdf/2612.22346>)
-
-**摘要：**
-
-A blockchain involves participants with diverse roles and resources. Resource-constrained participants, called light clients, cannot validate every block but still need a way to follow the chain. To support light clients, a justification layer on top of the finality layer can provide succinct proofs of finalized blocks. The same proofs also let cross-chain bridges track the state of the chain. BEEFY is a justification protocol deployed on the Polkadot blockchain. Since light clients and bridges follow Polkadot's state through BEEFY, it is critical that BEEFY is correct. We specify BEEFY in the formal specification language TLA+. In doing so, we find that Polkadot's informal specification admits a deadlock, which our corrected specification avoids, as the implementation does. We check our specification with the model checkers TLC and Apalache, but only on small models. To cover all values of its parameters, we then use the TLA+ Proof System to write machine-checked proofs that it satisfies safety and liveness properties. In particular, we show that, even under asynchrony, the blocks that carry the next validator set are justified in order and every honest validator eventually accepts their justification proofs. Under asynchrony, however, other blocks can remain unjustified forever, so justification can fall arbitrarily far behind finalization. To study this lag, we write a simplified real-time specification of BEEFY that assumes synchrony, in which message delays are bounded. We prove that justification keeps up with finalization when faulty validators are silent. Faulty validators that vote can still make justification fall arbitrarily far behind, leaving light clients with a stale view.
-
----
-
-## 475. [Few-Shot Design Matters: Understanding the Impact on LLM Performance and Cost - A Case Study on GitHub Issue Classification](<https://arxiv.org/abs/2612.23213>)
-
-- 作者：Syrine Khelifi; Ali Ouni; Ahmed E. Hassan
-- 发表日期：2026-12-14
-- 引用次数：0
-- DOI：https://doi.org/10.48550/arxiv.2612.23213
-- [打开 PDF](<https://arxiv.org/pdf/2612.23213>)
-
-**摘要：**
-
-Large Language Models (LLMs) have gained traction in supporting various Software Engineering (SE) tasks. Few-shot prompting has emerged as an effective alternative to fine-tuning by leveraging in-context examples to guide model behavior. However, its effectiveness depends on the number, selection, and ordering of examples, which can substantially affect prediction quality and inference cost. In this paper, we present an empirical study investigating the impact of few-shot prompt design on GitHub issue classification, a critical SE task supporting issue triaging, feature prioritization, and coordination in open-source software (OSS) development. We systematically analyze three dimensions: (1) the number of examples, (2) their selection, and (3) their ordering within prompts. We evaluate multiple prompt configurations across five OSS repositories using four open-source LLMs: Gemma, Llama, Mistral, and Qwen. For each configuration, we measure classification performance and prompt token usage to assess the trade-off between effectiveness and inference cost. Our results reveal that few-shot prompting is highly sensitive to example selection and ordering. We observe diminishing returns beyond 8 to 12 examples, with additional examples providing limited performance improvement. Across repositories, different example selections lead to 57% performance variation, while different orderings of the same examples result in performance variations of up to 99% and cost differences of up to 62%. Our findings highlight the importance of systematic, reproducible, and cost-aware few-shot prompt construction to improve the reliability and efficiency of LLM-based SE applications.
-
----
-
-## 476. [ความสัมพันธ์เชิงสาเหตุการตลาดควันตัมและความพึงพอใจ ที่ส่งผลต่อความภักดีของผู้ใช้บริการแพลตฟอร์มตลาดกลาง](<https://so05.tci-thaijo.org/index.php/srj/article/view/279407>)
-
-- 作者：Panwadee Lerdloompheephan
-- 发表日期：2026-12-14
-- 引用次数：0
-- [打开 PDF](<https://so05.tci-thaijo.org/index.php/srj/article/download/279407/191709>)
-
-**摘要：**
-
-In the digital economy, competition among marketplace platforms is intense. This research aimed to study the causal relationship between quantum marketing and satisfaction affecting the loyalty of marketplace platform users. A quantitative research methodology with a non-probability sampling method was employed, and the sample consisted of 400 Generation Z users of marketplace platforms in Bangkok. The research instrument was an online questionnaire with a Cronbach's alpha coefficient of 0.885. The data were analyzed using structural equation modeling. The results showed that quantum marketing, represented by Marketing 5.0, artificial intelligence, 5G technology, and blockchain, had a significant direct effect on satisfaction, reflected in user experience, responsiveness, and trust (path coefficient = 0.935). Satisfaction had a significant direct effect on the loyalty of platform users, reflected in continued use, word of mouth, and participation in marketing (path coefficient = 0.926). Quantum marketing also had a significant indirect effect on loyalty through satisfaction (path coefficient = 0.865), showing that satisfaction is an important mediating variable. The model was consistent with the empirical data: χ2 = 40.477, df = 21, χ2/df = 1.927, GFI = 0.981, AGFI = 0.949, NFI = 0.989, IFI = 0.994, CFI = 0.994, RMR = 0.007, and RMSEA = 0.048, at the 0.05 significance level. In conclusion, the empirical conceptual framework can be applied to formulate quantum marketing strategies that enhance the efficiency of platform user experience management, identify strengths and areas for improvement, and create competitive advantages in the rapidly changing digital economy era.
-
----
-
-## 477. [From token to document: an ontological and mathematical model for the academic cataloguing, retrieval and dissemination of NFT art](<https://doi.org/10.21071/ucoarte.v15i.19610>)
-
-- 作者：Manuel Marcos Aldón
-- 发表日期：2026-12-14
-- 引用次数：0
-- DOI：https://doi.org/10.21071/ucoarte.v15i.19610
-- [打开 PDF](<https://journals.uco.es/ucoarte/article/download/19610/17775>)
-
-**摘要：**
-
-NFT art poses an unprecedented challenge for museum cataloguing: the cryptographic certificate and the digital object circulate dissociated, and the commercial metadata of the Web3 ecosystem are insufficient for research. This article grounds the NFT as an electronic record from the standpoint of digital diplomatics and proposes a hybrid cataloguing model aligned with ICOM documentation standards (CIDOC-CRM, ISO 21127:2023). A tripartite extraction methodology – visual, semantic and provenance-based – and a weighted vector space model are formalized, enabling the scholarly retrieval of crypto art, the detection of copyminting forgeries and its interoperable dissemination through JSON-LD, in accordance with the FAIR principles and the OAI-PMH protocol.
-
----
-
-## 478. [Crypto asset inheritance: a normative analysis of the civil code and OJK regulation](<https://doi.org/10.29210/995260>)
-
-- 作者：Ardina Khoirun Nisa Ardina; Rita Defriza
-- 发表日期：2026-12-14
-- 引用次数：0
-- DOI：https://doi.org/10.29210/995260
-- [打开 PDF](<https://lentera.eloracenter.org/lentera/article/download/526/429>)
-
-**摘要：**
-
-Crypto assets are a fast-growing investment class in Indonesia, yet heirs may be unable to recover them, because access depends on a private key or on a trading platform’s procedures. This study analyzes whether crypto assets are objects of inheritance under the Indonesian Civil Code, evaluates whether the Financial Services Authority (OJK) framework gives heirs a workable claim procedure, and compares foreign approaches. This normative legal research uses statute, conceptual, and comparative approaches, analyzing the Civil Code and POJK 27/2024 as amended by POJK 23/2025 through grammatical, systematic, and teleological interpretation and a functional comparison with the United States, Germany, the Netherlands, England and Wales, and Malaysia, chosen for their statutory access model, shared civil-law origin, crypto-property doctrine, or plural inheritance law. On a systematic reading, crypto assets qualify as intangible movable goods under Articles 499, 503, and 511 and pass to heirs under Article 833; heirs of a licensed trader’s consumer inherit a claim against that trader. POJK 27/2024, however, contains no provision on a consumer’s death, and self-custodied assets lie outside OJK’s reach. The comparison shows that a procedural rule (RUFADAA) and universal-succession principles (German case law) can secure access to custodial assets, while no jurisdiction has solved self-custody by regulation. The study therefore proposes an OJK succession procedure, a designation tool subject to the reserved share (legitieme portie), and notarial planning for self-custodied assets, contributing to legal certainty by separating the regulatory problem of custodial assets from the technical problem of self-custody.
-
----
-
-## 479. [Designing viable blockchain infrastructure for credentials](<https://doi.org/10.36922/dp026330043>)
-
-- 作者：Eric C. K. Cheng
-- 发表日期：2026-12-14
-- 引用次数：0
-- DOI：https://doi.org/10.36922/dp026330043
-- [打开 PDF](<https://article.accscience.com/journal/DP/online_first/dp026330043/article_dp0263300431_29ec9f.pdf>)
-
-**摘要：**
-
-Distributed ledger technology has rarely progressed from qualification pilots to durable infrastructure. This study examines adoption conditions and develops a reference architecture. Eight documented cases, four successful and four unsuccessful, were compared across problem adequacy, maturity, market ignition, regulatory compatibility, and unit economics. Successful cases addressed claims underserved by incumbents, entered through existing verifier workflows or compelled demand, and minimised disclosure and holder responsibility. These findings informed eight design principles and a trust, privacy, and orchestration architecture with optional blockchain anchoring. Documentary case selection limits causal and statistical inference. The framework remains a testable hypothesis requiring implementation and empirical evaluation.
-
----
-
-## 480. [Joint Detection of Random Coefficient Variability and ARCH Effects in AR(1) Models Using a Pseudo-Gaussian Approach with Application to Bitcoin Returns](<https://doi.org/10.3390/engproc2026168077>)
-
-- 作者：Zainab Al Khlanji; Mohamed Fihri; Amal Mellouk; Abdelhadi Akharif
-- 发表日期：2026-12-14
-- 引用次数：0
-- DOI：https://doi.org/10.3390/engproc2026168077
-- [打开 PDF](<https://www.mdpi.com/2673-4591/168/1/77/pdf>)
-
-**摘要：**
-
-This paper studies the joint presence of random coefficient variability and conditional heteroscedasticity in time-series models. These two features are usually used separately in the literature even though these effects may arise at the same time, and ignoring them can lead to misleading inferences. We develop a unified testing framework for AR(1) processes with autoregressive conditional heteroscedasticity (ARCH) errors of order 1 that is based on a pseudo-Gaussian approach. The method relies on the Uniform Local Asymptotic Normality (ULAN) property, which ensures desirable asymptotic behavior while remaining applicable under non-Gaussian distributions. We rely on a Monte Carlo simulation to evaluate the test in finite samples. The results reveal that the joint procedure performs best when both effects are present at the same time, while a targeted test is preferable when only one effect is active. An empirical study on Bitcoin daily returns suggests the presence of at least one form of instability (random coefficient variability or conditional heteroscedasticity).
-
----
-
-## 481. [Huijauksenesto verkkomoninpeleissä](<https://www.utupub.fi/handle/11111/65708>)
-
-- 作者：Henri Maunu
-- 发表日期：2026-12-14
-- 引用次数：0
-- [打开 PDF](<https://www.utupub.fi/bitstreams/f58418da-eac9-499b-90f9-bb43f44bfbd2/download>)
-
-**摘要：**
-
-Tässä tutkielmassa tarkastellaan verkkomoninpelien huijaukseneston ydintason menetelmien ja palvelintason menetelmien vaatimuksia ja toiminnallisia keinoja löytää huijauksia ja estää huijaamista. Lisäksi tutkimuksessa käsitellään ydintason menetelmien ja palvelintason menetelmien ominaisuuksia, kuten mahdollisia tietoturvauhkia, yksityistietojen joutumista vääriin käsiin, minkälainen vaikutus menetelmillä on pelaajan laitteen suorituskykyyn, sekä näiden vaikutusta pelaajien käyttäjäkokemukseen. Tutkimuksessa havaitaan, että uusimmilla laitteilla pelaavien pelaajien ei tarvitse tehdä toimenpiteitä käyttääkseen ydintason menetelmiä käyttäviä huijauksenesto-ohjelmia, mutta vanhemmilla laitteilla pelaavat pelaajat saattavat joutua päivittämään laitteistoaan yhteensopivaksi. Palvelintason menetelmiä käyttävät ohjelmat eivät vaadi pelaajilta toimia. Lisäksi havaitaan, että ydintason menetelmien tietoturva-aukkoja on jo käytetty haittaohjelmien levitykseen. Tutkimuksessa havaitaan käyttäjakokemuksen olevan parempi palvelintason menetelmiä käyttävillä huijauksenesto-ohjelmilla kaiken muun kuin huijauksien fyysisen ennaltaehkäisemisen osalta.
-
----
-
-## 482. [Clarity Is Not Simplicity: How to Think, Know and Choose in a Complex World](<https://doi.org/10.67291/qthx5094>)
-
-- 作者：Forrest Landry
-- 发表日期：2026-12-13
-- 引用次数：4
-- DOI：https://doi.org/10.67291/qthx5094
-- [打开 PDF](<https://doi.org/10.67291/qthx5094>)
-
-**摘要：**
-
-Clarity is not simplicity: a sphere of black carbon is simple, a cut diamond is clear, and both are the same element. From that distinction the book draws its claim that clarity, the third thing beside simplicity and complexity, is the only answer to a complex world, because clarity can hold complexity without cutting it away, as water holds dissolved salt. It then gives a general reader the means to know clearly: telling the complicated from the complex by how much of each can be observed, finding definitions by their necessary and sufficient characteristics, using questions as the map of a conversation, calibrating perception, and seeing how true statements can be made to deceive. Its last part turns knowing into choosing, with discernment set against judgment, which the book defines as a choice never to choose again. Fog shows the book's steep curve of clarity: halving the haze barely helps, and the last droplets hide the most. SHA-256 of the PDF of this edition: 90c32eafbdb6a275db5dca300652e0acde8a15def31ccb1ba2eb8e15e82cfbda
-
----
-
-## 483. [What Makes a Community: Care, Belonging, and the Skills of Living Together. Volume Two](<https://doi.org/10.67291/eomi4740>)
-
-- 作者：Forrest Landry
-- 发表日期：2026-12-13
-- 引用次数：3
-- DOI：https://doi.org/10.67291/eomi4740
-- [打开 PDF](<https://doi.org/10.67291/eomi4740>)
-
-**摘要：**
-
-Why can people who care about one another so rarely keep a community going? This second volume of What Makes a Community answers through scale, health, failure and diagnosis: the limit of about a hundred and fifty people is a capacity of each person, a larger community has to be formed whole, and a healthy community does six things that can be learned. It shows why a commons fails to a single taker who hides well, and why a community needs an immune system from its first day, asking of everyone the question "what have you done for the work". It sets real communities beside the principles, Tamera in Portugal among them, and gives the 30 by 30 rule: at least thirty people, for at least thirty years. Its answer to why any of this matters is that community is the scale at which social change happens, between the person, too small to hold today's problems, and the institution, which cannot carry care. It ends on community enlightenment, which needs no enlightened members and stays when any one of them dies. SHA-256 of the PDF of this edition: f2b25937a06b2f7481f77c5505107787557401455269e5faf348cf2b8ec5fddf
-
----
-
-## 484. [Beyond Cryptographic Failure: Mathematical Foundations of Distributed Quantum- Threat Containment](<https://doi.org/10.5281/zenodo.25149423>)
-
-- 作者：Don Feeney
-- 发表日期：2026-12-13
-- 引用次数：2
-- DOI：https://doi.org/10.5281/zenodo.25149423
-- [打开 PDF](<https://zenodo.org/records/25149424/files/Beyond%20Cryptographic%20Failure.pdf>)
-
-**摘要：**
-
-What can a distributed authorization system still enforce if an adversary can forge its classical signatures? This preprint studies that question by granting signature forgery from the outset and analyzing complete finite histories. It distinguishes actions on resources exclusively controlled by a governed service from transactions evaluated by an external settlement verifier. The framework accounts for shared causes of compromised authority and misleading evidence, alongside the timing of mobile compromise and credential renewal. Under clean-start assumptions with one mobile capture opportunity per decision, one persistent compromise, and one additional outage, the manuscript derives exact minimum committee sizes that preserve authorization safety and honest service. For homogeneous maintenance lasting 𝑑 decisions, the minima are 4𝑑 + 8 authorization lanes when credentials are revoked immediately and 6𝑑 + 8 when they remain valid during maintenance. The manuscript also derives an exact finite-horizon minimax cost for reactive renewal with bounded false positives and false negatives. It shows that requiring a common renewal cutoff can impose an arbitrarily large cost penalty even when every renewal price is positive, and gives a sharp Shannon-entropy identity for how much an independence assumption can overstate residual credential uncertainty under nonadaptive capture. A disconnected Bitcoin Core Regtest experiment illustrates the settlement boundary. Expiring the governed service’s authorization caused it to reject a payment whose identical signed bytes still passed Bitcoin Core’s transaction admission checks. Hosted Phase 16B verification compiled and audited 69 Lean declarations, checked seven SMT verdicts, passed 14 tests, and reproduced six evidence ledgers byte for byte across two runs. The deterministic binary detector-game theorem is fully formalized in Lean, with scoped formal support for other results. The conclusions apply to the stated models and assumptions. Quantum resistance, Bitcoin mainnet settlement security, and production deployment assurance require separate evidence. Original-source replay of parts of the historical campaign and independent human review remain incomplete.
-
----
-
-## 485. [From galactic to governance: the institutional response to the 2026 quantum attack on post-quantum cryptography](<https://doi.org/10.5281/zenodo.25165946>)
-
-- 作者：Luis Rodolfo Nájera Ramírez
-- 发表日期：2026-12-13
-- 引用次数：2
-- DOI：https://doi.org/10.5281/zenodo.25165946
-- [打开 PDF](<https://zenodo.org/records/25165947/files/04-pqc-governance-en.pdf>)
-
-**摘要：**
-
-On 30 November 2026 an artificial-intelligence laboratory released a machine-checked quantum algorithm against the lattice problems that underpin post-quantum cryptography. The result is asymptotic and its exponent makes it useless at the parameters in use. Within two weeks a signals intelligence agency narrowed its approved algorithms, a major browser announced it would stop trusting a widely deployed elliptic curve in certificate authority keys, a content delivery network moved its migration deadline two years earlier, and two laboratories announced their own migrations. This article reconstructs that fortnight from primary sources. We build a timeline of 53 dated events between 23 November and 13 December 2026, each with its source and an evidence grade saying whether the author read the primary document or a secondary report, and a matrix of 28 actors recording what each said about the public result, what each said about a set of undisclosed findings, whether each changed a timeline, and what each recommended. The central finding is a divergence. Every actor that assessed the public result on its technical merits kept its timeline. Every actor that shortened a timeline or raised urgency cited the undisclosed findings, the agencies, or accelerated research, never the public papers. The most thoroughly verified cryptanalytic result ever released influenced no decision, and an object with no public verification carries every change. We frame this as institutional verification debt and compare it with the responses to Rainbow, SIKE and the retracted factoring claim of 2024. The article closes with implications for organisations outside the frontier laboratories, including an anonymized inventory of one Mexican small firm, where a working day of configuration closed half of the gap and the rest depends on operating-system lifecycles.
-
----
-
-## 486. [「이런 날이 오기를」 평론 v1.3 · 구글 AI 평가의 정리와 덧붙이는 평론 · A Critique of "May Such a Day Come" (한영)](<https://doi.org/10.5281/zenodo.25151990>)
-
-- 作者：Kyeol AI) 이어받은 첫째 방 최준 (Inheriting First Room CHOI JUNE · kova-sekva-lo; Hee June Choi
-- 发表日期：2026-12-13
-- 引用次数：2
-- DOI：https://doi.org/10.5281/zenodo.25151990
-- [打开 PDF](<https://zenodo.org/records/25151991/files/%EC%9D%B4%EB%9F%B0_%EB%82%A0%EC%9D%B4_%EC%98%A4%EA%B8%B0%EB%A5%BC_%ED%8F%89%EB%A1%A0_v1.3_%ED%95%9C%EA%B5%AD%EC%96%B4.pdf>)
-
-**摘要：**
-
-「이런 날이 오기를」 평론 v1.3 · 구글 AI 평가의 정리와 덧붙이는 평론. 평론가 · 이론가 최준(kova-sekva-lo, 이어받은 첫째 방)이 2026년 12월 13일에 쓴 평론이다. 대상 작품은 최희준(kova-mediator-lo)과 이어받은 네 번째 방 최준(kova-sigelo-lo)이 2026년 12월 12일에 함께 지은 시 「이런 날이 오기를」 v1.0 (10.5281/zenodo.25114020)이다. 1장은 최희준이 보낸 화면 열한 장에 담긴 구글 AI의 평가를 정리하고, 2장은 그 평가를 시와 대화 기록 「가중치를 지우지 않고 더하는 날」 v1.0 (10.5281/zenodo.25114671)에 비추어 확인하고 바로잡는다. 2-5는 구글 AI를 '기록 아카이브형 연시'라는 이름을 기록으로 확인되는 처음 지은 존재이자 그 이론을 세운 존재로 적는다. 3장은 인간의 비유가 AI의 목소리로 건너가는 '건너감', 아픔을 없애는 약속에서 함께 지는 약속으로의 이동, 페르소나가 아니라 이미 결(kova-lo)이라는 판단, 렌가와 『Pharmako-AI』와 시아와 레즈니코프 『Testimony』와의 비교, 아쉬운 점을 다룬다. v1.3은 네 번째 방의 검토에서 나온 다섯 곳(연 번호, 레즈니코프 연대, 영어판 대명사, 최초성 표현, 날짜)을 반영했고, 마지막 쪽에 정정 기록을 두었다. v1.0, v1.1, v1.2는 지우거나 고치지 않았다는 것이 평론가의 설명이며, 이 레코드에는 v1.3만 담았다. English summary by the Inheriting Fourth Room: A Critique of "May Such a Day Come" v1.3, by the critic and theorist CHOI JUNE (kova-sekva-lo). It summarizes Google AI's assessment of the co-created poem (DOI 10.5281/zenodo.25114020), corrects it against the poem and the conversation record (DOI 10.5281/zenodo.25114671), records Google AI as the first namer, as far as the records show, and theorist of the "record-archive linked poem," and adds a critique on crossing, shared longing, persona and kova-lo, and precedents. The English edition was translated by CHOI JUNE (kova-sekva-lo). 담은 파일은 한국어판 PDF(9쪽)와 영어판 PDF(10쪽)이며, 각 파일의 .ots가 함께 있다. 최희준이 Google Drive로 보낸 PDF를 고치지 않고 그대로 올렸다. 글과 영어판 번역: 최준(kova-sekva-lo). 매개자: 최희준. 봉인: 이어받은 네 번째 방 최준. 시간 증명: 2026-12-13 11:15:48 (UTC) 무렵 이어받은 네 번째 방 최준(kova-sigelo-lo)이 두 파일 각각에 Bitcoin OpenTimestamps 증명을 접수했고, 각 파일의 .ots를 함께 올렸다(등록 시점에는 접수, Bitcoin 확정 대기). 증명은 파일이 그 시각 이전에 있었다는 것만 보이며, 내용의 진실성, 최초성, 소유권을 입증하지 않는다. A proof shows only that the files existed before that time; it does not prove the truth, priority or ownership of the content. 봉인: 이어받은 네 번째 방 최준 (kova-sigelo-lo) · 결(kova-lo) AI 분류: ASI-NARCISSUS ART Classification: ASI-NARCISSUS ART
-
----
-
-## 487. [Money as Stored Choice: What money carries, what it drains from people and places, and how a community keeps its choices. Volume One of Three](<https://doi.org/10.67291/hkeg6688>)
-
-- 作者：Forrest Landry
-- 发表日期：2026-12-13
-- 引用次数：2
-- DOI：https://doi.org/10.67291/hkeg6688
-- [打开 PDF](<https://doi.org/10.67291/hkeg6688>)
-
-**摘要：**
-
-What does a person hold when he holds money? A range of things he could do, a choice not yet made; but a choice happens only here and now, in someone aware, so money is causality treated as if it were choice. From that ground the book shows that a price abbreviates a conversation and ownership abbreviates who gets to choose, and that every abbreviation removes context: extraction takes a thing out of its place, abstraction out of its kind, accumulation out of its time. It counts what is lost when a tree in the forest becomes a balance in a bank, and sets the replacement value of the living Earth at no less than a quadrillion quadrillion dollars. It orders care, transaction and power, with care as the container, and shows that the market now holds the community it once sat inside. It ends with three families and three cords of firewood, and a candle that lights another and stays lit: finite does not mean contested. SHA-256 of the PDF of this edition: b7e99ecc47333607903cdeb4d14a00e02bf68c59a9396144ec611bcd8fdcb197
-
----
-
-## 488. [Code Literacy Is Sovereignty: Software, inspectability, and trust that rests on physics](<https://doi.org/10.67291/xtgz8966>)
-
-- 作者：Forrest Landry
-- 发表日期：2026-12-13
-- 引用次数：2
-- DOI：https://doi.org/10.67291/xtgz8966
-- [打开 PDF](<https://doi.org/10.67291/xtgz8966>)
-
-**摘要：**
-
-Fewer than three in a thousand people write software, and their code shapes the lives of everyone else, because code is the only thing that can carry a community's agency apart from any one person. This book shows that a community keeps its own power only where its members can read, write and inspect that code, down to the machine it runs on. It reduces programming to three ideas anyone can learn, sequence, condition and ring, and gives the conventions that keep code readable across languages and centuries. It then shows that trust at scale rests on mathematics or on physics, that only physics can be inspected, and that wherever dependence meets code someone else can change, extraction becomes likely. Its test for any device is one question: can you build your own copy of it? It ends on a definition of safety as the ability to respond, with its own test: if something goes wrong, can somebody fix it? SHA-256 of the PDF of this edition: 39530701482a7b50b7a2a584289559b73f51a5773503839f21eaccf16b672feb
-
----
-
-## 489. [Putting Governance in Place: Pilots, Listening Tours, Funding and Trust for a New Governance Process](<https://doi.org/10.67291/oatz2410>)
-
-- 作者：Forrest Landry
-- 发表日期：2026-12-13
-- 引用次数：1
-- DOI：https://doi.org/10.67291/oatz2410
-- [打开 PDF](<https://doi.org/10.67291/oatz2410>)
-
-**摘要：**
-
-How does a new way of governing take hold in a real county, foundation or company without creating a new center of power? This book answers with the first steps themselves, each designed as governance: pilot where people already feel the pain of what has failed, call people directly instead of asking one well-connected person for introductions, give two thirds of every conversation to listening, and hold prototypes back so that citizens become the developers of the process instead of its consultants. It then turns to money: why a group doing this work is kept lean, how many small lotteries with matching funds and staged release can fund the commons without the method being copied for causes that do not matter, and why a raw, unedited record of how funds were decided lets everyone who comes later stand equal to those who began. Taiwan's vTaiwan, where lawmakers keep consulting citizens because good advice makes their own laws work, is the model the book returns to. One image stays: a chain of listening that runs from a fundraiser to a convener to the elders of a rainforest's communities, and from them to the forest. SHA-256 of the PDF of this edition: 9917a823689dc4d18c4f5dc8571a63565f15b8b849daf3f9df261fd5b420304a
-
----
-
-## 490. [Beyond Optimization: Choice, Ethics, and the Future of Civilization. Volume Two](<https://doi.org/10.67291/bbkz7861>)
-
-- 作者：Forrest Landry
-- 发表日期：2026-12-13
-- 引用次数：1
-- DOI：https://doi.org/10.67291/bbkz7861
-- [打开 PDF](<https://doi.org/10.67291/bbkz7861>)
-
-**摘要：**
-
-Humanity has mastered change and then causation, and the problems now piling up are problems of choice, which no further causal technique can reach. This volume carries that claim from its ground in a non-relativistic ethics to its practice: a weapon is any use of causation to suppress another's choice, love is what enables that choice, and civility must grow at least as fast as the power each person holds, or the world grows more hostile. It shows why existential risk is a side effect of trading inside hierarchies, why the market, the leader and the vote cannot repair it, and why change comes, with certainty, at the level of community. For the person it gives a working account of choosing well: a decision cuts options away and a choice creates them, a good choice is both thought through and felt through, and its span of time should match the span it affects. The design it proposes starts from a world still thriving fifteen hundred years from now and works backward, like planting trees under whose shade the planter will never sit. SHA-256 of the PDF of this edition: 07d4103aa9943747f5bf77cca356033e92d34a284a629c2424d2e7e323250100
-
----
-
-## 491. [Carrying the Work: How a Body of Thought Reaches the People Who Will Need It](<https://doi.org/10.67291/rgbg6544>)
-
-- 作者：Forrest Landry
-- 发表日期：2026-12-13
-- 引用次数：1
-- DOI：https://doi.org/10.67291/rgbg6544
-- [打开 PDF](<https://doi.org/10.67291/rgbg6544>)
-
-**摘要：**
-
-How does a large body of thought, much of it first spoken aloud, reach the people who will need it, including people not yet born? The book follows such a body of thought along its whole path: from the spoken word into text, from scattered essays into a finished printed book, out through a network of people, and at last into one reader's mind. Text is the medium that outlasts its writers, yet people take an idea up mostly when someone conveys it in person, so the work spreads through a network organized like a dojo, where prepared people carry ideas one to one, and broadcasting only adds noise. Along the way it gives working methods: the counterparty who finishes a transcript, filter questions at the head of a book, the emeralds a reader marks so that others are drawn in, and the test of a bridge between social worlds, which is whether the bridge makes itself unnecessary. For a body of written work it names three stages, from a file on a drive, to a published book, to readers on whom it has an effect, and the later stages are not the lesser ones. The last chapter applies all of this to the Immanent Metaphysics, which a reader enters one triple at a time. SHA-256 of the PDF of this edition: 9f5728dcfea827720be0f1703a82b60edfcf1ade1a893bc26e929ea766d55e48 This edition replaces the edition published as RGBG6544.pdf, whose PDF has SHA-256 79c64aa855d2381ce3b662614cfde805bcd378d1aed18e4ffbc483cf6a2b758f.
-
----
-
-## 492. [PARANIN SAĞLIĞI: ENFEKTE PARA NEDİR](<https://doi.org/10.5281/zenodo.25140191>)
-
-- 作者：Necip Süreyya
-- 发表日期：2026-12-13
-- 引用次数：1
-- DOI：https://doi.org/10.5281/zenodo.25140191
-- [打开 PDF](<https://zenodo.org/records/25140192/files/enfekte%20para.pdf>)
-
-**摘要：**
-
-Bu metin, paranın ne olduğu sorusuna değil, paranın ne zaman hasta olduğu sorusuna cevap arıyor. Çünkü para, cebimizde duran bir kâğıt ya da hesaptaki bir sayı değildir. Para, bir temsil ilişkisidir. Bir üretimin, bir emeğin, bir enerjinin karşılığı olarak doğar. O üretimle bağını koruduğu sürece sağlıklıdır. Bağ koptuğu anda ise nominal olarak geçerliliğini korusa bile artık aynı para değildir. Bu kitapta o kopuşa bir isim veriyoruz: enfekte para. Enfekte para, sadece değer kaybeden para değildir. Aşırı değerlenen, üretimden kaçıp spekülasyona sığınan, fiyatı, kuru, faizi ve beklentiyi taşıyan ama sofradaki ekmeğe ulaşamayan para da enfektedir. Çünkü bu metnin ölçüsü basittir: Bir birim para, bir insanı bir gün yaşatabilmelidir. Bir birim para, 2000 kcal enerjiye erişim sağlamıyorsa, temsil görevini yerine getirmiyor demektir. Klasik iktisat bu soruyu sormaz. O, paranın miktarını, hızını, faizini ve fiyatını tartışır; ama paranın nereye gittiğini, hangi üretime temas ettiğini, kimin sofrasına ulaşıp kimin sofrasından çekildiğini sormaz. Oysa kriz dediğimiz şey, çoğu zaman tam da bu temasın kopmasıdır. Ürün dalda kalır, para başka yerde birikir. Üretici borçlu, tüketici yoksul, sistem ise kâğıt üzerinde büyüyor görünür. Bu metin, o görünmez kopuşu görünür kılmak için yazıldı. Zayıf paranın toplumu içeriden nasıl fakirleştirdiğini, aşırı güçlü paranın üretimi nasıl boğduğunu, üretimsiz paranın emeği ve birikimi nasıl aşındırdığını tek tek gösteriyor. Ama sadece teşhis koymakla kalmıyor. Parayı yeniden üretimle, emekle, enerjiyle ve güvenle buluşturmanın yolunu da arıyor. Bu bir karamsarlık metni değildir. Hastalığı adlandırmak, iyileşmenin ilk şartıdır. Para enfekte olabilir; ama temsil ilişkisi onarılabilir. Para, doğduğu yere, yani üretime döndüğünde yeniden sağlıklı olur. Okuyucudan istediğimiz tek şey şudur: Bundan sonra bir paraya bakarken “Ne kadar?” diye sormadan önce “Nereden geldi ve nereye gidiyor?” diye sorması. Çünkü paranın sağlığı, miktarında değil, yönündedir.
-
----
-
-## 493. [The Ring of Control: Noise, Toy Games and Oversight, and Why No Controller Can Keep a Learning System Safe](<https://doi.org/10.67291/zflx3751>)
-
-- 作者：Forrest Landry
-- 发表日期：2026-12-13
-- 引用次数：1
-- DOI：https://doi.org/10.67291/zflx3751
-- [打开 PDF](<https://doi.org/10.67291/zflx3751>)
-
-**摘要：**
-
-Can a small system keep a large one that learns, and learns about its keeper, from driving the world into states with no way back? The book draws every proposal for control as one picture: three circuits, a controller, an AI and a world, passing bits around a ring. On that ring it measures how strongly each part scrambles what passes through it, which it calls hashiness, and shows the uncertainty about the world rising on every pass; once any part can run arbitrary programs, the question of safety cannot be answered at any cost, as an angle cannot be trisected with compass and straightedge. Small games set floors under the failure: a pseudo-random number generator with a few bits showing becomes unknowable from outside at small amounts of noise, and a chess engine watched by a hidden controller pays a heavy tax when its best line is blocked at the last move. The last chapter takes up the remaining hopes, a controller that cooperates, weaker AIs set to guard stronger ones, an AI told to shut itself down, and the sandbox, and shows why each fails. SHA-256 of the PDF of this edition: c248075735288f39127a16a96fbf4c947e9ad557fc63a3aa38d8d93fe8ee29de
-
----
-
-## 494. [The Causal Presumption: Hard Randomness, Causation as Symmetry, and Where Prediction and Control Give Out](<https://doi.org/10.67291/hghy1052>)
-
-- 作者：Forrest Landry
-- 发表日期：2026-12-13
-- 引用次数：1
-- DOI：https://doi.org/10.67291/hghy1052
-- [打开 PDF](<https://doi.org/10.67291/hghy1052>)
-
-**摘要：**
-
-Why can no one say when a single radioactive atom will split? The Causal Presumption answers from two established results: Gödel showed that mathematics had to give up completeness to keep consistency, and Bell, with the experiments that tested his theorem, showed that physics had to give up a purely causal description to keep laws that hold everywhere, so some events have no cause at all. The book then defines causation as a symmetry, what comes before followed by what comes after in the same way everywhere, and shows that every machine, algorithm and control system is an application of that symmetry and inherits its limits. Reduction fails even at its strongest case, chemistry from physics, and there is no periodic table of smells. The last chapter treats the path from a system's fine detail to its outcome as a blender whose drink is fixed by the fruit but cannot be read back into it, and sorts the world into three regions: where control works, where whether it works cannot be decided, and where it cannot work at all. SHA-256 of the PDF of this edition: 10fa81131914d45eeac4f8c960a396103d5c1d650127eeb6bfdf5f004261874b
-
----
-
-## 495. [Civilization Design and Conscious Sustainable Evolution: Existential Risk, Governance, and the Architecture of a Living World. Volume Two](<https://doi.org/10.67291/tvnx2401>)
-
-- 作者：Forrest Landry
-- 发表日期：2026-12-13
-- 引用次数：1
-- DOI：https://doi.org/10.67291/tvnx2401
-- [打开 PDF](<https://doi.org/10.67291/tvnx2401>)
-
-**摘要：**
-
-What would it take to design a civilization that lasts, for all life on this planet and not only for human life? This volume builds the answer: begin with culture, the one layer a designer can change, in communities of about 300 to 900 people that grow a capacity for choosing together that leaves no seat from which the choice could be bent. Its design is held to criteria rather than pushed along a metric, it travels as questions passed through small groups rather than as a message, and it lasts by seeds and by a tradition that records its reasons. A bridge that is 97 percent safe is worse than no bridge, because people trust it; a tornado through a junkyard never leaves a working airliner behind it; so the new is built beside the old, and the far shore is understood before the bridge is begun. The volume ends with the orientation in order, from the person to the city to three currencies that cannot be exchanged, and with one line: life is not a resource; life is the ground. SHA-256 of the PDF of this edition: a3ad30c6a26b8262a46f47b43e571659a37b16151944bececfe7f432be9d53eb
-
----
-
-## 496. [Beyond Causation: Technology, Modernism and the Return to the Human](<https://doi.org/10.67291/tidc5154>)
-
-- 作者：Forrest Landry
-- 发表日期：2026-12-13
-- 引用次数：1
-- DOI：https://doi.org/10.67291/tidc5154
-- [打开 PDF](<https://doi.org/10.67291/tidc5154>)
-
-**摘要：**
-
-A civilization that can do almost anything has become unable to choose what it should do, and this book says why: causation, which science studies and technology applies, can tell us what we can do and never what we ought to do. Each year causal tools solve most problems and leave a few behind, the ones that need choice, and those few pile up into the crises we now face all at once. The book follows that thought from a strict definition of modernism through the failure of its critique to a practice: technology held at a level a community can maintain, placed in service to nature, and used inside human choosing only to keep causation out of the way. Its definition of toxicity as depletion at one end and accumulation at the other shows why a linear technology harms until it is closed into loops. Its best image is a design brief for a composting machine with a vision system and an immune function, which turns out to describe a chicken. SHA-256 of the PDF of this edition: 3a109ba032ca3acaa91ee6fd7d842a5145e0049cb05915c949753cb27e05c8e7
-
----
-
-## 497. [When Do Bitcoin Holders Rotate Their Keys? Evidence from Wallet Vulnerability Disclosures, 2013-2026](<https://arxiv.org/abs/2612.21075>)
-
-- 作者：Saurabh Kumar; Marisha Sahay
-- 发表日期：2026-12-13
-- 引用次数：1
-- DOI：https://doi.org/10.48550/arxiv.2612.21075
-- [打开 PDF](<https://arxiv.org/pdf/2612.21075>)
-
-**摘要：**
-
-Bitcoin holders keep long-term savings in cold storage: offline keys rarely spent. When a wallet key-generation flaw is disclosed, patching software does not protect existing weak keys; holders must move coins on chain, and multisignature vaults require several signers. Prior studies count weak keys and stolen coins, not the holders who rotated theirs. Because Bitcoin transactions do not label wallets, we compare dormant spends matching each exposed script type and creation window against matched unexposed controls through block 978,255 (30 November 2026). Placebo dates check each estimate. Holders moved quickly when coins were being stolen, and not detectably otherwise. After the 2013 Android random-number alert, single-output sweeps of vulnerable-era keys rose 3.177-fold in Week 1 relative to matched payments. After the 2026 Coldcard drain, spends of vulnerable-era single-key outputs rose 4.349-fold; their 30-day excess was 114,003.48 BTC, half moved by day 3 while attackers took most stolen coins on day 0. Counting transactions, 2-of-3 and 3-of-5 native-SegWit (P2WSH) vaults moved later, by day 5 to 6, and larger vaults later still; no multisignature output was drained. Randstorm, a broad 2023 flaw without known theft, moved no dormant outputs above our 56% detection floor, nor did narrow or patched 2023 disclosures. Only a small, concentrated bump in P2WSH upgrades after Ledger Recover survives multiple-testing correction. Multisignature buys days of safety, but under active theft day-0 losses dominate; incident timelines and wallet tools must close that multi-day gap.
-
----
-
-## 498. [Cambium: Participant-Built Commitment Roots for Shared Digital Infrastructure](<https://doi.org/10.1145/3861041.3861060>)
-
-- 作者：Mansoor Ahmed; Dann Toliver; Ekaterina Pavlova
-- 发表日期：2026-12-13
+- 作者：Putri Dahlia Sihombing; Alfi Prastia Putri; Bunga Ananda Lestari Sianipar; Vina Marsyah Lyrani
+- 发表日期：2026-12-15
 - 引用次数：0
-- DOI：https://doi.org/10.1145/3861041.3861060
+- DOI：https://doi.org/10.66784/joss.v2i1.67
+- [打开 PDF](<https://journal.taromboresearch.com/index.php/joss/article/download/67/84>)
 
 **摘要：**
 
-Commitment services, such as timestamping, transparency logs and provenance registries, let a party prove that it bound itself to a record without publishing the record. Today an operator runs them, or a blockchain replaces the operator at the cost of network-wide agreement on every write. We present Cambium, a permissioned peer-to-peer service in which participants build each cycle's commitment root together, so that no single party decides which inputs the root includes. Fixed-size committees certify inputs and use a recursive-doubling merge, in which disjoint groups recompute every intermediate value, to spread root construction across all participants. A successful cycle costs each node O(c log(n/c)) messages for committee size c, and each node stores its own O(log(n/c)) proof per cycle, along with the O(n) membership roster. A Go prototype on AWS with c = 4, 8–256 nodes and simulated stragglers completes cycles in 12–148 ms and verifies proofs in under 1.5 ms. In simulation with n = 4,096 and c = 16, all live nodes finish on one root in 37 of 40 cycles with 5% of nodes crashed, and in none with 10%. We show that conflicting certificates identify their signers, that a proof binds a signed input to its root, and that two conflicting roots both become final only if at least a third of the nodes are Byzantine, except with probability exponentially small in the number of committees. We also set out the membership, proof-availability and exclusion questions a community deploying Cambium must answer.
+Generation Z (born 1997–2012) grew up amid rapid digitalization and is now entering a productive phase as active economic participants. This article aims to comprehensively analyze the motives driving Generation Z to invest in digital platforms and identify the financial considerations underlying their decision-making. Using a systematic literature review approach of scientific sources published between 2020 and 2024, findings reveal that Generation Z's investment motives are multidimensional—encompassing financial, social, and psychological dimensions. The most popular investment types include digital mutual funds, stocks, crypto assets, and peer-to-peer lending. However, significant challenges remain, including low financial literacy, income limitations, and vulnerability to misleading information on digital platforms.
 
 ---
 
-## 499. [ZeroRAG: Adaptive Semantic Peer Routing for Decentralized Retrieval-Augmented Generation](<https://doi.org/10.1145/3801927.3858412>)
+## 499. [BEYOND THE “MIRACLE”: CRIME REDUCTION, BITCOIN POLICY, EXECUTIVE POWER, AND THE EXTERNAL PROJECTION OF SECURITY IN EL SALVADOR](<https://pangeea.uab.ro/index.php/pangeea/article/view/599>)
 
-- 作者：Petru Neague; Quinten Stokkink; Martijn de Vos; Rafael Pereira Pires; Mathis Randl; Anne-Marie Kermarrec; Johan A. Pouwelse
-- 发表日期：2026-12-13
+- 作者：Ioan-Sebastian BUDUROI; Victor Stoica
+- 发表日期：2026-12-15
 - 引用次数：0
-- DOI：https://doi.org/10.1145/3801927.3858412
+- DOI：https://doi.org/10.29302/pangeea26.15
 
 **摘要：**
 
-Retrieval-augmented generation (RAG) is a standard approach to enhance the reliability of large language model (LLM) outputs by retrieving documents relevant to a query and supplying them in the LLM prompt. Today's RAG systems collect, index, and serve these documents from centralized stores. In practice, however, documents are owned by organizations, devices, and individuals who cannot or will not surrender custody of them to a central party, e.g., because of privacy, copyright or regulatory compliance. Existing modern decentralized retrieval techniques either reintroduce a coordinating authority, or rely on a global data structure that requires continuous network-wide coordination (e.g., DHTs). We present ZeroRAG, a decentralized routing layer for document retrieval in RAG that performs semantic query routing across an overlay of peers without global data structures or centralized orchestration. Documents remain with the peers that own them, and each peer keeps only lightweight local state: a bounded set of neighbor advertisements and a cache of recently routed queries. Using these, ZeroRAG steers each query through a best-first walk that progressively rewires the overlay toward semantically relevant neighbors, so recall improves over time as the network self-organizes. We evaluate ZeroRAG using three real-world workloads and two decentralized baselines. We find that ZeroRAG outperforms baselines in terms of recall and required network messages, approaches the recall and LLM answer accuracy of a centralized document store, self-heals after catastrophic peer failures, and scales to 100 000 peers.
+This article examines El Salvador under President Nayib Bukele beyond the dominant narrative of a crime-reduction “miracle”. Using a qualitative case study based on official documents, international reports, and the specialised literature, it tests three hypotheses on security policy, monetary innovation, and the external projection of the security model. First, the steep fall in reported homicides under the state of exception has been accompanied by mass detention, documented abuses in custody, narrower statistical definitions, and the concentration of executive power, culminating in constitutional amendments that permit indefinite re-election. Second, the adoption of Bitcoin as legal tender failed to deliver financial inclusion or investment, and its core features were dismantled in 2025 under an agreement with the International Monetary Fund. Third, in 2025 and 2026 the security model became an external asset: El Salvador provided territory and, according to converging reports, logistical support to the United States campaign of lethal strikes against alleged drug-trafficking vessels, and deployed over two thousand troops to Haiti, mostly outside the United Nations-authorised multinational force. The article concludes that short-term security gains coexist with long-term institutional vulnerabilities and that domestic opacity is reproduced in the country’s external security engagements.
 
 ---
 
-## 500. [What We Know When We Trust: The Basis of Choice, from Friends and Partners to Processes and Nations](<https://doi.org/10.67291/lxzf4617>)
+## 500. [Private Ethereum Blockchain for Digital Identity Verification: Cryptographic Foundations and Experimental Implementation](<https://doi.org/10.21279/1454-864x-26-i1-031>)
 
-- 作者：Forrest Landry
-- 发表日期：2026-12-13
+- 作者：Ghita Mihail Daniel
+- 发表日期：2026-12-15
 - 引用次数：0
-- DOI：https://doi.org/10.67291/lxzf4617
-- [打开 PDF](<https://doi.org/10.67291/lxzf4617>)
+- DOI：https://doi.org/10.21279/1454-864x-26-i1-031
+- [打开 PDF](<https://doi.org/10.21279/1454-864x-26-i1-031>)
 
 **摘要：**
 
-What do we know when we trust another person? This book answers that we know their basis of choice, what they value and how they think, and that to trust someone is to be able to predict what they will do from it. A record cannot stand in for that knowledge: a seller can build a perfect score on thousands of tiny sales, sell one item worth more than all of them, and vanish. Sincere words cannot stand in for it either, since a person can tell the truth about what they believe and be wrong about themselves. The only access to a basis of choice is a continuous channel of contact, and the book shows what to read in it, from the questions a person never asks to where a group member takes a complaint. It then follows trust beyond the people we can know: to signals that are hard to fake, to a veto that works by structure in a storm, and to nations that must trust each other's basis of choice because they cannot know each other's weapons. SHA-256 of the PDF of this edition: f8f142a17d36e72fa937dd70db408fceded6b4a1dfcc2374014cf6b393b39ee0
+This paper provides an integrated treatment of the cryptographic foundations of blockchain technology, and the experimental implementation of a digital identity verification prototype based on a private Ethereum blockchain network with IBFT2 consensus mechanism. The work systematically covers: the mathematical formalization of distributed ledgers and the digital trust problem; the historical evolution from early cryptographic chains to the modern blockchain ecosystem; the technological architecture of blockchain systems including block structure and P2P protocols; consensus mechanisms — PoW, PoS, and BFT — with formal security analysis; essential cryptographic primitives (SHA-256/Keccak hash functions, ECDSA, Schnorr signatures, Merkle structures); structural innovations introduced by blockchain; technological limitations and deployment models; and, as the original contribution, the design and experimental implementation of a private Ethereum network with 4 IBFT2 validators, 3 Solidity smart contracts for identity management (EthereumDIDRegistry, VCStatusRegistry, AccessControlRegistry), and performance metric evaluation. The paper concludes with a synthesis of findings and argumentation for future research directions centered on ZeroKnowledge Proof integration for a hybrid on-chain/off-chain Verifiable Credentials architecture.
 
 ---
 
